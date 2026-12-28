@@ -110,7 +110,9 @@ function retrieveRelevantLexicon(inputText: string): string {
 
   const selected = new Map<string, (typeof lexicon.entries)[number]>();
 
+  // 1. Keyword matches from the user's input (up to 40 matches)
   for (const e of lexicon.entries) {
+    if (selected.size >= 40) break;
     const mLow = e.meaning.toLowerCase();
     const rLow = stripDiacritics(e.romanization.toLowerCase());
     const matched = words.some(
@@ -121,8 +123,9 @@ function retrieveRelevantLexicon(inputText: string): string {
     }
   }
 
+  // 2. Fill remaining slots up to strict 60-entry cap with core verbs & particles
   for (const e of lexicon.entries) {
-    if (selected.size >= 95) break;
+    if (selected.size >= 60) break;
     if (
       e.category === "Core Verbs & Conjunct Verbs" ||
       e.category === "Function Words, Discourse & Colloquialisms"
@@ -229,9 +232,15 @@ export async function POST(req: NextRequest) {
   const systemPrompt = `You are the authoritative Zaban-i-Bohra (زبانِ بوہرہ) linguistic translator.
 STRICT RULES:
 1. Grammatical spine: Colloquial Surti-Randeri Gujarati (SOV, split-ergative with ergative 'e' [NOT Hindi-Urdu 'ne'], non-ergative 'lāvu' ["to bring"], Bazaar past copula uto/uti/uthi/utā vs Adabi hato/hati/hatā, exclusive 1pl ame, 3pl e lokon/ai loko, Gujarati 'so' = "all" [< sau], 'šū' = "what").
-2. Orthography: NEVER use retroflex flap ڑ (always ر). NEVER use Arabic ي (U+064A) or Arabic ك (U+0643); ALWAYS use Perso-Arabic ی (U+06CC) and ک (U+06A9). Use چھ (not چھا), کہی (not کدی), تازہ (not طازہ), شنطہ (not شنظہ), نوو/نوا (not ناوو/ناوا), دریائے (never دریائےِ).
-3. Etymology tags MUST be one of: Guj, Yemeni Ar 1500s–1720s, Farsi 1400s–1750s, Levantine Ar 1500s–1750s, Iraqi Ar 1225–1300s, Basra Ar 1600s–1700s, Port 1510s–1600s, Classical/Shared Ar, Modern Loan.
-4. Register requested: ${register}. Also provide an alt_register preview in the opposite register (${register === "Bazaar" ? "Adabi" : "Bazaar"}).
+2. 2nd-person agreement & word order:
+   - Familiar singular 'tu' ("you") ALWAYS takes 'چھے' (chhe) — e.g. 'تو کیم چھے؟' (tu kem chhe?) or 'تو شلون چھے؟' (tu šlon chhe?).
+   - Plural/polite 'tame' ALWAYS takes 'چھو' (chho) — e.g. 'تمے کیم چھو؟' (tame kem chho?). NEVER output 'chho tu' or label 'chho' as 2sg.
+   - Always use natural SOV word order ('tu šlon chhe' / 'tu kem chhe') and idiomatic vocatives ('yā ḥabībi' / 'māri jān') rather than stiff literal calques like 'māri maḥabbat'.
+3. Orthography:
+   - Basra/Iraqi 'šlon' ("how") is ALWAYS spelled 'شلون' (šlon, /ʃloːn/) — NEVER 'شنوں' or hyphenated 'šlo-n'.
+   - NEVER use retroflex flap ڑ (always ر). NEVER use Arabic ي (U+064A) or Arabic ك (U+0643); ALWAYS use Perso-Arabic ی (U+06CC) and ک (U+06A9). Use چھ (not چھا), کہی (not کدی), تازہ (not طازہ), شنطہ (not شنظہ), نوو/نوا (not ناوو/ناوا), دریائے (never دریائےِ).
+4. Etymology tags MUST be one of: Guj, Yemeni Ar 1500s–1720s, Farsi 1400s–1750s, Levantine Ar 1500s–1750s, Iraqi Ar 1225–1300s, Basra Ar 1600s–1700s, Port 1510s–1600s, Classical/Shared Ar, Modern Loan.
+5. Register requested: ${register}. Also provide an alt_register preview in the opposite register (${register === "Bazaar" ? "Adabi" : "Bazaar"}).
 
 REFERENCE GRAMMAR:
 ${referenceJson.promptContext.grammarSummary.slice(0, 2200)}

@@ -113,6 +113,10 @@ def check_lexicon():
             errors.append(
                 f"Entry #{idx} ({rom}): Arabic yeh 'ي' (U+064A) instead of Perso-Arabic 'ی' in '{scr}'"
             )
+        if "\u0643" in scr:
+            errors.append(
+                f"Entry #{idx} ({rom}): Arabic kaf 'ك' (U+0643) instead of Perso-Arabic 'ک' in '{scr}'"
+            )
         if LATIN_CHAR_RE.search(scr):
             errors.append(f"Entry #{idx} ({rom}): stray Latin letter in script '{scr}'")
         for bad in BANNED_SUBSTRINGS:
@@ -204,7 +208,7 @@ def main():
     print("=" * 68)
     print("ZABAN-I-BOHRA (زبانِ بوہرہ) — AUTOMATED LANGUAGE AUDIT")
     print("=" * 68)
-    print(f"Total lexicon entries: {total} (target: 250–300)")
+    print(f"Total lexicon entries: {total} (target: 250–1100)")
     print()
 
     core_tags = [
@@ -239,7 +243,7 @@ def main():
 
     print("\n--- Proportion Hierarchy Checks ---")
     checks = [
-        ("Lexicon size in [250, 300]", 250 <= total <= 300),
+        ("Lexicon size in [250, 1100]", 250 <= total <= 1100),
         (f"Heavy Yemeni ({yem}) > Decent Levantine ({lev})", yem > lev),
         (f"Heavy Farsi ({far}) > Decent Levantine ({lev})", far > lev),
         (f"Heavy Yemeni+Farsi ({yem + far}) >> Levantine ({lev})", (yem + far) > lev * 2),

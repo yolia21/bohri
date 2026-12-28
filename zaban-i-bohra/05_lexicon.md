@@ -1,8 +1,8 @@
-# 5. Core Lexicon (299 Entries)
+# 5. Core Lexicon (474 Entries)
 
-Synchronized 1:1 with `lexicon.json` (v2.1). Every entry specifies Perso-Arabic script (no `ڑ`, standard Perso-Arabic `ی`), Romanization, IPA, English meaning, part of speech, register (`Bazaar`, `Adabi`, or `Both`), era-specific etymology tag, and optional relay/origin note.
+Synchronized 1:1 with `lexicon.json` (v2.2). Every entry specifies Perso-Arabic script (no `ڑ`, standard Perso-Arabic `ی` and `ک`), Romanization, IPA, English meaning, part of speech, register (`Bazaar`, `Adabi`, or `Both`), era-specific etymology tag, and optional relay/origin note.
 
-## 5.1 Family & People (31 Entries)
+## 5.1 Family & People (46 Entries)
 
 | Script | Romanization | IPA | English Meaning | POS | Register | Etymology | Notes |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
@@ -37,8 +37,23 @@ Synchronized 1:1 with `lexicon.json` (v2.1). Every entry specifies Perso-Arabic 
 | وکیل | **wakīl** | `/ʋəkiːl/` | agent, legal/commercial representative | `n.` | Both | `Classical/Shared Ar` |  |
 | مرد | **mard** | `/məɾd̪/` | man, brave fellow | `n.` | Adabi | `Farsi 1400s–1750s` |  |
 | عورت | **aurat** | `/əuɾət̪/` | woman, wife | `n.` | Both | `Farsi 1400s–1750s` | Arabic root ʿawra, borrowed in semantic sense 'woman' via Persianate Gujarat Sultanate usage |
+| دشمن | **dušman** | `/d̪ʊʃmən/` | enemy, rival | `n.` | Both | `Farsi 1400s–1750s` |  |
+| جد | **jadd** | `/dʒəd̪d̪/` | grandfather, ancestor (Hadhrami/Yemeni) | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| خال | **xāl** | `/xɑːl/` | maternal uncle | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| عم | **amm** | `/əmm/` | paternal uncle | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| خالہ | **xāla** | `/xɑːlə/` | maternal aunt | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| عمہ | **amma** | `/əmmə/` | paternal aunt | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| ولد | **walad** | `/ʋələd̪/` | son, young man | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| بنت | **bint** | `/bɪnt̪/` | daughter, young woman | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| صاحب | **ṣāḥib** | `/sɑːhɪb/` | companion, owner, respected sir | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| ست | **sitt** | `/sɪtt/` | respected lady, grandmother | `n.` | Both | `Levantine Ar 1500s–1750s` |  |
+| جار | **jār** | `/dʒɑːɾ/` | neighbor | `n.` | Both | `Levantine Ar 1500s–1750s` |  |
+| دکانجی | **dukkānjī** | `/d̪ʊkkɑːndʒiː/` | shopkeeper, stall owner | `n.` | Bazaar | `Levantine Ar 1500s–1750s` | Ottoman-Levantine -jī occupational suffix |
+| بزاز | **bazzāz** | `/bəzzɑːz/` | draper, fine cloth merchant | `n.` | Adabi | `Iraqi Ar 1225–1300s` |  |
+| پادری | **pādri** | `/pɑːd̪ɾiː/` | Christian priest, friar | `n.` | Both | `Port 1510s–1600s` | Portuguese padre attested in Mughal Surat and Gujarat coast |
+| قاضی | **qāzī** | `/qɑːziː/` | Islamic judge, magistrate | `n.` | Both | `Classical/Shared Ar` |  |
 
-## 5.2 Home, Architecture & Daily Life (43 Entries)
+## 5.2 Home, Architecture & Daily Life (63 Entries)
 
 | Script | Romanization | IPA | English Meaning | POS | Register | Etymology | Notes |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
@@ -85,8 +100,28 @@ Synchronized 1:1 with `lexicon.json` (v2.1). Every entry specifies Perso-Arabic 
 | کام | **kām** | `/kɑːm/` | work, task, chore | `n.` | Both | `Guj` |  |
 | ہاتھ | **hāth** | `/hɑːt̪ʰ/` | hand, arm | `n.` | Both | `Guj` |  |
 | موٹر | **moṭar** | `/moːtəɾ/` | motorcar, automobile | `n.` | Bazaar | `Modern Loan` |  |
+| تھالی | **thāli** | `/t̪ʰɑːliː/` | metal dining platter (de-retroflexed) | `n.` | Bazaar | `Guj` |  |
+| واسن | **vāsan** | `/ʋɑːsən/` | utensil, vessel (de-retroflexed) | `n.` | Bazaar | `Guj` |  |
+| رستو | **rasto** | `/ɾəst̪oː/` | road, street, path | `n.` | Bazaar | `Guj` |  |
+| دسترخوان | **dastarxwān** | `/d̪əst̪əɾxʋɑːn/` | dining cloth, spread | `n.` | Both | `Farsi 1400s–1750s` |  |
+| آئینہ | **āīna** | `/ɑːiːnə/` | mirror | `n.` | Both | `Farsi 1400s–1750s` |  |
+| پردہ | **parda** | `/pəɾd̪ə/` | curtain, screen | `n.` | Both | `Farsi 1400s–1750s` |  |
+| بالش | **bāliš** | `/bɑːlɪʃ/` | pillow, bolster | `n.` | Both | `Farsi 1400s–1750s` |  |
+| قالین | **qālīn** | `/qɑːliːn/` | woven carpet, rug | `n.` | Both | `Farsi 1400s–1750s` |  |
+| فنجان | **finjān** | `/fɪndʒɑːn/` | small handleless coffee cup | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| دلہ | **dalla** | `/d̪əllə/` | long-spouted brass coffee pot | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| مبخر | **mubxar** | `/mʊbxəɾ/` | clay or brass incense burner | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| معصرہ | **ma'ṣara** | `/məsəɾə/` | sesame oil press, spice mill | `n.` | Bazaar | `Yemeni Ar 1500s–1720s` |  |
+| دیرہ | **dīra** | `/d̪iːɾə/` | homeland, ancestral quarter | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| حمام | **ḥammām** | `/həmmɑːm/` | bathhouse, washroom | `n.` | Both | `Levantine Ar 1500s–1750s` |  |
+| باب | **bāb** | `/bɑːb/` | portal, grand gate | `n.` | Adabi | `Levantine Ar 1500s–1750s` |  |
+| شباک | **šubbāk** | `/ʃʊbbɑːk/` | latticed wooden window | `n.` | Both | `Levantine Ar 1500s–1750s` |  |
+| کرسی | **kursī** | `/kʊɾsiː/` | chair, seat | `n.` | Both | `Levantine Ar 1500s–1750s` |  |
+| سجادہ | **sajjāda** | `/sədʒdʒɑːd̪ə/` | prayer rug, woven mat | `n.` | Both | `Levantine Ar 1500s–1750s` |  |
+| جامع | **jāmi'** | `/dʒɑːmɪ/` | Friday congregational mosque | `n.` | Adabi | `Classical/Shared Ar` |  |
+| رسالہ | **risāla** | `/ɾɪsɑːlə/` | treatise, epistle, booklet | `n.` | Adabi | `Classical/Shared Ar` |  |
 
-## 5.3 Trade, Finance & Sea (50 Entries)
+## 5.3 Trade, Finance & Sea (62 Entries)
 
 | Script | Romanization | IPA | English Meaning | POS | Register | Etymology | Notes |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
@@ -140,8 +175,20 @@ Synchronized 1:1 with `lexicon.json` (v2.1). Every entry specifies Perso-Arabic 
 | حساب | **ḥisāb** | `/hɪsɑːb/` | account, bill, reckoning | `n.` | Both | `Classical/Shared Ar` |  |
 | پیسہ | **paisā** | `/pəisɑː/` | money, coins | `n.` | Bazaar | `Guj` |  |
 | ٹکٹ | **ṭikiṭ** | `/tɪkɪt/` | ticket, fare pass | `n.` | Bazaar | `Modern Loan` |  |
+| محطہ | **maḥṭa** | `/məhtə/` | waystation, port landing | `n.` | Bazaar | `Yemeni Ar 1500s–1720s` |  |
+| سمسار | **samsār** | `/səmsɑːɾ/` | caravan broker, middleman | `n.` | Both | `Levantine Ar 1500s–1750s` |  |
+| حریر | **ḥarīr** | `/həɾiːɾ/` | silk fabric (Aleppo/Damascus trade) | `n.` | Both | `Levantine Ar 1500s–1750s` |  |
+| قطن | **quṭn** | `/qʊtn/` | cotton, cotton bale | `n.` | Both | `Levantine Ar 1500s–1750s` |  |
+| صوف | **ṣūf** | `/suːf/` | wool, woolen cloth | `n.` | Both | `Levantine Ar 1500s–1750s` |  |
+| محتسب | **muḥtasib** | `/mʊht̪əsɪb/` | market inspector, weights overseer | `n.` | Adabi | `Iraqi Ar 1225–1300s` |  |
+| قبالہ | **qabāla** | `/qəbɑːlə/` | commercial deed, tax contract | `n.` | Adabi | `Iraqi Ar 1225–1300s` |  |
+| سفتجہ | **suftaja** | `/sʊft̪ədʒə/` | medieval bill of exchange, credit note | `n.` | Adabi | `Iraqi Ar 1225–1300s` | Abbasid financial instrument (ult. Middle Persian sufta) |
+| قیصریہ | **qaisariya** | `/qəisəɾɪjə/` | covered market hall, guild bazaar | `n.` | Adabi | `Iraqi Ar 1225–1300s` |  |
+| بلم | **balam** | `/bələm/` | Basra wooden riverboat, estuary craft | `n.` | Both | `Basra Ar 1600s–1700s` |  |
+| ٹرین | **ṭren** | `/tɾeːn/` | railway train | `n.` | Bazaar | `Modern Loan` |  |
+| بینک | **bank** | `/bəŋk/` | modern bank | `n.` | Bazaar | `Modern Loan` |  |
 
-## 5.4 Food, Coffee, Spice & Market (34 Entries)
+## 5.4 Food, Coffee, Spice & Market (45 Entries)
 
 | Script | Romanization | IPA | English Meaning | POS | Register | Etymology | Notes |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
@@ -179,8 +226,19 @@ Synchronized 1:1 with `lexicon.json` (v2.1). Every entry specifies Perso-Arabic 
 | بھات | **bhāt** | `/bʰɑːt̪/` | boiled everyday rice | `n.` | Bazaar | `Guj` |  |
 | شکر | **šakar** | `/ʃəkəɾ/` | sugar | `n.` | Both | `Farsi 1400s–1750s` |  |
 | مرچ | **mirch** | `/mɪɾtʃ/` | pepper, chili | `n.` | Bazaar | `Guj` |  |
+| میٹھو | **mīṭhu** | `/miːtʰʊ/` | sweet | `adj.` | Both | `Guj` |  |
+| کھارو | **khāru** | `/kʰɑːɾʊ/` | salty | `adj.` | Both | `Guj` |  |
+| تیکھو | **tīkhu** | `/t̪iːkʰʊ/` | spicy, sharp | `adj.` | Both | `Guj` |  |
+| مرقہ | **marga** | `/məɾgə/` | spiced Yemeni meat broth (Adabi: marqa) | `n.` | Bazaar | `Yemeni Ar 1500s–1720s` |  |
+| خبز | **xubz** | `/xʊbz/` | hearth-baked bread | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| فول | **fūl** | `/fuːl/` | spiced stewed fava beans | `n.` | Bazaar | `Yemeni Ar 1500s–1720s` |  |
+| حوائج | **ḥawāij** | `/həʋɑːɪdʒ/` | Yemeni aromatic coffee/curry spice blend | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| مشروب | **mašrūb** | `/məʃɾuːb/` | beverage, refreshment | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| بٹاٹو | **baṭāṭu** | `/bətɑːtʊ/` | potato | `n.` | Bazaar | `Port 1510s–1600s` | Portuguese batata (ult. Taíno via New World coastal trade) |
+| اناناس | **anānās** | `/ənɑːnɑːs/` | pineapple | `n.` | Both | `Port 1510s–1600s` | Portuguese ananás (ult. Tupi nanas via Gujarat coastal trade) |
+| تماکو | **tamāku** | `/t̪əmɑːkʊ/` | tobacco | `n.` | Bazaar | `Port 1510s–1600s` | Portuguese tabaco (ult. Taíno via 16th-century coastal trade) |
 
-## 5.5 Emotions, Mind & Abstract Concepts (38 Entries)
+## 5.5 Emotions, Mind & Abstract Concepts (60 Entries)
 
 | Script | Romanization | IPA | English Meaning | POS | Register | Etymology | Notes |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
@@ -222,8 +280,30 @@ Synchronized 1:1 with `lexicon.json` (v2.1). Every entry specifies Perso-Arabic 
 | محبت | **maḥabbat** | `/məhəbbət̪/` | love, affection | `n.` | Both | `Classical/Shared Ar` |  |
 | عافیت | **āfiyat** | `/ɑːfɪjət̪/` | well-being, good health | `n.` | Both | `Classical/Shared Ar` |  |
 | وات | **vāt** | `/ʋɑːt̪/` | matter, talk, thing said | `n.` | Both | `Guj` |  |
+| ساچو | **sāchu** | `/sɑːtʃʊ/` | true, honest | `adj.` | Both | `Guj` |  |
+| کھوٹو | **khoṭu** | `/kʰoːtʊ/` | false, wrong | `adj.` | Both | `Guj` |  |
+| جان | **jān** | `/dʒɑːn/` | life, soul, beloved | `n.` | Both | `Farsi 1400s–1750s` |  |
+| امید | **umīd** | `/ʊmiːd̪/` | hope | `n.` | Both | `Farsi 1400s–1750s` |  |
+| خوشی | **xuši** | `/xʊʃiː/` | joy, happiness | `n.` | Both | `Farsi 1400s–1750s` |  |
+| غم | **ġam** | `/ɣəm/` | sorrow, grief | `n.` | Both | `Farsi 1400s–1750s` |  |
+| دوستی | **dosti** | `/d̪oːst̪iː/` | friendship | `n.` | Both | `Farsi 1400s–1750s` |  |
+| قرآن | **qur'ān** | `/qʊɾɑːn/` | the Qur'an | `n.` | Both | `Classical/Shared Ar` |  |
+| حدیث | **ḥadīṯ** | `/həd̪iːs/` | prophetic tradition, hadith | `n.` | Both | `Classical/Shared Ar` |  |
+| شریعت | **šarī'at** | `/ʃəɾiːət̪/` | Islamic sacred law | `n.` | Both | `Classical/Shared Ar` |  |
+| صلوٰۃ | **ṣalāt** | `/səlɑːt̪/` | ritual prayer | `n.` | Adabi | `Classical/Shared Ar` |  |
+| زکوٰۃ | **zakāt** | `/zəkɑːt̪/` | obligatory almsgiving | `n.` | Both | `Classical/Shared Ar` |  |
+| حج | **ḥajj** | `/hədʒdʒ/` | pilgrimage to Mecca | `n.` | Both | `Classical/Shared Ar` |  |
+| عقل | **aql** | `/əql/` | intellect, reason, wisdom | `n.` | Both | `Classical/Shared Ar` |  |
+| حکمت | **ḥikmat** | `/hɪkmət̪/` | wisdom, medical craft | `n.` | Adabi | `Classical/Shared Ar` |  |
+| حق | **ḥaq** | `/həq/` | truth, right, justice | `n.` | Both | `Classical/Shared Ar` |  |
+| باطل | **bāṭil** | `/bɑːtɪl/` | falsehood, vain | `adj.` | Adabi | `Classical/Shared Ar` |  |
+| نور | **nūr** | `/nuːɾ/` | radiance, divine light | `n.` | Both | `Classical/Shared Ar` |  |
+| دنیا | **dunyā** | `/d̪ʊnjɑː/` | the world, earthly life | `n.` | Both | `Classical/Shared Ar` |  |
+| آخرت | **āxirat** | `/ɑːxɪɾət̪/` | the Hereafter | `n.` | Both | `Classical/Shared Ar` |  |
+| امت | **ummat** | `/ʊmmət̪/` | community of believers | `n.` | Both | `Classical/Shared Ar` |  |
+| عدالت | **adālat** | `/əd̪ɑːlət̪/` | court of law, justice | `n.` | Both | `Classical/Shared Ar` |  |
 
-## 5.6 Core Verbs & Conjunct Verbs (37 Entries)
+## 5.6 Core Verbs & Conjunct Verbs (67 Entries)
 
 | Script | Romanization | IPA | English Meaning | POS | Register | Etymology | Notes |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
@@ -264,8 +344,38 @@ Synchronized 1:1 with `lexicon.json` (v2.1). Every entry specifies Perso-Arabic 
 | پرسش کروو | **pursiš karvu** | `/pʊɾsɪʃ kəɾʋʊ/` | to inquire after someone's health | `v.` | Adabi | `Farsi 1400s–1750s` |  |
 | روانہ تھاوو | **rawāna thāvu** | `/ɾəʋɑːnə t̪ʰɑːʋʊ/` | to depart, set sail | `v.` | Both | `Farsi 1400s–1750s` |  |
 | تشریف راکھوو | **tašrīf rākhvu** | `/t̪əʃɾiːf ɾɑːkʰʋʊ/` | to grace with one's presence, please sit | `v.` | Adabi | `Farsi 1400s–1750s` |  |
+| ویچوو | **vechvu** | `/ʋeːtʃʋʊ/` | to sell | `v.` | Both | `Guj` |  |
+| وانچوو | **vãchvu** | `/ʋɑ̃ːtʃʋʊ/` | to read | `v.` | Both | `Guj` |  |
+| سانبھلوو | **sãbhalvu** | `/sɑ̃ːbʰəlʋʊ/` | to hear, listen (de-retroflexed) | `v.` | Both | `Guj` |  |
+| کھولوو | **kholvu** | `/kʰoːlʋʊ/` | to open | `v.` | Both | `Guj` |  |
+| بھولوو | **bhūlvu** | `/bʰuːlʋʊ/` | to forget | `v.` | Both | `Guj` |  |
+| ردوو | **radvu** | `/ɾəd̪ʋʊ/` | to cry, weep (de-retroflexed) | `v.` | Both | `Guj` |  |
+| دوڈوو | **doḍvu** | `/d̪oːdʋʊ/` | to run | `v.` | Both | `Guj` |  |
+| چالوو | **chālvu** | `/tʃɑːlʋʊ/` | to walk, move | `v.` | Both | `Guj` |  |
+| کاپوو | **kāpvu** | `/kɑːpʋʊ/` | to cut, slice | `v.` | Both | `Guj` |  |
+| موکلوو | **mokalvu** | `/moːkəlʋʊ/` | to send, dispatch | `v.` | Both | `Guj` |  |
+| شودھوو | **šodhvu** | `/ʃoːd̪ʰʋʊ/` | to search, seek | `v.` | Both | `Guj` |  |
+| سیکھوو | **sīkhvu** | `/siːkʰʋʊ/` | to learn | `v.` | Both | `Guj` |  |
+| سمجوو | **samajvu** | `/səmədʒʋʊ/` | to understand | `v.` | Both | `Guj` |  |
+| پوچھوو | **pūchhvu** | `/puːtʃʰʋʊ/` | to ask | `v.` | Both | `Guj` |  |
+| بتاووو | **batāvvu** | `/bət̪ɑːʋʋʊ/` | to show, tell | `v.` | Both | `Guj` |  |
+| بناووو | **banāvvu** | `/bənɑːʋʋʊ/` | to make, build, cook | `v.` | Both | `Guj` |  |
+| پکڈوو | **pakaḍvu** | `/pəkədʋʊ/` | to catch, hold | `v.` | Both | `Guj` |  |
+| چھوڈوو | **chhoḍvu** | `/tʃʰoːdʋʊ/` | to leave, release | `v.` | Both | `Guj` |  |
+| تھاکوو | **thākvu** | `/t̪ʰɑːkʋʊ/` | to get tired | `v.` | Both | `Guj` |  |
+| بھروو | **bharvu** | `/bʰəɾʋʊ/` | to fill, load | `v.` | Both | `Guj` |  |
+| بند کروو | **band karvu** | `/bənd̪ kəɾʋʊ/` | to close, shut | `v.` | Both | `Farsi 1400s–1750s` |  |
+| خرید کروو | **xarīd karvu** | `/xəɾiːd̪ kəɾʋʊ/` | to buy, purchase | `v.` | Both | `Farsi 1400s–1750s` |  |
+| یاد راکھوو | **yād rākhvu** | `/jɑːd̪ ɾɑːkʰʋʊ/` | to remember, keep in mind | `v.` | Both | `Farsi 1400s–1750s` |  |
+| انتظار کروو | **intizār karvu** | `/ɪnt̪ɪzɑːɾ kəɾʋʊ/` | to wait, expect | `v.` | Both | `Farsi 1400s–1750s` | Arabic root via Persianate conjunct usage |
+| کوشش کروو | **košiš karvu** | `/koːʃɪʃ kəɾʋʊ/` | to try, endeavor | `v.` | Both | `Farsi 1400s–1750s` |  |
+| پسند کروو | **pasand karvu** | `/pəsənd̪ kəɾʋʊ/` | to like, choose | `v.` | Both | `Farsi 1400s–1750s` |  |
+| شروع کروو | **šuru' karvu** | `/ʃʊɾʊ kəɾʋʊ/` | to begin, start | `v.` | Both | `Farsi 1400s–1750s` | Arabic root via Persianate conjunct usage |
+| معاف کروو | **māf karvu** | `/mɑːf kəɾʋʊ/` | to forgive, pardon | `v.` | Both | `Farsi 1400s–1750s` | Arabic root muʿāf via Persianate conjunct usage |
+| قبول کروو | **qabūl karvu** | `/qəbuːl kəɾʋʊ/` | to accept, agree | `v.` | Both | `Farsi 1400s–1750s` | Arabic root via Persianate conjunct usage |
+| تیار تھاوو | **tayyār thāvu** | `/t̪əjjɑːɾ t̪ʰɑːʋʊ/` | to get ready | `v.` | Both | `Farsi 1400s–1750s` |  |
 
-## 5.7 Nature, Time & Qualities (28 Entries)
+## 5.7 Nature, Time & Qualities (73 Entries)
 
 | Script | Romanization | IPA | English Meaning | POS | Register | Etymology | Notes |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
@@ -297,8 +407,53 @@ Synchronized 1:1 with `lexicon.json` (v2.1). Every entry specifies Perso-Arabic 
 | برانی | **barrāni** | `/bəɾɾɑːniː/` | outer, external, from outside | `adj.` | Bazaar | `Levantine Ar 1500s–1750s` |  |
 | موٹو | **moṭu** | `/moːtʊ/` | big, large (m. moṭo, f. moṭi) | `adj.` | Both | `Guj` |  |
 | نانو | **nānu** | `/nɑːnʊ/` | small, little (m. nāno, f. nāni) | `adj.` | Both | `Guj` |  |
+| دھولو | **dholu** | `/d̪ʰoːlʊ/` | white (de-retroflexed) | `adj.` | Bazaar | `Guj` |  |
+| راتو | **rātu** | `/ɾɑːt̪ʊ/` | red | `adj.` | Bazaar | `Guj` |  |
+| لیلو | **līlu** | `/liːlʊ/` | green | `adj.` | Bazaar | `Guj` |  |
+| پیلو | **pīlu** | `/piːlʊ/` | yellow (de-retroflexed) | `adj.` | Bazaar | `Guj` |  |
+| بھورو | **bhūru** | `/bʰuːɾʊ/` | blue, brown | `adj.` | Bazaar | `Guj` |  |
+| اونچو | **ũchu** | `/ũːtʃʊ/` | high, tall | `adj.` | Both | `Guj` |  |
+| نیچو | **nīchu** | `/niːtʃʊ/` | low, short | `adj.` | Both | `Guj` |  |
+| لامبو | **lāmbu** | `/lɑːmbʊ/` | long | `adj.` | Both | `Guj` |  |
+| ٹونکو | **ṭũku** | `/tũːkʊ/` | short, brief | `adj.` | Both | `Guj` |  |
+| بھارے | **bhāre** | `/bʰɑːɾeː/` | heavy | `adj.` | Both | `Guj` |  |
+| ہلکو | **halku** | `/həlkʊ/` | light (in weight) | `adj.` | Both | `Guj` |  |
+| دھیمے | **dhīme** | `/d̪ʰiːmeː/` | slowly, gently | `adv.` | Both | `Guj` |  |
+| بپورے | **bapore** | `/bəpoːɾeː/` | at noon, afternoon | `adv.` | Bazaar | `Guj` |  |
+| سفید | **safed** | `/səfeːd̪/` | white | `adj.` | Both | `Farsi 1400s–1750s` |  |
+| سرخ | **surx** | `/sʊɾx/` | crimson, red | `adj.` | Adabi | `Farsi 1400s–1750s` |  |
+| سبز | **sabz** | `/səbz/` | green, verdant | `adj.` | Adabi | `Farsi 1400s–1750s` |  |
+| زرد | **zard** | `/zəɾd̪/` | yellow, saffron-gold | `adj.` | Adabi | `Farsi 1400s–1750s` |  |
+| آسمان | **āsmān** | `/ɑːsmɑːn/` | sky, heaven | `n.` | Both | `Farsi 1400s–1750s` |  |
+| زمین | **zamīn** | `/zəmiːn/` | earth, land, floor | `n.` | Both | `Farsi 1400s–1750s` |  |
+| ہفتہ | **hafta** | `/həft̪ə/` | week | `n.` | Both | `Farsi 1400s–1750s` |  |
+| ماہ | **māh** | `/mɑːh/` | month, moon | `n.` | Adabi | `Farsi 1400s–1750s` |  |
+| سال | **sāl** | `/sɑːl/` | year | `n.` | Both | `Farsi 1400s–1750s` |  |
+| باغ | **bāġ** | `/bɑːɣ/` | garden, orchard | `n.` | Both | `Farsi 1400s–1750s` |  |
+| درخت | **daraxt** | `/d̪əɾəxt̪/` | tree | `n.` | Both | `Farsi 1400s–1750s` |  |
+| گل | **gul** | `/gʊl/` | flower, rose | `n.` | Adabi | `Farsi 1400s–1750s` |  |
+| بارش | **bāriš** | `/bɑːɾɪʃ/` | rain, monsoon shower | `n.` | Both | `Farsi 1400s–1750s` |  |
+| آفتاب | **āftāb** | `/ɑːft̪ɑːb/` | sun, sunlight | `n.` | Adabi | `Farsi 1400s–1750s` |  |
+| خوبصورت | **xūbsūrat** | `/xuːbsuːɾət̪/` | beautiful, handsome | `adj.` | Both | `Farsi 1400s–1750s` |  |
+| آسان | **āsān** | `/ɑːsɑːn/` | easy, simple | `adj.` | Both | `Farsi 1400s–1750s` |  |
+| سخت | **saxt** | `/səxt̪/` | hard, strict, tough | `adj.` | Both | `Farsi 1400s–1750s` |  |
+| تیز | **tez** | `/t̪eːz/` | fast, sharp, brisk | `adj.` | Both | `Farsi 1400s–1750s` |  |
+| قریب | **garīb** | `/gəɾiːb/` | near, close by (Adabi: qarīb) | `adj.` | Bazaar | `Yemeni Ar 1500s–1720s` |  |
+| قوی | **gawi** | `/gəʋiː/` | strong, intense (Adabi: qawi) | `adj.` | Bazaar | `Yemeni Ar 1500s–1720s` |  |
+| ثقیل | **tagīl** | `/t̪əgiːl/` | heavy, weighty (Yemeni /g/) | `adj.` | Bazaar | `Yemeni Ar 1500s–1720s` |  |
+| خفیف | **xafīf** | `/xəfiːf/` | light, gentle | `adj.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| بارد | **bārid** | `/bɑːɾɪd̪/` | cool, chilled | `adj.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| حار | **ḥārr** | `/hɑːɾɾ/` | hot, fiery | `adj.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| مشغول | **mašġūl** | `/məʃɣuːl/` | busy, occupied | `adj.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| شاطئ | **šāṭi** | `/ʃɑːtɪ/` | sandy beach, cove | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| ریح | **rīḥ** | `/ɾiːh/` | sea wind, monsoon gust | `n.` | Adabi | `Yemeni Ar 1500s–1720s` |  |
+| منیح | **manīḥ** | `/məniːh/` | good, fine (epenthetic Levantine mnīḥ) | `adj.` | Bazaar | `Levantine Ar 1500s–1750s` |  |
+| بکیر | **bikīr** | `/bɪkiːɾ/` | early, ahead of time | `adv.` | Bazaar | `Levantine Ar 1500s–1750s` |  |
+| خور | **xor** | `/xoːɾ/` | tidal creek, saltwater inlet | `n.` | Both | `Basra Ar 1600s–1700s` |  |
+| نخل | **naxal** | `/nəxəl/` | date palm tree | `n.` | Both | `Basra Ar 1600s–1700s` |  |
+| خوش | **xoš** | `/xoːʃ/` | fine, swell (Basra colloquial) | `adj.` | Bazaar | `Basra Ar 1600s–1700s` | Persianate xoš adopted into Ottoman Basra colloquial Arabic |
 
-## 5.8 Function Words, Discourse & Colloquialisms (38 Entries)
+## 5.8 Function Words, Discourse & Colloquialisms (58 Entries)
 
 | Script | Romanization | IPA | English Meaning | POS | Register | Etymology | Notes |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
@@ -340,3 +495,23 @@ Synchronized 1:1 with `lexicon.json` (v2.1). Every entry specifies Perso-Arabic 
 | انشاءاللہ | **inšā'allāh** | `/ɪnʃɑːəllɑːh/` | God willing | `interj.` | Both | `Classical/Shared Ar` |  |
 | شکراً | **šukran** | `/ʃʊkɾən/` | thank you | `interj.` | Both | `Classical/Shared Ar` |  |
 | سو | **so** | `/soː/` | all, everything (< Guj. sau; distinct from šū 'what') | `pron.` | Bazaar | `Guj` |  |
+| بے | **be** | `/beː/` | two (2) | `num.` | Both | `Guj` |  |
+| ترن | **tran** | `/t̪ɾən/` | three (3) | `num.` | Both | `Guj` |  |
+| چار | **chār** | `/tʃɑːɾ/` | four (4) | `num.` | Both | `Guj` |  |
+| پانچ | **pãch** | `/pɑ̃ːtʃ/` | five (5) | `num.` | Both | `Guj` |  |
+| آٹھ | **āṭh** | `/ɑːtʰ/` | eight (8) | `num.` | Both | `Guj` |  |
+| نو | **nav** | `/nəʋ/` | nine (9) | `num.` | Both | `Guj` |  |
+| دس | **das** | `/d̪əs/` | ten (10) | `num.` | Both | `Guj` |  |
+| اگیار | **agiyār** | `/əgɪjɑːɾ/` | eleven (11) | `num.` | Both | `Guj` |  |
+| بار | **bār** | `/bɑːɾ/` | twelve (12) | `num.` | Both | `Guj` |  |
+| تیر | **ter** | `/t̪eːɾ/` | thirteen (13) | `num.` | Both | `Guj` |  |
+| چود | **chaud** | `/tʃəud̪/` | fourteen (14) | `num.` | Both | `Guj` |  |
+| پندر | **pandar** | `/pənd̪əɾ/` | fifteen (15) | `num.` | Both | `Guj` |  |
+| سول | **sol** | `/soːl/` | sixteen (16, de-retroflexed) | `num.` | Both | `Guj` |  |
+| ستر | **sattar** | `/səttəɾ/` | seventeen (17) | `num.` | Both | `Guj` |  |
+| اڈھار | **aḍhār** | `/ədʰɑːɾ/` | eighteen (18) | `num.` | Both | `Guj` |  |
+| اوگنیس | **ognīs** | `/oːgniːs/` | nineteen (19) | `num.` | Both | `Guj` |  |
+| ویس | **vīs** | `/ʋiːs/` | twenty (20) | `num.` | Both | `Guj` |  |
+| سو | **sau** | `/səu/` | one hundred (100) | `num.` | Both | `Guj` |  |
+| ادھو | **adhu** | `/əd̪ʰʊ/` | half (de-retroflexed) | `adj.` | Both | `Guj` |  |
+| ہزار | **hazār** | `/həzɑːɾ/` | one thousand (1000) | `num.` | Both | `Farsi 1400s–1750s` |  |
