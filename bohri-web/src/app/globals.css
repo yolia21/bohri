@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-page: #fbf8f3;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f3ede2;
+  --ink-primary: #1b2428;
+  --ink-muted: #526067;
+  --accent-teal: #0f4c5c;
+  --accent-brass: #c88a2e;
+  --accent-terracotta: #a64b2a;
+  --border-subtle: #e5dccd;
+}
+
+.dark {
+  --bg-page: #0e1a1f;
+  --bg-surface: #15252c;
+  --bg-subtle: #1c3038;
+  --ink-primary: #f4efe6;
+  --ink-muted: #a9bac0;
+  --accent-teal: #38a3b8;
+  --accent-brass: #e0a64b;
+  --accent-terracotta: #d9734e;
+  --border-subtle: #253d47;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--ink-primary);
+  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: var(--font-fraunces), Georgia, serif;
+}
+
+.font-naskh {
+  font-family: var(--font-naskh), "Noto Naskh Arabic", serif;
+  line-height: 1.9;
+}
+
+.font-nastaliq {
+  font-family: var(--font-nastaliq), "Noto Nastaliq Urdu", serif;
+  line-height: 2.35;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

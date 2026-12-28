@@ -1,0 +1,486 @@
+{
+  "sentences": [
+    {
+      "id": 1,
+      "baseline": "Oo dukhan gayo",
+      "script": "او دکان گیو۔",
+      "romanization": "U dukān gayo.",
+      "variantNote": "",
+      "glossRaw": "`U` (`Guj`, 3SG.DIST.M \"he\") `dukān` (`Farsi 1400s–1750s`, \"shop\") `gayo` (`Guj`, \"went.M.SG\").",
+      "glossTokens": [
+        {
+          "surface": "U",
+          "etymology": "Guj",
+          "gloss": "3SG.DIST.M \"he"
+        },
+        {
+          "surface": "dukān",
+          "etymology": "Farsi 1400s–1750s",
+          "gloss": "shop"
+        },
+        {
+          "surface": "gayo",
+          "etymology": "Guj",
+          "gloss": "went.M.SG"
+        }
+      ],
+      "note": "Preserves the bare directional noun without a postposition and the exact Randeri pronoun `u` + past intransitive `gayo`."
+    },
+    {
+      "id": 2,
+      "baseline": "Kaale ame games rama",
+      "script": "کالے امے بازی رما۔",
+      "romanization": "Kāle ame bāzi ramā.",
+      "variantNote": "",
+      "glossRaw": "`Kāle` (`Guj`, \"yesterday\") `ame` (`Guj`, 1PL.EXCL \"we\") `bāzi` (`Farsi 1400s–1750s`, \"game/play\") `ramā` (`Guj`, \"played.PL\").",
+      "glossTokens": [
+        {
+          "surface": "Kāle",
+          "etymology": "Guj",
+          "gloss": "yesterday"
+        },
+        {
+          "surface": "ame",
+          "etymology": "Guj",
+          "gloss": "1PL.EXCL \"we"
+        },
+        {
+          "surface": "bāzi",
+          "etymology": "Farsi 1400s–1750s",
+          "gloss": "game/play"
+        },
+        {
+          "surface": "ramā",
+          "etymology": "Guj",
+          "gloss": "played.PL"
+        }
+      ],
+      "note": "Replaces English *games* with Persian `bāzi`, retaining the signature Randeri exclusive pronoun `ame` and the `-y-`-less colloquial past plural `ramā`."
+    },
+    {
+      "id": 3,
+      "baseline": "E bo kharab moodma swi ne uthi",
+      "script": "اے بو خراب مزاج ماں سوی نے اٹھی۔",
+      "romanization": "E bo xarāb mizāj mã swi ne uṭhi.",
+      "variantNote": "",
+      "glossRaw": "`E` (`Guj`, 3SG \"she\") `bo` (`Guj`, \"very\") `xarāb` (`Farsi 1400s–1750s`, \"bad\") `mizāj` (`Farsi 1400s–1750s`, \"mood\") `mã` (`Guj`, LOC \"in\") `swi-ne` (`Guj`, \"having-slept\") `uṭhi` (`Guj`, \"woke-up.F.SG\").",
+      "glossTokens": [
+        {
+          "surface": "E",
+          "etymology": "Guj",
+          "gloss": "3SG \"she"
+        },
+        {
+          "surface": "bo",
+          "etymology": "Guj",
+          "gloss": "very"
+        },
+        {
+          "surface": "xarāb",
+          "etymology": "Farsi 1400s–1750s",
+          "gloss": "bad"
+        },
+        {
+          "surface": "mizāj",
+          "etymology": "Farsi 1400s–1750s",
+          "gloss": "mood"
+        },
+        {
+          "surface": "mã",
+          "etymology": "Guj",
+          "gloss": "LOC \"in"
+        },
+        {
+          "surface": "swi-ne",
+          "etymology": "Guj",
+          "gloss": "having-slept"
+        },
+        {
+          "surface": "uṭhi",
+          "etymology": "Guj",
+          "gloss": "woke-up.F.SG"
+        }
+      ],
+      "note": "Pairs Persian `xarāb mizāj` directly inside the Randeri locative (`mã`) and conjunctive participle chain (`swi ne uṭhi`)."
+    },
+    {
+      "id": 4,
+      "baseline": "E lokon saat vaaje gharthi nikla",
+      "script": "اے لوکوں سات واجے گھر تھی نکلا۔",
+      "romanization": "E lokon sāt vāje ghar-thi niklā.",
+      "variantNote": "",
+      "glossRaw": "`E lokon` (`Guj`, 3PL.DIST \"they\") `sāt` (`Guj`, \"seven\") `vāje` (`Guj`, \"o'clock\") `ghar-thi` (`Guj`, \"home-from\") `niklā` (`Guj`, \"left.PL\").",
+      "glossTokens": [
+        {
+          "surface": "E lokon",
+          "etymology": "Guj",
+          "gloss": "3PL.DIST \"they"
+        },
+        {
+          "surface": "sāt",
+          "etymology": "Guj",
+          "gloss": "seven"
+        },
+        {
+          "surface": "vāje",
+          "etymology": "Guj",
+          "gloss": "o'clock"
+        },
+        {
+          "surface": "ghar-thi",
+          "etymology": "Guj",
+          "gloss": "home-from"
+        },
+        {
+          "surface": "niklā",
+          "etymology": "Guj",
+          "gloss": "left.PL"
+        }
+      ],
+      "note": "Everyday time-telling and motion syntax stay anchored in the Randeri substrate (`e lokon`, `-thi`, `niklā`). (Adabi equivalent: *E lokon sā'a sāt e bait-thi rawāna thayā*.)"
+    },
+    {
+      "id": 5,
+      "baseline": "E aadmi e mane maru",
+      "script": "اے آدمی اے منے مارو۔",
+      "romanization": "E ādmi e mane māru.",
+      "variantNote": "",
+      "glossRaw": "`E` (`Guj`, DEM \"that\") `ādmi` (`Farsi 1400s–1750s`, \"man\") `e` (`Guj`, ERG) `mane` (`Guj`, 1SG.DAT/ACC \"me\") `māru` (`Guj`, \"hit.N.SG/default\").",
+      "glossTokens": [
+        {
+          "surface": "E",
+          "etymology": "Guj",
+          "gloss": "DEM \"that"
+        },
+        {
+          "surface": "ādmi",
+          "etymology": "Farsi 1400s–1750s",
+          "gloss": "man"
+        },
+        {
+          "surface": "e",
+          "etymology": "Guj",
+          "gloss": "ERG"
+        },
+        {
+          "surface": "mane",
+          "etymology": "Guj",
+          "gloss": "1SG.DAT/ACC \"me"
+        },
+        {
+          "surface": "māru",
+          "etymology": "Guj",
+          "gloss": "hit.N.SG/default"
+        }
+      ],
+      "note": "Demonstrates split-ergative past transitive agreement: ergative `e`, dative/accusative `mane`, and default neuter past `māru` (colloquially dropping `-y-`). In lively Bazaar speech, `zalame` (`Levantine Ar 1500s–1750s`) is also idiomatic: *E zalame e mane māru*."
+    },
+    {
+      "id": 6,
+      "baseline": "Main paisa tã raakha",
+      "script": "میں فلوس تاں راکھا۔",
+      "romanization": "Maĩ fulūs tã rākhā.",
+      "variantNote": "Everyday variant: Maĩ paisā tã rākhā.",
+      "glossRaw": "`Maĩ` (`Guj`, 1SG.ERG \"I\") `fulūs` (`Iraqi Ar 1225–1300s`, \"money/cash.PL\") `tã` (`Guj`, \"there\") `rākhā` (`Guj`, \"kept.PL\").",
+      "glossTokens": [
+        {
+          "surface": "Maĩ",
+          "etymology": "Guj",
+          "gloss": "1SG.ERG \"I"
+        },
+        {
+          "surface": "fulūs",
+          "etymology": "Iraqi Ar 1225–1300s",
+          "gloss": "money/cash.PL"
+        },
+        {
+          "surface": "tã",
+          "etymology": "Guj",
+          "gloss": "there"
+        },
+        {
+          "surface": "rākhā",
+          "etymology": "Guj",
+          "gloss": "kept.PL"
+        }
+      ],
+      "note": "`fulūs` (inherited from the 1225–1300s Iraqi mercantile stratum and reinforced by later Red Sea/Basra trade) triggers plural verb agreement `rākhā`, matching the substrate `maĩ ... tã rākhā`."
+    },
+    {
+      "id": 7,
+      "baseline": "Tu aiya beso kaale ne kahi nahi bolo",
+      "script": "تو ایاں بیسو کالے نے کہی نہی بولو۔",
+      "romanization": "Tu aiyã beso kāle ne kahi nahi bolo.",
+      "variantNote": "",
+      "glossRaw": "`Tu` (`Guj`, 2SG \"you\") `aiyã` (`Guj`, \"here\") `beso` (`Guj`, \"sit.IMP\") `kāle` (`Guj`, \"tomorrow\") `ne` (`Guj`, \"and\") `kahi` (`Guj`, \"anything\") `nahi` (`Guj`, NEG \"not\") `bolo` (`Guj`, \"speak.IMP\").",
+      "glossTokens": [
+        {
+          "surface": "Tu",
+          "etymology": "Guj",
+          "gloss": "2SG \"you"
+        },
+        {
+          "surface": "aiyã",
+          "etymology": "Guj",
+          "gloss": "here"
+        },
+        {
+          "surface": "beso",
+          "etymology": "Guj",
+          "gloss": "sit.IMP"
+        },
+        {
+          "surface": "kāle",
+          "etymology": "Guj",
+          "gloss": "tomorrow"
+        },
+        {
+          "surface": "ne",
+          "etymology": "Guj",
+          "gloss": "and"
+        },
+        {
+          "surface": "kahi",
+          "etymology": "Guj",
+          "gloss": "anything"
+        },
+        {
+          "surface": "nahi",
+          "etymology": "Guj",
+          "gloss": "NEG \"not"
+        },
+        {
+          "surface": "bolo",
+          "etymology": "Guj",
+          "gloss": "speak.IMP"
+        }
+      ],
+      "note": "Pure domestic imperative syntax preserves the Randeri substrate; `کہی` (*kahi*, \"anything\") is strictly distinguished from *kadi* (\"ever\")."
+    },
+    {
+      "id": 8,
+      "baseline": "Ai loko e mara phone lai lidhu",
+      "script": "اے لوکو اے مارا فون لئی لیدھو۔",
+      "romanization": "Ai loko e mārā fon lai līdhu.",
+      "variantNote": "",
+      "glossRaw": "`Ai loko e` (`Guj`, 3PL.PROX.ERG \"these people\") `mārā` (`Guj`, 1SG.POSS \"my\") `fon` (`Modern Loan`, \"phone\") `lai līdhu` (`Guj`, \"took-away.COMP\").",
+      "glossTokens": [
+        {
+          "surface": "Ai loko e",
+          "etymology": "Guj",
+          "gloss": "3PL.PROX.ERG \"these people"
+        },
+        {
+          "surface": "mārā",
+          "etymology": "Guj",
+          "gloss": "1SG.POSS \"my"
+        },
+        {
+          "surface": "fon",
+          "etymology": "Modern Loan",
+          "gloss": "phone"
+        },
+        {
+          "surface": "lai līdhu",
+          "etymology": "Guj",
+          "gloss": "took-away.COMP"
+        }
+      ],
+      "note": "**Modern-era note:** Because *phone* is a 20th-century object, contemporary Rander speakers use the English/modern loan `fon` (`Modern Loan`) rather than anachronistically retrofitting Gulf telecom slang (*jawwāl*) onto 1600s Yemeni. The grammatical frame (`ai loko e` + completive vector verb `lai līdhu`) is pure Randeri substrate."
+    },
+    {
+      "id": 9,
+      "baseline": "E mane bag didhu",
+      "script": "اے منے کیس دیدھو۔",
+      "romanization": "E mane kīs dīdhu.",
+      "variantNote": "Historical satchel variant: `E mane xurj dīdhu.`; late-19th-c./modern returnee variant: `E mane šanṭa dīdhu.`",
+      "glossRaw": "`E` (`Guj`, 3SG.ERG \"he/she\") `mane` (`Guj`, 1SG.DAT \"to me\") `kīs` (`Levantine Ar 1500s–1750s`, \"cloth bag/pouch\") `dīdhu` (`Guj`, \"gave.N.SG\").",
+      "glossTokens": [
+        {
+          "surface": "E",
+          "etymology": "Guj",
+          "gloss": "3SG.ERG \"he/she"
+        },
+        {
+          "surface": "mane",
+          "etymology": "Guj",
+          "gloss": "1SG.DAT \"to me"
+        },
+        {
+          "surface": "kīs",
+          "etymology": "Levantine Ar 1500s–1750s",
+          "gloss": "cloth bag/pouch"
+        },
+        {
+          "surface": "dīdhu",
+          "etymology": "Guj",
+          "gloss": "gave.N.SG"
+        }
+      ],
+      "note": "Uses historically attested Ottoman-Levantine `kīs` (or `xurj`, \"woven satchel\") for primary consistency. `šanṭa` (`شنطہ`, spelled with `ط`) entered Levantine only in the late 19th century via Ottoman Turkish *çanta* and is therefore classed as a `Modern Loan` (late-19th-c. returnee usage)."
+    },
+    {
+      "id": 10,
+      "baseline": "Ghar aavo ne main apna room maan ai so joyu",
+      "script": "گھر آوو نے میں اپنا کمرا ماں اَے سو جویو۔",
+      "romanization": "Ghar āvo ne maĩ apnā kamrā mã ai so joyu.",
+      "variantNote": "Adabi variant: `Ghar āvo ne maĩ apnā kamrā mã ai hama/kull joyu.`",
+      "glossRaw": "`Ghar` (`Guj`, \"home\") `āvo` (`Guj`, \"came\") `ne` (`Guj`, \"and\") `maĩ` (`Guj`, 1SG.ERG \"I\") `apnā` (`Guj`, REFL.POSS \"own\") `kamrā` (`Port 1510s–1600s`, \"room.OBL\") `mã` (`Guj`, LOC \"in\") `ai` (`Guj`, DEM.PROX \"this\") `so` (`Guj`, \"all\", `< sau`) `joyu` (`Guj`, \"saw\").",
+      "glossTokens": [
+        {
+          "surface": "Ghar",
+          "etymology": "Guj",
+          "gloss": "home"
+        },
+        {
+          "surface": "āvo",
+          "etymology": "Guj",
+          "gloss": "came"
+        },
+        {
+          "surface": "ne",
+          "etymology": "Guj",
+          "gloss": "and"
+        },
+        {
+          "surface": "maĩ",
+          "etymology": "Guj",
+          "gloss": "1SG.ERG \"I"
+        },
+        {
+          "surface": "apnā",
+          "etymology": "Guj",
+          "gloss": "REFL.POSS \"own"
+        },
+        {
+          "surface": "kamrā",
+          "etymology": "Port 1510s–1600s",
+          "gloss": "room.OBL"
+        },
+        {
+          "surface": "mã",
+          "etymology": "Guj",
+          "gloss": "LOC \"in"
+        },
+        {
+          "surface": "ai",
+          "etymology": "Guj",
+          "gloss": "DEM.PROX \"this"
+        },
+        {
+          "surface": "so",
+          "etymology": "Guj",
+          "gloss": "all\", `< sau`"
+        },
+        {
+          "surface": "joyu",
+          "etymology": "Guj",
+          "gloss": "saw"
+        }
+      ],
+      "note": "Features the 16th-century Portuguese coastal loan `kamro` (oblique `kamrā` before `mã`) and colloquial Randeri Gujarati `so` (\"all\", from *sau*—distinct from interrogative `šū` \"what\"). Proximal `اَے` (`ai`) is vocalized with *zabar* to distinguish it cleanly from distal `اے` (`e`)."
+    },
+    {
+      "id": 11,
+      "baseline": "E cha vaaje gharthi nikalva mangti uthi",
+      "script": "اے چھ واجے گھر تھی نکلوا مانگتی اٹھی۔",
+      "romanization": "E chha vāje ghar-thi nikalvā māngti uthi.",
+      "variantNote": "",
+      "glossRaw": "`E` (`Guj`, 3SG \"she\") `chha` (`Guj`, \"six\") `vāje` (`Guj`, \"o'clock\") `ghar-thi` (`Guj`, \"home-from\") `nikalvā` (`Guj`, \"to-leave.OBL.INF\") `māngti` (`Guj`, \"wanting.F.SG\") `uthi` (`Guj`, \"was.F.SG\").",
+      "glossTokens": [
+        {
+          "surface": "E",
+          "etymology": "Guj",
+          "gloss": "3SG \"she"
+        },
+        {
+          "surface": "chha",
+          "etymology": "Guj",
+          "gloss": "six"
+        },
+        {
+          "surface": "vāje",
+          "etymology": "Guj",
+          "gloss": "o'clock"
+        },
+        {
+          "surface": "ghar-thi",
+          "etymology": "Guj",
+          "gloss": "home-from"
+        },
+        {
+          "surface": "nikalvā",
+          "etymology": "Guj",
+          "gloss": "to-leave.OBL.INF"
+        },
+        {
+          "surface": "māngti",
+          "etymology": "Guj",
+          "gloss": "wanting.F.SG"
+        },
+        {
+          "surface": "uthi",
+          "etymology": "Guj",
+          "gloss": "was.F.SG"
+        }
+      ],
+      "note": "Preserves the exact Randeri desiderative construction (`-vā māngti`) and the hallmark Bazaar past copula `uthi` (`< hati`)."
+    },
+    {
+      "id": 12,
+      "baseline": "Me jevaar nava kapda pera to e loko mara par hasva laaga",
+      "script": "مے جیوار نوا کپرا پیرا تو اے لوکو مارا پر ہسوا لاگا۔",
+      "romanization": "Me jevār navā kaprā perā to e loko mārā par hasvā lāgā.",
+      "variantNote": "",
+      "glossRaw": "`Me` (`Guj`, 1SG.ERG \"I\") `jevār` (`Guj`, \"when\") `navā` (`Guj`, \"new.PL\") `kaprā` (`Guj`, \"clothes.PL\") `perā` (`Guj`, \"wore.PL\") `to` (`Guj`, \"then\") `e loko` (`Guj`, 3PL \"they\") `mārā par` (`Guj`, \"on/at me\") `hasvā lāgā` (`Guj`, \"began-to-laugh.PL\").",
+      "glossTokens": [
+        {
+          "surface": "Me",
+          "etymology": "Guj",
+          "gloss": "1SG.ERG \"I"
+        },
+        {
+          "surface": "jevār",
+          "etymology": "Guj",
+          "gloss": "when"
+        },
+        {
+          "surface": "navā",
+          "etymology": "Guj",
+          "gloss": "new.PL"
+        },
+        {
+          "surface": "kaprā",
+          "etymology": "Guj",
+          "gloss": "clothes.PL"
+        },
+        {
+          "surface": "perā",
+          "etymology": "Guj",
+          "gloss": "wore.PL"
+        },
+        {
+          "surface": "to",
+          "etymology": "Guj",
+          "gloss": "then"
+        },
+        {
+          "surface": "e loko",
+          "etymology": "Guj",
+          "gloss": "3PL \"they"
+        },
+        {
+          "surface": "mārā par",
+          "etymology": "Guj",
+          "gloss": "on/at me"
+        },
+        {
+          "surface": "hasvā lāgā",
+          "etymology": "Guj",
+          "gloss": "began-to-laugh.PL"
+        }
+      ],
+      "note": "Obeys every Randeri orthographic and phonological law: short-vowel `نوا` (*navā*, never `ناوا`), de-retroflexed `کپرا` (*kaprā*, never `کپڑا`), colloquial `-h-` drop in `perā`, correlative `jevār ... to`, and inceptive `-vā lāgā`."
+    }
+  ]
+}

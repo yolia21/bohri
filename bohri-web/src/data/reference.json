@@ -1,0 +1,442 @@
+{
+  "alphabetTable": [
+    {
+      "Script": "ا / آ",
+      "Name": "*Alif / Alif madd*",
+      "Roman": "`a / ā`",
+      "IPA": "`/ə, ɑː/`",
+      "Usage & Notes": "Initial vowel seat; `آ` = word-initial `/ɑː/`"
+    },
+    {
+      "Script": "ب",
+      "Name": "*Be*",
+      "Roman": "`b`",
+      "IPA": "`/b/`",
+      "Usage & Notes": "`بھ` = `bh` `/bʰ/`"
+    },
+    {
+      "Script": "پ",
+      "Name": "*Pe*",
+      "Roman": "`p`",
+      "IPA": "`/p/`",
+      "Usage & Notes": "`پھ` = `ph` `/pʰ/`"
+    },
+    {
+      "Script": "ت",
+      "Name": "*Te*",
+      "Roman": "`t`",
+      "IPA": "`/t̪/`",
+      "Usage & Notes": "Dental; `تھ` = `th` `/t̪ʰ/`"
+    },
+    {
+      "Script": "ٹ",
+      "Name": "*Ṭe*",
+      "Roman": "`ṭ`",
+      "IPA": "`/t/`",
+      "Usage & Notes": "Soft apico-alveolar; `ٹھ` = `ṭh` `/tʰ/`"
+    },
+    {
+      "Script": "ث",
+      "Name": "*Se*",
+      "Roman": "`s` / `ṯ`",
+      "IPA": "`/s/`",
+      "Usage & Notes": "Arabic loans (`مثقال` *miṯqāl / misqāl*)"
+    },
+    {
+      "Script": "ج",
+      "Name": "*Jīm*",
+      "Roman": "`j`",
+      "IPA": "`/dʒ/`",
+      "Usage & Notes": "`جھ` = `jh` `/dʒʰ/`"
+    },
+    {
+      "Script": "چ",
+      "Name": "*Che*",
+      "Roman": "`ch` / `č`",
+      "IPA": "`/tʃ/`",
+      "Usage & Notes": "`چھ` = `chh` `/tʃʰ/`"
+    },
+    {
+      "Script": "ح",
+      "Name": "*Hā-i-Ḥuṭṭī*",
+      "Roman": "`ḥ`",
+      "IPA": "`/ħ ~ h/`",
+      "Usage & Notes": "Adabi `[ħ]`, Bazaar `[h]`"
+    },
+    {
+      "Script": "خ",
+      "Name": "*Xe*",
+      "Roman": "`x`",
+      "IPA": "`/x/`",
+      "Usage & Notes": "Voiceless velar fricative"
+    },
+    {
+      "Script": "د",
+      "Name": "*Dāl*",
+      "Roman": "`d`",
+      "IPA": "`/d̪/`",
+      "Usage & Notes": "Dental; `دھ` = `dh` `/d̪ʰ/`"
+    },
+    {
+      "Script": "ڈ",
+      "Name": "*Ḍāl*",
+      "Roman": "`ḍ`",
+      "IPA": "`/d/`",
+      "Usage & Notes": "Soft apico-alveolar; `ڈھ` = `ḍh` `/dʰ/`"
+    },
+    {
+      "Script": "ذ",
+      "Name": "*Zāl*",
+      "Roman": "`z`",
+      "IPA": "`/z/`",
+      "Usage & Notes": "Arabic loans"
+    },
+    {
+      "Script": "ر",
+      "Name": "*Re*",
+      "Roman": "`r`",
+      "IPA": "`/ɾ/`",
+      "Usage & Notes": "Covers all tapped `/ɾ/` (including historical `ڑ`)"
+    },
+    {
+      "Script": "ز",
+      "Name": "*Ze*",
+      "Roman": "`z`",
+      "IPA": "`/z/`",
+      "Usage & Notes": "Primary `/z/`"
+    },
+    {
+      "Script": "ژ",
+      "Name": "*Že*",
+      "Roman": "`ž`",
+      "IPA": "`/ʒ ~ z/`",
+      "Usage & Notes": "Rare Adabi Farsi loans"
+    },
+    {
+      "Script": "س",
+      "Name": "*Sīn*",
+      "Roman": "`s`",
+      "IPA": "`/s/`",
+      "Usage & Notes": "Primary `/s/`"
+    },
+    {
+      "Script": "ش",
+      "Name": "*Šīn*",
+      "Roman": "`š`",
+      "IPA": "`/ʃ/`",
+      "Usage & Notes": "Palato-alveolar fricative"
+    },
+    {
+      "Script": "ص",
+      "Name": "*Swād*",
+      "Roman": "`s` / `ṣ`",
+      "IPA": "`/s/`",
+      "Usage & Notes": "Arabic loans (backs adjacent `/a/`)"
+    },
+    {
+      "Script": "ض",
+      "Name": "*Zwād*",
+      "Roman": "`z` / `ḍ`",
+      "IPA": "`/z/`",
+      "Usage & Notes": "Arabic loans (`قاضی` *qāzī*)"
+    },
+    {
+      "Script": "ط",
+      "Name": "*Toy*",
+      "Roman": "`t` / `ṭ`",
+      "IPA": "`/t̪ ~ t/`",
+      "Usage & Notes": "Arabic loans (`فوطہ` *fūṭa*, `مبسوط` *mabsūṭ*, `شنطہ` *šanṭa*)"
+    },
+    {
+      "Script": "ظ",
+      "Name": "*Zoy*",
+      "Roman": "`z`",
+      "IPA": "`/z/`",
+      "Usage & Notes": "Arabic loans"
+    },
+    {
+      "Script": "ع",
+      "Name": "*Ain*",
+      "Roman": "`'` / `ʿ`",
+      "IPA": "`/ʕ ~ Ø/`",
+      "Usage & Notes": "Adabi `[ʕ]`; Bazaar vowel length/glottal break"
+    },
+    {
+      "Script": "غ",
+      "Name": "*Ġain*",
+      "Roman": "`ġ`",
+      "IPA": "`/ɣ/`",
+      "Usage & Notes": "Voiced velar fricative (`تمغہ` *tamġa*)"
+    },
+    {
+      "Script": "ف",
+      "Name": "*Fe*",
+      "Roman": "`f`",
+      "IPA": "`/f/`",
+      "Usage & Notes": "Always `[f]`, never `[pʰ]`"
+    },
+    {
+      "Script": "ق",
+      "Name": "*Qāf*",
+      "Roman": "`q` / `g`",
+      "IPA": "`/q ~ g ~ k/`",
+      "Usage & Notes": "Adabi `[q]`; Bazaar Yemeni/gelet `[g]`"
+    },
+    {
+      "Script": "ک",
+      "Name": "*Kāf*",
+      "Roman": "`k`",
+      "IPA": "`/k/`",
+      "Usage & Notes": "`کھ` = `kh` `/kʰ/`"
+    },
+    {
+      "Script": "گ",
+      "Name": "*Gāf*",
+      "Roman": "`g`",
+      "IPA": "`/g/`",
+      "Usage & Notes": "`گھ` = `gh` `/gʰ/`"
+    },
+    {
+      "Script": "ل",
+      "Name": "*Lām*",
+      "Roman": "`l`",
+      "IPA": "`/l/`",
+      "Usage & Notes": "Clear alveolar (absorbs Gujarati `ળ`)"
+    },
+    {
+      "Script": "م",
+      "Name": "*Mīm*",
+      "Roman": "`m`",
+      "IPA": "`/m/`",
+      "Usage & Notes": ""
+    },
+    {
+      "Script": "ن / ں",
+      "Name": "*Nūn / Nūn-i-ġunna*",
+      "Roman": "`n / ̃`",
+      "IPA": "`/n, ◌̃/`",
+      "Usage & Notes": "Absorbs Gujarati `ણ`; `ں` marks final nasalization"
+    },
+    {
+      "Script": "و",
+      "Name": "*Wāw*",
+      "Roman": "`w, v, o, ū`",
+      "IPA": "`/ʋ, w, oː, uː/`",
+      "Usage & Notes": "`v` in native/Port stems; `w` in Ar/Fa stems"
+    },
+    {
+      "Script": "ہ / ھ",
+      "Name": "*Hā-i-Hawwaz / Do-chashmī*",
+      "Roman": "`h`",
+      "IPA": "`/h, ʰ/`",
+      "Usage & Notes": "`ہ` = `/h/` or final `-a`; `ھ` = aspiration only"
+    },
+    {
+      "Script": "ی",
+      "Name": "*Yā-i-Ma'rūf*",
+      "Roman": "`y, ī`",
+      "IPA": "`/j, iː/`",
+      "Usage & Notes": "Medial/final `/iː/`, consonantal `/j/`"
+    },
+    {
+      "Script": "ے",
+      "Name": "*Yā-i-Majhūl*",
+      "Roman": "`e, ai`",
+      "IPA": "`/eː, əi/`",
+      "Usage & Notes": "Word-final `/e/` (locative, ergative, Levantine *imāla*)"
+    }
+  ],
+  "postpositionsTable": [
+    {
+      "Postposition": "**`e`**",
+      "Script": "اے",
+      "Function": "Ergative (agent of past transitive)",
+      "Example": "*e ādmi e* (اے آدمی اے) — \"that man (erg.)\""
+    },
+    {
+      "Postposition": "**`ne`**",
+      "Script": "نے",
+      "Function": "Dative / Specific Accusative",
+      "Example": "*mane* (منے) — \"to me\"; *tājir ne* — \"to the merchant\""
+    },
+    {
+      "Postposition": "**`mã`**",
+      "Script": "ماں",
+      "Function": "Locative (\"in, inside\")",
+      "Example": "*kamrā mã* (کمرا ماں) — \"in the room\""
+    },
+    {
+      "Postposition": "**`par` / `upar`**",
+      "Script": "پر / اوپر",
+      "Function": "Superessive (\"on, at, upon\")",
+      "Example": "*mārā par* (مارا پر) — \"at me\"; *mez par* — \"on the table\""
+    },
+    {
+      "Postposition": "**`thi`**",
+      "Script": "تھی",
+      "Function": "Ablative / Instrumental (\"from, by, than\")",
+      "Example": "*ghar-thi* (گھر تھی) — \"from home\"; *bandar-thi* — \"from the port\""
+    },
+    {
+      "Postposition": "**`sāthe`**",
+      "Script": "ساتھے",
+      "Function": "Comitative (\"with\")",
+      "Example": "*amārā sāthe* — \"with us\""
+    },
+    {
+      "Postposition": "**`wāste` / `māṭe`**",
+      "Script": "واسطے / ماٹے",
+      "Function": "Benefactive (\"for\")",
+      "Example": "*tārā wāste* (تارا واسطے) — \"for you\""
+    },
+    {
+      "Postposition": "**`pāse`**",
+      "Script": "پاسے",
+      "Function": "Proximity / Possession (\"near, with\")",
+      "Example": "*mārā pāse* — \"with me / I have\""
+    },
+    {
+      "Postposition": "**`no / ni / nu / nā`**",
+      "Script": "نو / نی / نو / نا",
+      "Function": "Genitive (\"of\"; agrees with head noun)",
+      "Example": "*Rānder nu bandar* — \"the port of Rander\""
+    }
+  ],
+  "pronounsTable": [
+    {
+      "Person": "**1sg** (\"I\")",
+      "Direct": "*hũ* (ہوں) / *maĩ* (میں)",
+      "Ergative": "*maĩ* (میں) / *me* (مے)",
+      "Dative / Acc.": "*mane* (منے)",
+      "Possessive (m / f / n / pl)": "*māro / māri / māru / mārā*"
+    },
+    {
+      "Person": "**2sg (fam.)** (\"you\")",
+      "Direct": "*tu* (تو)",
+      "Ergative": "*te* (تے)",
+      "Dative / Acc.": "*tane* (تنے)",
+      "Possessive (m / f / n / pl)": "*tāro / tāri / tāru / tārā*"
+    },
+    {
+      "Person": "**2pl / polite** (\"you\")",
+      "Direct": "*tame* (تمے)",
+      "Ergative": "*tame* (تمے)",
+      "Dative / Acc.": "*tamne* (تمنے)",
+      "Possessive (m / f / n / pl)": "*tamāro / tamāri / tamāru / tamārā*"
+    },
+    {
+      "Person": "**2sg/pl (Adabi)**",
+      "Direct": "*āp* (آپ)",
+      "Ergative": "*āp e* (آپ اے)",
+      "Dative / Acc.": "*āp ne* (آپ نے)",
+      "Possessive (m / f / n / pl)": "*āp no / ni / nu / nā*"
+    },
+    {
+      "Person": "**1pl (excl.)** (\"we\")",
+      "Direct": "*ame* (امے)",
+      "Ergative": "*ame* (امے)",
+      "Dative / Acc.": "*amne* (امنے)",
+      "Possessive (m / f / n / pl)": "*amāro / amāri / amāru / amārā*"
+    },
+    {
+      "Person": "**1pl (incl.)** (\"we all\")",
+      "Direct": "*āpne* (آپنے)",
+      "Ergative": "*āpne* (آپنے)",
+      "Dative / Acc.": "*āpanne* (آپنے)",
+      "Possessive (m / f / n / pl)": "*āpno / āpni / āpnu / āpnā*"
+    },
+    {
+      "Person": "**3sg (prox.)** (\"this/he/she\")",
+      "Direct": "*ā* (آ) / *ai* (اے)",
+      "Ergative": "*ā e / ai e*",
+      "Dative / Acc.": "*āne / aine*",
+      "Possessive (m / f / n / pl)": "*āno / āni / ānu / ānā*"
+    },
+    {
+      "Person": "**3sg (dist.)** (\"that/he/she\")",
+      "Direct": "*u* (او) / *e* (اے)",
+      "Ergative": "*e* (اے)",
+      "Dative / Acc.": "*ene* (اینے)",
+      "Possessive (m / f / n / pl)": "*eno / eni / enu / enā*"
+    },
+    {
+      "Person": "**3pl (prox.)** (\"these/they\")",
+      "Direct": "*ai loko* (اے لوکو)",
+      "Ergative": "*ai loko e*",
+      "Dative / Acc.": "*ai lokone*",
+      "Possessive (m / f / n / pl)": "*ai lokono / -nā*"
+    },
+    {
+      "Person": "**3pl (dist.)** (\"those/they\")",
+      "Direct": "*e loko* / *e lokon* (اے لوکوں)",
+      "Ergative": "*e loko e*",
+      "Dative / Acc.": "*e lokone*",
+      "Possessive (m / f / n / pl)": "*e lokono / -nā*"
+    }
+  ],
+  "loanAdaptationTable": [
+    {
+      "Stratum": "**Iraqi Arabic (*qeltu* → *gelet*)**",
+      "Era": "1225–1300s",
+      "Phonological Signature in Zaban-i-Bohra": "• Early 1225 Kufan *qeltu* loans retain uvular **`/q/`** (*qārib, qānūn, miṯqāl*).<br>• Late 1200s–1300s *gelet* shift introduces voiced **`/g/`** for `ق` in colloquial speech.<br>• Interdental `/θ/` → `/s/` (*miṯqāl* → *misqāl* in Bazaar, *miṯqāl* in Adabi).<br>• Emphatics de-pharyngealize (`ṣ, ṭ, ḍ` → `s, t̪, z`) while backing adjacent `/a/` to `[ɑ]`.",
+      "Examples": "*qārib* → **qārib** (`قارب`)<br>*ṣarrāf* → **sarrāf** (`صراف`)<br>*raṭl* → **raṭl** (`رطل`)<br>*tamġa* → **tamġa** (`تمغہ`)"
+    },
+    {
+      "Stratum": "**Persian (Farsi)**",
+      "Era": "1407–1750s",
+      "Phonological Signature in Zaban-i-Bohra": "• Full preservation of `/x, ɣ, z, f, ʃ/` (`f` never shifts to `pʰ`).<br>• Classical Persian *majhūl* vowels `/eː, oː/` (`dost`, `šer`, `roz`) align seamlessly with Gujarati mid vowels.<br>• Final silent `-h` (`ہ`) surfaces as `-a` (`[ə~ɑ]`: *darwāza*, *tāza*, *xāna*).",
+      "Examples": "*tāza* → **tāza** (`تازہ`)<br>*xuš* → **xuš** (`خوش`)<br>*darwāza* → **darwāza** (`دروازہ`)"
+    },
+    {
+      "Stratum": "**Portuguese**",
+      "Era": "1510s–1600s",
+      "Phonological Signature in Zaban-i-Bohra": "• Unstressed final `-o` → `-u / -o`; `-e` → `-i`.<br>• Palatal `/ʎ, ɲ/` → `/l, n/`; stops remain unaspirated.<br>• `/v/` merges with `/ʋ/`.",
+      "Examples": "*câmara* → **kamro** (`کمرو`)<br>*chave* → **chāvi** (`چاوی`)<br>*balde* → **bālti** (`بالٹی`)<br>*varanda* → **varāndā** (`وراندہ`)"
+    },
+    {
+      "Stratum": "**Yemeni / Hadhrami Arabic**",
+      "Era": "1500s–1720s",
+      "Phonological Signature in Zaban-i-Bohra": "• **Signature voiced `/g/` for `ق`** in Bazaar speech (*qahwa* → **gahwa**, *qišr* → **gišr**, *sūq* → **sūg**, *qalb* → **galb**, *qad* → **gad**), while Adabi restores `/q/`.<br>• Pharyngeals `/ħ, ʕ/` → `/h, Ø~ː/` in Bazaar, retained in Adabi.<br>• Hadhrami `/dʒ/` stays `/dʒ/` (*jalba*, *jaddo*).",
+      "Examples": "*qahwa* → **gahwa** (`قہوہ`)<br>*qišr* → **gišr** (`قشر`)<br>*fūṭa* → **fūṭa** (`فوطہ`)<br>*mā bīš* → **mā bīš** (`ما بیش`)"
+    },
+    {
+      "Stratum": "**Ottoman-Levantine Arabic**",
+      "Era": "Late 1500s–mid-1700s",
+      "Phonological Signature in Zaban-i-Bohra": "• **Levantine *imāla*** (`-a` → `-e` after non-emphatics) preserved in urban social nouns/adjectives (*zalame*, *ḥilwe*, *ṭayyibe*).<br>• Urban Levantine glottalized `ق → ʔ` is generally restored to `/q/` or `/k/` by Randeri speakers, except in a few conversational particles (*hallaq* `[həlləq ~ həlləʔ]`).<br>• Initial clusters break up with epenthetic `-i-` (*ktīr* → **kitīr**).",
+      "Examples": "*zalame* → **zalame** (`زلمے`)<br>*ktīr* → **kitīr** (`کتیر`)<br>*gumruk* → **gumruk** (`گمرک`)<br>*qunbāz* → **qunbāz** (`قنباز`)"
+    },
+    {
+      "Stratum": "**Ottoman Basra Arabic**",
+      "Era": "Late 1600s–1700s",
+      "Phonological Signature in Zaban-i-Bohra": "• Palatalized Gulf/Basra `/tʃ/` for `ك` retained in select trade/domestic loans (*čalabī*, *čūlā*).<br>• Voiced `/g/` for `ق` reinforces the Yemeni pattern.",
+      "Examples": "*būm* → **būm** (`بوم`)<br>*dibs* → **dibs** (`دبس`)<br>*šlon* → **šlon** (`شلون`)"
+    }
+  ],
+  "registerTable": [
+    {
+      "Dimension": "**Social Domain**",
+      "**Bazaar / Rozmarra** (بازار / روزمرہ)": "Homes, Rander lanes, docks, markets, daily banter",
+      "**Adabi / Majlisi** (ادبی / مجلسی)": "Poetry (*še'r*), sermons (*bayān*), formal letters, histories"
+    },
+    {
+      "Dimension": "**Phonology**",
+      "**Bazaar / Rozmarra** (بازار / روزمرہ)": "Voiced `/g/` in Yemeni/gelet loans (`gahwa`, `sūg`, `galb`); `ḥ` → `h`, `'` → vowel length; rapid contractions (`bahū` → `bo`, `ane` → `ne`)",
+      "**Adabi / Majlisi** (ادبی / مجلسی)": "Careful preservation of `q, x, ġ, ḥ, '` in learned loans; slower, measured rhythm"
+    },
+    {
+      "Dimension": "**Grammar**",
+      "**Bazaar / Rozmarra** (بازار / روزمرہ)": "Colloquial Gujarati verb contractions (`uto/uti`, `ramā`, `māru`); native `-o/-ā` plurals; rare *izafat*",
+      "**Adabi / Majlisi** (ادبی / مجلسی)": "Productive Persian *izafat* chains, Arabic broken plurals, Persian prefixes/suffixes (`be-, nā-, -dār, -istān`), conservative `hato/hati`"
+    },
+    {
+      "Dimension": "**Vocabulary**",
+      "**Bazaar / Rozmarra** (بازار / روزمرہ)": "Randeri Gujarati + Yemeni/Levantine/Basra everyday lexicon",
+      "**Adabi / Majlisi** (ادبی / مجلسی)": "Heavy Farsi + Classical/Shared Arabic + scholarly Yemeni/Levantine prestige terms"
+    }
+  ],
+  "promptContext": {
+    "phonologySummary": "# 2. Phonology & Historical Sound Laws\n\nZaban-i-Bohra preserves the rhythmic flow of colloquial southern Gujarati while undergoing the **Randeri Alveolar Shift**—a systematic de-retroflexion and de-Sanskritization shaped by centuries of Perso-Arabic bilingualism in Rander and Surat.\n\n---\n\n## 2.1 Consonant Inventory (IPA)\n\n| Manner \\ Place | Labial | Dental | Alveolar | Palato-Alveolar | Velar | Uvular | Pharyngeal / Glottal |\n| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| **Plosive (vl.)** | `p` / `pʰ` | `t̪` / `t̪ʰ` | `t` / `tʰ` | `tʃ` / `tʃʰ` | `k` / `kʰ` | (`q`) | (`ʔ`) |\n| **Plosive (vd.)** | `b` / `bʰ` | `d̪` / `d̪ʰ` | `d` / `dʰ` | `dʒ` / `dʒʰ` | `g` / `gʰ` | | |\n| **Fricative (vl.)** | `f` | | `s` | `ʃ` | `x` | | (`ħ`) / `h` |\n| **Fricative (vd.)** | | | `z` | (`ʒ`) | `ɣ` | | (`ʕ`) |\n| **Nasal** | `m` | | `n` | | (`ŋ`) | | |\n| **Tap / Trill** | | | `ɾ` | | | | |\n| **Lateral** | | | `l` | | | | |\n| **Approximant** | `ʋ` ~ `w` | | | `j` | | | |\n\n*Parenthesized phonemes appear primarily in Adabi speech or as conditioned allophones:*\n- `/q/` (`ق`): Retained as `[q]` in Adabi speech and conservative *qeltu*-era loans (*qānūn*, *qārib*, *qalam*); surfaces as `[g]` in Yemeni/gelet Bazaar loans (*gahwa*, *sūg*, *galb*) and occasionally fronts to `[k]` in rapid casual Farsi loans.\n- `/ħ/` (`ح`) and `/ʕ/` (`ع`): Articulated as `[ħ, ʕ]` in Adabi and scholarly speech; in Bazaar speech, `/ħ/` merges into `/h/` and `/ʕ/` reduces to vowel lengthening or a soft glottal break (`[ʔ] ~ Ø`).\n- `/ʒ/` (`ژ`): Rare, confined to a handful of Adabi Persian loans; merges into `/z/` in Bazaar speech.\n- `/ʋ ~ w/`: Realized as labiodental `[ʋ]` in native Gujarati/Portuguese stems and bilabial `[w]` in Arabic/Persian loans.\n\n---\n\n## 2.2 Vowel Inventory (IPA)\n\n| Height \\ Backness | Front | Central | Back |\n| :--- | :---: | :---: | :---: |\n| **High** | `iː` (`ī`), `ɪ` (`i`) | | `uː` (`ū`), `ʊ` (`u`) |\n| **Mid** | `eː` (`e`) | `ə` (`a`) | `oː` (`o`) |\n| **Low** | (`ɛ`) | `ɑː` (`ā`) | (`ɔ`) |\n\n- **Phonemic Nasalization:** Long vowels and `/ə/` contrast oral vs. nasalized counterparts (`/ĩː, ẽː, ãː, õː, ũː, ə̃/`), e.g., `mã` (\"in\"), `tã` (\"there\"), `aiyã` (\"here\"), `hũ` (\"I\"), `maĩ` (\"I, erg.\").\n- **Diphthongs:** `/əi/` (`ai`) and `/əu/` (`au`) appear in both Gujarati (*maĩ*, *aiyã*) and Arabic/Persian loans (*bait*, *mausam*, *zauraq*, *šauq*), often relaxing slightly toward `[ɛ, ɔ]` in fast Bazaar speech.\n\n---\n\n## 2.3 The Randeri Alveolar Shift & De-Sanskritization\n\nFive sound laws distinguish Zaban-i-Bohra from Standard Textbook Gujarati:\n\n1. **Complete Loss of",
+    "scriptSummary": "# 3. Writing System & Romanization\n\n## 3.1 Perso-Arabic Orthography (خطِ بوہرہ)\n\nZaban-i-Bohra is written right-to-left in a tailored **Perso-Arabic script** (**Nastaliq** for poetry, literature, and signage; **Naskh** for commercial ledgers, correspondence, and print).\n\n### Core Orthographic Principles\n1. **No Retroflex Flap (`ڑ` is strictly banned):** Because the Randeri Alveolar Shift merged `/ɽ/` into `/ɾ/`, all words that would carry `ڑ` in Urdu are written with plain **`ر`** (`کپرا` *kaprā*, `تھورو` *thoru*, `کھرکی` *khirki*, `پروسی` *parosi*).\n2. **Soft Alveolars Use `ٹ` and `ڈ`:** Apico-alveolar `/t, d/` are written with `ٹ, ڈ` (`بالٹی` *bālti*, `اٹھی` *uṭhi*, `فوطہ` *fūṭa* keeps Arabic etymological `ط` in loanwords).\n3. **Etymological Spelling for Perso-Arabic Loans:** Arabic and Persian loans retain their historical consonants (`ق، خ، غ، ح، ع، ص، ض، ط، ظ، ث، ذ`) even when Bazaar speech softens or voices them (e.g., `قہوہ` is pronounced *gahwa* in Bazaar and *qahwa* in Adabi; Persian `تازہ` is always spelled with `ت`, never Arabic `ط`).\n4. **Aspiration via *Do-Chashmi He* (`ھ`):** Exclusively marks aspirated consonants (`بھ، پھ، تھ، ٹھ، دھ، ڈھ، کھ، گھ، جھ، چھ`). Plain `/h/` is written with `ہ` (or `ح` in Arabic loans).\n\n---\n\n## 3.2 Complete Alphabet & Romanization Table\n\n| Script | Name | Roman | IPA | Usage & Notes |\n| :---: | :--- | :---: | :---: | :--- |\n| ا / آ | *Alif / Alif madd* | `a / ā` | `/ə, ɑː/` | Initial vowel seat; `آ` = word-initial `/ɑː/` |\n| ب | *Be* | `b` | `/b/` | `بھ` = `bh` `/bʰ/` |\n| پ | *Pe* | `p` | `/p/` | `پھ` = `ph` `/pʰ/` |\n| ت | *Te* | `t` | `/t̪/` | Dental; `تھ` = `th` `/t̪ʰ/` |\n| ٹ | *Ṭe* | `ṭ` | `/t/` | Soft apico-alveolar; `ٹھ` = `ṭh` `/tʰ/` |\n| ث | *Se* | `s` / `ṯ` | `/s/` | Arabic loans (`مثقال` *miṯqāl / misqāl*) |\n| ج | *Jīm* | `j` | `/dʒ/` | `جھ` = `jh` `/dʒʰ/` |\n| چ | *Che* | `ch` / `č` | `/tʃ/` | `چھ` = `chh` `/tʃʰ/` |\n| ح | *Hā-i-Ḥuṭṭī* | `ḥ` | `/ħ ~ h/` | Adabi `[ħ]`, Bazaar `[h]` |\n| خ | *Xe* | `x` | `/x/` | Voiceless velar fricative |\n| د | *Dāl* | `d` | `/d̪/` | Dental; `دھ` = `dh` `/d̪ʰ/` |\n| ڈ | *Ḍāl* | `ḍ` | `/d/` | Soft apico-alveolar; `ڈھ` = `ḍh` `/dʰ/` |\n| ذ | *Zāl* | `z` | `/z/` | Arabic loans |\n| ر | *",
+    "grammarSummary": "# 4. Complete Grammar (Morphology & Syntax)\n\nZaban-i-Bohra's morphosyntactic skeleton is **colloquial Surti-Randeri Gujarati**, preserving its exact split-ergativity, postpositional case system, contracted past tense, and compound verb chains while seamlessly absorbing Persian *izafat*, Arabic plurals, and Urdu-style conjunct verbs.\n\n---\n\n## 4.1 Nouns\n\n### Gender\nZaban-i-Bohra inherits Gujarati's **three-way gender system** (Masculine, Feminine, Neuter), with Neuter functioning as the default inanimate/citation gender in Bazaar agreement:\n- **Masculine:** Typically ends in `-o` (*chhokro* 'boy', *kamro* 'room') or consonant (*ādmi* 'man', *bāzār* 'market', *sambūg* 'boat').\n- **Feminine:** Typically ends in `-i` (*chhokri* 'girl', *chāvi* 'key', *bālti* 'bucket', *khirki* 'window') or Arabic/Persian `-at / -a` (*barakat* 'blessing', *tijārat* 'trade', *gahwa* 'coffee').\n- **Neuter:** Typically ends in `-u` (*kapru* 'cloth', *kām* 'work', *pāni* 'water' [invariant]). Used as the default agreement on past transitive verbs when the object is unmarked or takes `ne`.\n\n### Number (Plurals)\n1. **Native Productive Plurals (Bazaar & Adabi):**\n   - Masc. `-o` → **`-ā`**: *kamro* → *kamrā* (\"rooms\"), *chhokro* → *chhokrā* (\"boys\")\n   - Neuter `-u` → **`-ā`**: *kapru* → *kaprā* (\"clothes\"), *navu* → *navā* (\"new\", pl.)\n   - Fem. `-i` & consonant-final nouns → **`-o`** (or `-on` in colloquial oblique/subject *lokon*): *kitāb* → *kitābo* (\"books\"), *dukān* → *dukāno* (\"shops\"), *lok* → *loko / lokon* (\"people\")\n2. **Persian Plurals (Adabi & Polite Speech):**\n   - Animate **`-ān`**: *tājirān* (\"merchants\"), *buzurgān* (\"elders\"), *dostān* (\"friends\")\n   - Inanimate **`-hā`**: *sāl-hā* (\"years\"), *šahr-hā* (\"cities\")\n3. **Arabic Plurals (Adabi & High-Frequency Loans):**\n   - Sound feminine **`-āt`**: *ḥāl* → *ḥālāt*, *mushkil* → *mushkilāt*, *xabar* → *axbār / xabrāt*\n   - Broken plurals: *kitāb* → *kutub*, *tājir* → *tujjār*, *fals* → *fulūs*, *qirš* → *qurūš*, *waqt* → *awqāt*\n\n### Oblique Case & Postpositions\nOnly `-o` masculine and `-u` neuter nouns inflect in the oblique singular (`-o / -u` → **`-ā`**) before a postposition (*kamro* → *kamrā mã* \"in the room\"). All other nouns remain invariant.\n\n| Postposition | Script | Function | Example |\n| :--- | :---: | :--- | :--- |\n| **`e`** | اے | Ergative (agent of past transitive) | *e ādmi e* (اے آدمی اے) — \"that man (erg.)\" |\n| **`ne`** | نے | Dative / Specific Accusative | *mane* (منے) — \"to me\"; *tājir ne* — \"to the merchant\" |\n| **`mã`** | ماں | Locative (\"in, inside\") | *kamrā mã* (کمرا ماں) — \"in the room\" |\n| **`par` / `upar`** | پر / اوپر | Superessive (\"on, at, upon\") | *mārā par* (مارا پر) — \"at me\"; *mez par* — \"on the table\" |\n| **`thi`** | تھی | Ablative / Instrumental (\"from, by, than\") | *ghar-thi* (گھر تھی) — \"from home\"; *bandar-thi* — \"from the port\" |\n| **`sāthe`** | ساتھے | Comitative (\"with\") | *amārā sāthe* — \"with us\" |\n| **`wāste` / `māṭe`** | واسطے / ماٹے | Benefactive (\"for\") | *tārā wāste* (تارا واسطے) — \"for you\" |\n| **`pāse`** | پاسے | Proximity / Possession (\"near, with\") | *mārā pāse* — \"with me / I have\" |\n| **`no / ni / nu / nā`** | نو / نی / نو / نا | Genitive (\"of\"; agrees with head noun) | *Rānder nu bandar* — \"the port of Rander\" |\n\n### The Persian *Izafat* (`-i-`)\nProductive in Adabi speech and fixed Bazaar collocations to link head noun + modifier or possessor:\n- **Noun + Adjective:** *dil-i-wafā* (دلِ وفا, \"faithful heart\"), *mizāj-i-xarāb* (مزاجِ خراب, \"bad mood\"), *baḥr-i-Arab* (بحرِ عرب, \"Arabian Sea\").\n- **Noun + Possessor:** *Zabān-i-Bohra* (زبانِ بوہرہ), *Šahr-i-Rānder* (شہرِ راندیر), *daryā-i-Tāpi* (دریائے تاپی), *tājirān-i-Yaman* (تاجرانِ یمن).\n\n---\n\n## 4.2 Pronouns & Demonstratives\n\nDirectly reflects the Randeri substrate: Gujarati core forms blended with Urdu-influenced `maĩ` and reflexive `apnā`, plus `loko / lokon` as the 3rd-person pluralizer.\n\n| Person | Direct | Ergative | Dative / Acc. | Possessive (m / f / n / pl) |\n| :--- | :--- | :--- | :--- | :--- |\n| **1sg** (\"I\") | *hũ* (ہوں) / *maĩ* (میں) | *maĩ* (میں) / *me* (مے) | *mane* (منے) | *māro / māri / māru / mārā* |\n| **2sg (fam.)** (\"you\") | *tu* (تو) | *te* (تے) | *tane* (تنے) | *t"
+  }
+}
