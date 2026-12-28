@@ -14,18 +14,24 @@ const lexicon = lexiconJson as LexiconData;
 const calibration = (calibrationJson as { sentences: CalibrationSentence[] })
   .sentences;
 
-const DEFAULT_PRIMARY_MODEL = "gemini-3.8-flash";
 const FALLBACK_MODELS = [
-  "gemini-3.8-flash",
-  "gemini-flash-latest",
+  "gemini-flash-lite-latest",
   "gemini-3.5-flash-lite",
-  "gemini-2.5-flash",
-  "gemini-2.5-flash-lite",
+  "gemini-3.5-flash",
+  "gemini-3.6-flash",
+  "gemini-3.7-flash",
+  "gemini-3.8-flash",
 ];
 
-function delay(ms: number): Promise<void> {
-  return new Promise((resolve) => setTimeout(resolve, ms));
-}
+const PER_ATTEMPT_TIMEOUT_MS = 5_000;
+const TOTAL_CHAIN_BUDGET_MS = 20_000;
+const COOLDOWN_MS = 60_000;
+
+// Lightweight in-memory model memory (per warm serverless instance)
+let lastWorkingModel: string | null = null;
+const deadModels = new Set<string>();
+const noThinkingBudgetModels = new Set<string>();
+const modelCooldownUntil = new Map<string, number>();
 
 const RequestSchema = z.object({
   text: z.string().trim().min(1).max(400),
@@ -93,15 +99,51 @@ function checkRateLimit(ip: string): boolean {
   return true;
 }
 
-function sanitizeModelName(raw: string | undefined): string {
-  if (!raw) return DEFAULT_PRIMARY_MODEL;
+function sanitizeOptionalModelName(raw: string | undefined): string | null {
+  if (!raw) return null;
   const cleaned = raw
     .trim()
     .replace(/^["']+|["']+$/g, "")
     .trim()
     .replace(/^models\//i, "")
     .trim();
-  return cleaned || DEFAULT_PRIMARY_MODEL;
+  return cleaned || null;
+}
+
+function shortModelName(model: string): string {
+  return model.replace(/^gemini-/, "").replace(/-latest$/, "");
+}
+
+function buildOrderedCandidates(envModel: string | null): string[] {
+  const now = Date.now();
+  const base = Array.from(
+    new Set([
+      ...(lastWorkingModel ? [lastWorkingModel] : []),
+      ...(envModel ? [envModel] : []),
+      ...FALLBACK_MODELS,
+    ])
+  ).filter((m) => !deadModels.has(m));
+
+  const ready: string[] = [];
+  const cooling: Array<{ model: string; until: number }> = [];
+
+  for (const m of base) {
+    const until = modelCooldownUntil.get(m);
+    if (until && until > now) {
+      cooling.push({ model: m, until });
+    } else {
+      if (until) modelCooldownUntil.delete(m);
+      ready.push(m);
+    }
+  }
+
+  if (ready.length > 0) {
+    return ready;
+  }
+
+  // If every non-dead model is in cooldown, probe the two whose cooldowns expire soonest
+  cooling.sort((a, b) => a.until - b.until);
+  return cooling.slice(0, 2).map((c) => c.model);
 }
 
 function retrieveRelevantLexicon(inputText: string): string {
@@ -178,6 +220,18 @@ async function callGeminiModel(
   );
 }
 
+async function extractTruncatedGoogleError(res: Response): Promise<string> {
+  try {
+    const errJson = (await res.json()) as GeminiResponse;
+    if (errJson?.error?.message) {
+      return String(errJson.error.message).replace(/\s+/g, " ").slice(0, 140);
+    }
+  } catch {
+    // ignore parse failure
+  }
+  return "";
+}
+
 export async function POST(req: NextRequest) {
   const apiKey = process.env.GEMINI_API_KEY?.trim();
   if (!apiKey) {
@@ -224,10 +278,19 @@ export async function POST(req: NextRequest) {
     .join("\n");
 
   const ragLexicon = retrieveRelevantLexicon(effectiveInput);
-  const primaryModel = sanitizeModelName(process.env.GEMINI_MODEL);
-  const candidateModels = Array.from(
-    new Set([primaryModel, ...FALLBACK_MODELS])
-  );
+  const envModel = sanitizeOptionalModelName(process.env.GEMINI_MODEL);
+  const candidateModels = buildOrderedCandidates(envModel);
+
+  if (candidateModels.length === 0) {
+    return NextResponse.json(
+      {
+        error: "No live Gemini models available",
+        fallback: "offline",
+        fallback_reason: "all-models-404",
+      },
+      { status: 502 }
+    );
+  }
 
   const systemPrompt = `You are the authoritative Zaban-i-Bohra (زبانِ بوہرہ) linguistic translator.
 STRICT RULES:
@@ -281,194 +344,186 @@ Respond ONLY with valid JSON matching this exact schema:
       ? `Translate this English sentence into natural ${register}-register Zaban-i-Bohra:\n"${effectiveInput}"`
       : `Translate this Zaban-i-Bohra input into natural English and provide a full word-by-word interlinear breakdown (register context: ${register}):\n"${effectiveInput}"`;
 
-  let activeModel = primaryModel;
-  let lastTransientReason = "";
-  try {
-    let res: Response | null = null;
+  const chainStart = Date.now();
+  const attemptFailures: string[] = [];
+  let lastHttpStatus = 503;
 
-    for (let i = 0; i < candidateModels.length; i++) {
-      activeModel = candidateModels[i];
-      const attemptController = new AbortController();
-      const attemptTimeout = setTimeout(() => attemptController.abort(), 7_500);
+  for (let i = 0; i < candidateModels.length; i++) {
+    const remainingBudget = TOTAL_CHAIN_BUDGET_MS - (Date.now() - chainStart);
+    if (remainingBudget < 1_000) {
+      attemptFailures.push("budget:exhausted");
+      break;
+    }
 
-      try {
+    const activeModel = candidateModels[i];
+    const shortLabel = shortModelName(activeModel);
+    const timeoutMs = Math.min(PER_ATTEMPT_TIMEOUT_MS, remainingBudget);
+    const attemptController = new AbortController();
+    const attemptTimeout = setTimeout(() => attemptController.abort(), timeoutMs);
+
+    let res: Response;
+    try {
+      const tryThinkingBudget = !noThinkingBudgetModels.has(activeModel);
+      res = await callGeminiModel(
+        activeModel,
+        apiKey,
+        systemPrompt,
+        userPrompt,
+        tryThinkingBudget,
+        attemptController.signal
+      );
+
+      // If model rejects thinkingConfig with HTTP 400, remember and retry without it
+      if (res.status === 400 && tryThinkingBudget) {
+        const errMsg400 = await extractTruncatedGoogleError(res);
+        console.warn(
+          `[/api/translate] Model ${activeModel} returned HTTP 400 with thinkingBudget (${errMsg400 || "bad request"}); caching no-thinkingBudget and retrying`
+        );
+        noThinkingBudgetModels.add(activeModel);
         res = await callGeminiModel(
           activeModel,
           apiKey,
           systemPrompt,
           userPrompt,
-          true,
+          false,
           attemptController.signal
         );
-
-        // If model rejects thinkingConfig with HTTP 400, retry same model cleanly without thinkingConfig
-        if (res.status === 400) {
-          res = await callGeminiModel(
-            activeModel,
-            apiKey,
-            systemPrompt,
-            userPrompt,
-            false,
-            attemptController.signal
-          );
-        }
-      } catch (err) {
-        clearTimeout(attemptTimeout);
-        const isAbort = err instanceof Error && err.name === "AbortError";
-        lastTransientReason = isAbort
-          ? `Gemini timeout on ${activeModel}`
-          : `Gemini network error on ${activeModel}`;
-        console.warn(`[/api/translate] ${lastTransientReason}; advancing fallback chain`);
-        res = null;
-        if (i < candidateModels.length - 1) {
-          continue;
-        }
-        break;
-      } finally {
-        clearTimeout(attemptTimeout);
       }
+    } catch (err) {
+      clearTimeout(attemptTimeout);
+      const isAbort = err instanceof Error && err.name === "AbortError";
+      const code = isAbort ? "timeout" : "net-err";
+      attemptFailures.push(`${shortLabel}:${code}`);
+      console.warn(
+        `[/api/translate] Model ${activeModel} ${code} after ${timeoutMs}ms`
+      );
+      if (lastWorkingModel === activeModel) lastWorkingModel = null;
+      continue;
+    } finally {
+      clearTimeout(attemptTimeout);
+    }
 
-      // Advance to next model on 404, 503, or 429
-      if (
-        (res.status === 404 || res.status === 503 || res.status === 429) &&
-        i < candidateModels.length - 1
-      ) {
-        console.warn(
-          `[/api/translate] Model ${activeModel} returned HTTP ${res.status}; retrying with ${candidateModels[i + 1]}`
-        );
-        if (res.status === 503) {
-          await delay(400);
-        }
+    if (!res.ok) {
+      lastHttpStatus = res.status;
+      const apiMsg = await extractTruncatedGoogleError(res);
+      attemptFailures.push(`${shortLabel}:${res.status}`);
+      console.warn(
+        `[/api/translate] Model ${activeModel} HTTP ${res.status}${apiMsg ? ` — ${apiMsg}` : ""}`
+      );
+
+      if (res.status === 404) {
+        deadModels.add(activeModel);
+        if (lastWorkingModel === activeModel) lastWorkingModel = null;
         continue;
       }
-      break;
-    }
-
-    if (!res || !res.ok) {
-      const status = res?.status ?? 503;
-      let apiMsg = "";
-      try {
-        const errJson = (await res?.json()) as GeminiResponse | undefined;
-        apiMsg = errJson?.error?.message
-          ? ` (${String(errJson.error.message).slice(0, 80)})`
-          : "";
-      } catch {
-        // ignore parse failure
+      if (res.status === 429 || res.status === 503) {
+        modelCooldownUntil.set(activeModel, Date.now() + COOLDOWN_MS);
+        if (lastWorkingModel === activeModel) lastWorkingModel = null;
+        continue;
       }
-      console.error(
-        `[/api/translate] Gemini API HTTP ${status} for model=${activeModel}${apiMsg}`
-      );
-      const shortReason = !res && lastTransientReason
-        ? lastTransientReason
-        : status === 404
-        ? `Model ${activeModel} not found (HTTP 404)`
-        : status === 400 || status === 403
-        ? `Gemini API key or model ${activeModel} rejected (HTTP ${status})`
-        : status === 429
-        ? `Gemini quota/rate limit on ${activeModel} (HTTP 429)`
-        : status === 503
-        ? `Gemini temporarily busy on ${activeModel} (HTTP 503)`
-        : `Gemini error on ${activeModel} (HTTP ${status})`;
-      return NextResponse.json(
-        {
-          error: shortReason,
-          fallback: "offline",
-          fallback_reason: shortReason,
-        },
-        { status: status === 503 ? 503 : 502 }
-      );
+      if (res.status === 401 || res.status === 403) {
+        // API key rejected — no point burning remaining models
+        break;
+      }
+      continue;
     }
 
-    const data = (await res.json()) as GeminiResponse;
-    const parts = data?.candidates?.[0]?.content?.parts ?? [];
-    // Filter out thinking parts (part.thought === true) before reading JSON text
-    const textPart = parts.find((p) => p.thought !== true && typeof p.text === "string");
-    const rawText = textPart?.text
-      ?.trim()
-      .replace(/^```json\s*/i, "")
-      .replace(/^```\s*/i, "")
-      .replace(/\s*```$/i, "")
-      .trim();
-
-    if (!rawText) {
-      console.error(
-        `[/api/translate] Empty non-thought response from model=${activeModel}`
+    // Parse & validate successful HTTP 200 payload; if malformed, advance failover chain
+    try {
+      const data = (await res.json()) as GeminiResponse;
+      const parts = data?.candidates?.[0]?.content?.parts ?? [];
+      const textPart = parts.find(
+        (p) => p.thought !== true && typeof p.text === "string"
       );
-      return NextResponse.json(
-        {
-          error: `Empty response from ${activeModel}`,
-          fallback: "offline",
-          fallback_reason: `Empty response from ${activeModel}`,
-        },
-        { status: 502 }
-      );
-    }
+      const rawText = textPart?.text
+        ?.trim()
+        .replace(/^```json\s*/i, "")
+        .replace(/^```\s*/i, "")
+        .replace(/\s*```$/i, "")
+        .trim();
 
-    const aiJson = JSON.parse(rawText);
-    const validated = AiOutputSchema.safeParse(aiJson);
-    if (!validated.success) {
-      console.error(
-        `[/api/translate] JSON schema mismatch from model=${activeModel}`
-      );
-      return NextResponse.json(
-        {
-          error: `Schema validation failed on ${activeModel}`,
-          fallback: "offline",
-          fallback_reason: `AI schema mismatch (${activeModel})`,
-        },
-        { status: 502 }
-      );
-    }
+      if (!rawText) {
+        attemptFailures.push(`${shortLabel}:empty`);
+        console.warn(`[/api/translate] Empty non-thought response from ${activeModel}`);
+        continue;
+      }
 
-    const out = validated.data;
-    const { cleaned, wasSanitized } = sanitizeAiScript(out.translation_script);
-    let anySanitized = wasSanitized;
+      const aiJson = JSON.parse(rawText);
+      const validated = AiOutputSchema.safeParse(aiJson);
+      if (!validated.success) {
+        attemptFailures.push(`${shortLabel}:schema`);
+        console.warn(`[/api/translate] JSON schema mismatch from ${activeModel}`);
+        continue;
+      }
 
-    const sanitizedBreakdown = out.word_breakdown.map((tok) => {
-      const s = sanitizeAiScript(tok.surface_script);
-      if (s.wasSanitized) anySanitized = true;
-      return {
-        ...tok,
-        surface_script: s.cleaned,
-        etymology: (lexicon.allowed_etymology_tags.includes(
-          tok.etymology as (typeof lexicon.allowed_etymology_tags)[number]
-        )
-          ? tok.etymology
-          : "Unknown") as TranslationResponse["word_breakdown"][number]["etymology"],
+      // Success! Cache this working model for the next request
+      lastWorkingModel = activeModel;
+      modelCooldownUntil.delete(activeModel);
+
+      const out = validated.data;
+      const { cleaned, wasSanitized } = sanitizeAiScript(out.translation_script);
+      let anySanitized = wasSanitized;
+
+      const sanitizedBreakdown = out.word_breakdown.map((tok) => {
+        const s = sanitizeAiScript(tok.surface_script);
+        if (s.wasSanitized) anySanitized = true;
+        return {
+          ...tok,
+          surface_script: s.cleaned,
+          etymology: (lexicon.allowed_etymology_tags.includes(
+            tok.etymology as (typeof lexicon.allowed_etymology_tags)[number]
+          )
+            ? tok.etymology
+            : "Unknown") as TranslationResponse["word_breakdown"][number]["etymology"],
+        };
+      });
+
+      let altRegister = out.alt_register;
+      if (altRegister) {
+        const altClean = sanitizeAiScript(altRegister.script);
+        if (altClean.wasSanitized) anySanitized = true;
+        altRegister = { ...altRegister, script: altClean.cleaned };
+      }
+
+      const responsePayload: TranslationResponse = {
+        translation_script: cleaned,
+        translation_roman: out.translation_roman,
+        translation_english: out.translation_english,
+        ipa: out.ipa,
+        register_used: out.register_used,
+        alt_register: altRegister,
+        did_you_mean: dym?.hasIssues ? dym : null,
+        word_breakdown: sanitizedBreakdown,
+        grammar_note: out.grammar_note,
+        engine: "ai-grounded",
+        model_used: activeModel,
+        post_sanitized: anySanitized,
       };
-    });
 
-    let altRegister = out.alt_register;
-    if (altRegister) {
-      const altClean = sanitizeAiScript(altRegister.script);
-      if (altClean.wasSanitized) anySanitized = true;
-      altRegister = { ...altRegister, script: altClean.cleaned };
+      return NextResponse.json(responsePayload);
+    } catch (parseErr) {
+      attemptFailures.push(`${shortLabel}:parse`);
+      console.warn(
+        `[/api/translate] Parse error on ${activeModel}: ${
+          parseErr instanceof Error ? parseErr.message.slice(0, 100) : "unknown"
+        }`
+      );
+      continue;
     }
-
-    const responsePayload: TranslationResponse = {
-      translation_script: cleaned,
-      translation_roman: out.translation_roman,
-      translation_english: out.translation_english,
-      ipa: out.ipa,
-      register_used: out.register_used,
-      alt_register: altRegister,
-      did_you_mean: dym?.hasIssues ? dym : null,
-      word_breakdown: sanitizedBreakdown,
-      grammar_note: out.grammar_note,
-      engine: "ai-grounded",
-      post_sanitized: anySanitized,
-    };
-
-    return NextResponse.json(responsePayload);
-  } catch (err) {
-    const isAbort = err instanceof Error && err.name === "AbortError";
-    const reason = isAbort
-      ? `Gemini timeout on ${activeModel}`
-      : `Gemini network/parse error on ${activeModel}`;
-    console.error(`[/api/translate] ${reason}`);
-    return NextResponse.json(
-      { error: reason, fallback: "offline", fallback_reason: reason },
-      { status: 504 }
-    );
   }
+
+  const compactSummary =
+    attemptFailures.length > 0
+      ? attemptFailures.join(", ")
+      : "all models unavailable";
+  console.error(`[/api/translate] All Gemini attempts failed: ${compactSummary}`);
+
+  return NextResponse.json(
+    {
+      error: compactSummary,
+      fallback: "offline",
+      fallback_reason: compactSummary,
+    },
+    { status: lastHttpStatus === 503 ? 503 : 502 }
+  );
 }

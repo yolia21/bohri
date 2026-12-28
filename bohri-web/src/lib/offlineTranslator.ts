@@ -443,6 +443,8 @@ function findStrictLexiconMatch(word: string): LexiconEntry | undefined {
     if (segments.includes(w) || segments.includes(`to ${w}`)) return e;
   }
   for (const e of lexicon.entries) {
+    // Do not map bare English "none" (e.g. in "none other than") to Yemeni mā bīš ("no problem / there is none")
+    if (w === "none" && e.romanization === "mā bīš") continue;
     const segments = stripParens(e.meaning)
       .toLowerCase()
       .split(/[,;/]/)

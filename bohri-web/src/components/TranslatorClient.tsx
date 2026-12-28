@@ -296,24 +296,46 @@ export function TranslatorClient() {
               ))}
             </div>
 
-            {result && (
-              <span
-                title={result.fallback_reason || undefined}
-                className={`inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-[11px] font-semibold ${
-                  result.engine === "ai-grounded"
-                    ? "bg-emerald-500/15 text-emerald-800 dark:text-emerald-300"
-                    : "bg-amber-500/15 text-amber-900 dark:text-amber-300"
-                }`}
-              >
-                <Sparkles className="h-3 w-3 shrink-0" />
-                <span>
-                  {result.engine === "ai-grounded"
-                    ? "AI Grounded Mode"
-                    : result.fallback_reason
-                    ? `Offline Mode · ${result.fallback_reason}`
-                    : "Offline Dictionary Mode"}
-                </span>
+            {loading ? (
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-[var(--bg-subtle)] px-2.5 py-1 text-[11px] font-medium text-[var(--ink-muted)]">
+                <Loader2 className="h-3 w-3 shrink-0 animate-spin" />
+                <span>Translating…</span>
               </span>
+            ) : (
+              result && (
+                <span
+                  title={
+                    result.engine === "ai-grounded"
+                      ? result.model_used
+                        ? `Model: ${result.model_used}`
+                        : "AI Grounded Mode"
+                      : result.fallback_reason || undefined
+                  }
+                  className={`inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-[11px] font-semibold ${
+                    result.engine === "ai-grounded"
+                      ? "bg-emerald-500/15 text-emerald-800 dark:text-emerald-300"
+                      : "bg-amber-500/15 text-amber-900 dark:text-amber-300"
+                  }`}
+                >
+                  <Sparkles className="h-3 w-3 shrink-0" />
+                  <span>
+                    {result.engine === "ai-grounded" ? (
+                      <>
+                        AI Grounded Mode
+                        {result.model_used && (
+                          <span className="ml-1 font-normal opacity-75">
+                            · {result.model_used.replace(/^gemini-/, "")}
+                          </span>
+                        )}
+                      </>
+                    ) : result.fallback_reason ? (
+                      `Offline Mode · ${result.fallback_reason}`
+                    ) : (
+                      "Offline Dictionary Mode"
+                    )}
+                  </span>
+                </span>
+              )
             )}
           </div>
         </div>
