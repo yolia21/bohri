@@ -1,8 +1,8 @@
-# 5. Core Lexicon (649 Entries)
+# 5. Core Lexicon (824 Entries)
 
-Synchronized 1:1 with `lexicon.json` (v2.3). Every entry specifies Perso-Arabic script (no `ڑ`, standard Perso-Arabic `ی` and `ک`), Romanization, IPA, English meaning, part of speech, register (`Bazaar`, `Adabi`, or `Both`), era-specific etymology tag, and optional relay/origin note.
+Synchronized 1:1 with `lexicon.json` (v2.4). Every entry specifies Perso-Arabic script (no `ڑ`, standard Perso-Arabic `ی` and `ک`), Romanization, IPA, English meaning, part of speech, register (`Bazaar`, `Adabi`, or `Both`), era-specific etymology tag, and optional relay/origin note.
 
-## 5.1 Family & People (80 Entries)
+## 5.1 Family & People (82 Entries)
 
 | Script | Romanization | IPA | English Meaning | POS | Register | Etymology | Notes |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
@@ -86,8 +86,10 @@ Synchronized 1:1 with `lexicon.json` (v2.3). Every entry specifies Perso-Arabic 
 | طبیب | **ṭabīb** | `/təbiːb/` | physician, doctor | `n.` | Adabi | `Classical/Shared Ar` |  |
 | یتیم | **yatīm** | `/jət̪iːm/` | orphan | `n.` | Both | `Classical/Shared Ar` |  |
 | ڈاکٹر | **ḍokṭar** | `/doːktəɾ/` | modern medical doctor | `n.` | Bazaar | `Modern Loan` |  |
+| جہبذ | **jahbaḏ** | `/dʒəhbəz̪/` | treasury banker, coin assayer | `n.` | Adabi | `Iraqi Ar 1225–1300s` |  |
+| خانجی | **xānji** | `/xɑːndʒiː/` | caravanserai keeper, merchant innkeeper | `n.` | Bazaar | `Iraqi Ar 1225–1300s` |  |
 
-## 5.2 Home, Architecture & Daily Life (160 Entries)
+## 5.2 Home, Architecture & Daily Life (179 Entries)
 
 | Script | Romanization | IPA | English Meaning | POS | Register | Etymology | Notes |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
@@ -244,15 +246,34 @@ Synchronized 1:1 with `lexicon.json` (v2.3). Every entry specifies Perso-Arabic 
 | حصیر | **ḥaṣīr** | `/həsiːɾ/` | woven reed floor mat | `n.` | Bazaar | `Basra Ar 1600s–1700s` |  |
 | توال | **tuvāl** | `/t̪ʊʋɑːl/` | bath or hand towel | `n.` | Bazaar | `Port 1510s–1600s` | Portuguese toalha via Gujarat coastal contact |
 | استری | **istri** | `/ɪst̪ɾiː/` | clothes pressing iron | `n.` | Both | `Port 1510s–1600s` | Portuguese estirar ('to stretch/press') in Gujarati/Urdu textile usage |
-| بٹن | **baṭan** | `/bətən/` | garment button | `n.` | Bazaar | `Port 1510s–1600s` | Portuguese botão, later reinforced by English button |
+| بوتام | **botām** | `/boːt̪ɑːm/` | garment button | `n.` | Bazaar | `Port 1510s–1600s` | Portuguese botão, attested in older Gujarati/Urdu/coastal Indian Ocean speech (later modern equivalent: baṭan < English button) |
 | الپن | **alpin** | `/əlpɪn/` | dressmaker's straight pin | `n.` | Bazaar | `Port 1510s–1600s` | Portuguese alfinete attested in coastal Gujarati |
 | بدن | **badan** | `/bəd̪ən/` | body, physique | `n.` | Both | `Classical/Shared Ar` |  |
 | جسم | **jism** | `/dʒɪsm/` | physical body | `n.` | Both | `Classical/Shared Ar` |  |
 | لباس | **libās** | `/lɪbɑːs/` | attire, dress, raiment | `n.` | Both | `Classical/Shared Ar` |  |
 | کفن | **kafan** | `/kəfən/` | burial shroud | `n.` | Both | `Classical/Shared Ar` |  |
 | ہسپتال | **haspatāl** | `/həspət̪ɑːl/` | modern hospital | `n.` | Bazaar | `Modern Loan` |  |
+| توو | **tavo** | `/t̪əʋoː/` | iron griddle pan for flatbread | `n.` | Bazaar | `Guj` |  |
+| کڈھائی | **kaḍhāi** | `/kədʰɑːiː/` | deep iron frying wok | `n.` | Bazaar | `Guj` |  |
+| تپیلی | **tapeli** | `/t̪əpeːliː/` | flat-bottomed metal cooking pot | `n.` | Bazaar | `Guj` |  |
+| ویلن | **velan** | `/ʋeːlən/` | wooden rolling pin (de-retroflexed) | `n.` | Bazaar | `Guj` |  |
+| پاٹلو | **pāṭlo** | `/pɑːtloː/` | low wooden rolling board | `n.` | Bazaar | `Guj` |  |
+| کرچھو | **karchho** | `/kəɾtʃʰoː/` | deep serving ladle | `n.` | Bazaar | `Guj` |  |
+| چھنی | **chhanni** | `/tʃʰənniː/` | kitchen sieve, strainer | `n.` | Bazaar | `Guj` |  |
+| کھانڈو | **khāndo** | `/kʰɑːnd̪oː/` | stone spice mortar and pestle | `n.` | Bazaar | `Guj` |  |
+| ماٹلو | **māṭlu** | `/mɑːtlʊ/` | earthenware cooling water pot | `n.` | Bazaar | `Guj` |  |
+| واٹکی | **vāṭki** | `/ʋɑːtkiː/` | small metal curry bowl | `n.` | Bazaar | `Guj` |  |
+| ڈھانکن | **dhãkan** | `/dʰɑ̃ːkən/` | pot lid, vessel cover (de-retroflexed) | `n.` | Bazaar | `Guj` |  |
+| دیگ | **deg** | `/d̪eːg/` | large tinned-copper feast cauldron | `n.` | Both | `Farsi 1400s–1750s` |  |
+| دیگچی | **degchi** | `/d̪eːgtʃiː/` | medium copper cooking saucepan | `n.` | Both | `Farsi 1400s–1750s` |  |
+| تندور | **tandūr** | `/t̪ənd̪uːɾ/` | cylindrical clay baking oven | `n.` | Both | `Farsi 1400s–1750s` |  |
+| کفگیر | **kafgīr** | `/kəfgiːɾ/` | perforated skimming ladle | `n.` | Both | `Farsi 1400s–1750s` |  |
+| سیخ | **sīx** | `/siːx/` | iron roasting skewer | `n.` | Both | `Farsi 1400s–1750s` |  |
+| صینیہ | **ṣīniya** | `/siːnɪjə/` | round brass coffee serving tray | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| طاولہ | **ṭāwla** | `/t̪ɑːʋlə/` | merchant counter, low dining table | `n.` | Bazaar | `Levantine Ar 1500s–1750s` |  |
+| کیٹلی | **keṭli** | `/keːtliː/` | tea kettle | `n.` | Bazaar | `Modern Loan` | English kettle (19th-century port and household loan) |
 
-## 5.3 Trade, Finance & Sea (62 Entries)
+## 5.3 Trade, Finance & Sea (114 Entries)
 
 | Script | Romanization | IPA | English Meaning | POS | Register | Etymology | Notes |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
@@ -318,8 +339,60 @@ Synchronized 1:1 with `lexicon.json` (v2.3). Every entry specifies Perso-Arabic 
 | بلم | **balam** | `/bələm/` | Basra wooden riverboat, estuary craft | `n.` | Both | `Basra Ar 1600s–1700s` |  |
 | ٹرین | **ṭren** | `/tɾeːn/` | railway train | `n.` | Bazaar | `Modern Loan` |  |
 | بینک | **bank** | `/bəŋk/` | modern bank | `n.` | Bazaar | `Modern Loan` |  |
+| من | **man** | `/mən/` | maund (traditional Gujarat weight unit, de-retroflexed) | `n.` | Both | `Guj` |  |
+| سیر | **ser** | `/seːɾ/` | seer (traditional mercantile weight unit) | `n.` | Both | `Guj` |  |
+| پائی | **pāi** | `/pɑːiː/` | small copper coin, quarter-anna | `n.` | Bazaar | `Guj` |  |
+| گانٹھ | **gãṭh** | `/gɑ̃ːtʰ/` | tied bale, corded cargo bundle | `n.` | Bazaar | `Guj` |  |
+| کوٹھلو | **koṭhlo** | `/koːtʰloː/` | coarse gunny sack for grain or spice | `n.` | Bazaar | `Guj` |  |
+| ہلیسو | **halesu** | `/həleːsʊ/` | wooden boat oar, paddle | `n.` | Bazaar | `Guj` |  |
+| ترازو | **tarāzū** | `/t̪əɾɑːzuː/` | hanging balance scale | `n.` | Both | `Farsi 1400s–1750s` |  |
+| گز | **gaz** | `/gəz/` | yard, cloth-measuring rod | `n.` | Both | `Farsi 1400s–1750s` |  |
+| بستہ | **basta** | `/bəst̪ə/` | wrapped parcel, cloth bundle | `n.` | Both | `Farsi 1400s–1750s` |  |
+| نرخ | **nirx** | `/nɪɾx/` | official market price, tariff rate | `n.` | Both | `Farsi 1400s–1750s` |  |
+| سود | **sūd** | `/suːd̪/` | profit, commercial return | `n.` | Both | `Farsi 1400s–1750s` |  |
+| نقصان | **nuqsān** | `/nʊqsɑːn/` | loss, commercial deficit | `n.` | Both | `Farsi 1400s–1750s` |  |
+| قرض | **qarz** | `/qəɾz/` | debt, mercantile loan | `n.` | Both | `Farsi 1400s–1750s` |  |
+| مہر | **muhr** | `/mʊhɾ/` | signet seal, wax stamp | `n.` | Both | `Farsi 1400s–1750s` |  |
+| رسید | **rasīd** | `/ɾəsiːd̪/` | written payment receipt | `n.` | Both | `Farsi 1400s–1750s` |  |
+| دستاویز | **dastāwez** | `/d̪əst̪ɑːʋeːz/` | commercial deed, signed bond | `n.` | Adabi | `Farsi 1400s–1750s` |  |
+| خرچ | **xarč** | `/xəɾtʃ/` | expense, voyage outlay | `n.` | Both | `Farsi 1400s–1750s` |  |
+| آمدنی | **āmadani** | `/ɑːməd̪əniː/` | income, port revenue | `n.` | Both | `Farsi 1400s–1750s` |  |
+| لنگر | **langar** | `/ləŋgəɾ/` | ship's iron anchor | `n.` | Both | `Farsi 1400s–1750s` |  |
+| سکان | **sukkān** | `/sʊkkɑːn/` | rudder, ship's helm | `n.` | Both | `Farsi 1400s–1750s` |  |
+| دکل | **dakal** | `/d̪əkəl/` | ship's mast | `n.` | Both | `Farsi 1400s–1750s` |  |
+| بندرگاہ | **bandargāh** | `/bənd̪əɾgɑːh/` | major seaport, anchorage | `n.` | Adabi | `Farsi 1400s–1750s` |  |
+| کاروان | **kārwān** | `/kɑːɾʋɑːn/` | overland merchant caravan | `n.` | Both | `Farsi 1400s–1750s` |  |
+| انبار | **anbār** | `/ənbɑːɾ/` | port warehouse, spice granary | `n.` | Both | `Farsi 1400s–1750s` |  |
+| شراع | **širā'** | `/ʃɪɾɑː/` | lateen dhow sail | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| دقل | **dagal** | `/d̪əgəl/` | wooden dhow mast (Yemeni /g/) | `n.` | Bazaar | `Yemeni Ar 1500s–1720s` |  |
+| مجداف | **mijdāf** | `/mɪdʒd̪ɑːf/` | wooden dhow oar | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| بروسی | **barūsi** | `/bəɾuːsiː/` | grapnel iron dhow anchor | `n.` | Bazaar | `Yemeni Ar 1500s–1720s` |  |
+| حقہ | **ḥugga** | `/hʊggə/` | mariner's magnetic compass box (Yemeni /g/) | `n.` | Bazaar | `Yemeni Ar 1500s–1720s` |  |
+| حمولہ | **ḥamūla** | `/həmuːlə/` | ship's cargo tonnage, freight load | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| نول | **nol** | `/noːl/` | maritime freight charge, sea passage fare | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| قبطان | **gubṭān** | `/gʊbt̪ɑːn/` | ship captain, master mariner (Yemeni /g/) | `n.` | Bazaar | `Yemeni Ar 1500s–1720s` |  |
+| بالہ | **bāla** | `/bɑːlə/` | compressed cotton or silk shipping bale | `n.` | Both | `Levantine Ar 1500s–1750s` |  |
+| قفص | **qafaṣ** | `/qəfəs/` | slatted wooden shipping crate | `n.` | Both | `Levantine Ar 1500s–1750s` |  |
+| مصرف | **maṣraf** | `/məsɾəf/` | exchange counter, commercial expenditure | `n.` | Both | `Levantine Ar 1500s–1750s` |  |
+| وقیہ | **waqīya** | `/ʋəqiːjə/` | Levantine oqiyya spice weight unit | `n.` | Both | `Levantine Ar 1500s–1750s` |  |
+| قفیز | **qafīz** | `/qəfiːz/` | medieval Iraqi dry grain measure | `n.` | Adabi | `Iraqi Ar 1225–1300s` |  |
+| قیراط | **qīrāṭ** | `/qiːɾɑːt̪/` | carat, fractional gold and pearl weight | `n.` | Both | `Iraqi Ar 1225–1300s` |  |
+| مشحوف | **mašḥūf** | `/məʃhuːf/` | narrow pitched Mesopotamian river canoe | `n.` | Adabi | `Iraqi Ar 1225–1300s` |  |
+| مینا | **mīna** | `/miːnə/` | river-mouth seaport, harbor wharf | `n.` | Both | `Basra Ar 1600s–1700s` |  |
+| طراد | **ṭarrād** | `/t̪ərrɑːd̪/` | swift Basra estuary and marsh skiff | `n.` | Bazaar | `Basra Ar 1600s–1700s` |  |
+| پیپو | **pīpu** | `/piːpʊ/` | wooden cask, ship's water or oil barrel | `n.` | Bazaar | `Port 1510s–1600s` | Portuguese pipa ('cask, barrel'), attested in Gujarati and Indian Ocean shipping |
+| لیلام | **līlām** | `/liːlɑːm/` | public auction, port cargo sale | `n.` | Both | `Port 1510s–1600s` | Portuguese leilão ('auction'), attested in Gujarati līlām and coastal port commerce |
+| میزان | **mīzān** | `/miːzɑːn/` | merchant balance scale, measure of justice | `n.` | Adabi | `Classical/Shared Ar` |  |
+| قنطار | **qinṭār** | `/qɪnt̪ɑːɾ/` | hundredweight, quintal bulk cargo measure | `n.` | Adabi | `Classical/Shared Ar` |  |
+| ربح | **ribḥ** | `/ɾɪbh/` | lawful commercial profit | `n.` | Adabi | `Classical/Shared Ar` |  |
+| خسارہ | **xasāra** | `/xəsɑːɾə/` | financial loss, maritime damage | `n.` | Both | `Classical/Shared Ar` |  |
+| دین | **dayn** | `/d̪əin/` | debt, financial obligation | `n.` | Adabi | `Classical/Shared Ar` |  |
+| امانت | **amānat** | `/əmɑːnət̪/` | entrusted deposit, safeguarded consignment | `n.` | Both | `Classical/Shared Ar` |  |
+| شرکت | **širkat** | `/ʃɪɾkət̪/` | mercantile partnership, trading venture | `n.` | Both | `Classical/Shared Ar` |  |
+| وثیقہ | **waṯīqa** | `/ʋəs̪iːqə/` | written contract, cargo manifest | `n.` | Adabi | `Classical/Shared Ar` |  |
+| اسٹیمر | **sṭīmar** | `/ɪstiːməɾ/` | steamship, ocean steamer | `n.` | Both | `Modern Loan` | English steamer (19th-century Indian Ocean shipping loan) |
 
-## 5.4 Food, Coffee, Spice & Market (45 Entries)
+## 5.4 Food, Coffee, Spice & Market (115 Entries)
 
 | Script | Romanization | IPA | English Meaning | POS | Register | Etymology | Notes |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
@@ -368,8 +441,78 @@ Synchronized 1:1 with `lexicon.json` (v2.3). Every entry specifies Perso-Arabic 
 | بٹاٹو | **baṭāṭu** | `/bətɑːtʊ/` | potato | `n.` | Bazaar | `Port 1510s–1600s` | Portuguese batata (ult. Taíno via New World coastal trade) |
 | اناناس | **anānās** | `/ənɑːnɑːs/` | pineapple | `n.` | Both | `Port 1510s–1600s` | Portuguese ananás (ult. Tupi nanas via Gujarat coastal trade) |
 | تماکو | **tamāku** | `/t̪əmɑːkʊ/` | tobacco | `n.` | Bazaar | `Port 1510s–1600s` | Portuguese tabaco (ult. Taíno via 16th-century coastal trade) |
+| کھاٹو | **khāṭu** | `/kʰɑːtʊ/` | sour, tart | `adj.` | Bazaar | `Guj` |  |
+| کڈوو | **kaḍvu** | `/kədʋʊ/` | bitter | `adj.` | Bazaar | `Guj` |  |
+| مولو | **molu** | `/moːlʊ/` | bland, unsalted (de-retroflexed) | `adj.` | Bazaar | `Guj` |  |
+| کاچو | **kāchu** | `/kɑːtʃʊ/` | raw, unripe, uncooked | `adj.` | Bazaar | `Guj` |  |
+| پاکو | **pāku** | `/pɑːkʊ/` | ripe, well-cooked | `adj.` | Bazaar | `Guj` |  |
+| واسی | **vāsi** | `/ʋɑːsiː/` | stale, day-old food | `adj.` | Bazaar | `Guj` |  |
+| اونو | **ūnu** | `/uːnʊ/` | piping hot (food or water) | `adj.` | Bazaar | `Guj` |  |
+| گھئو | **ghau** | `/gʰəʊ/` | wheat grain | `n.` | Bazaar | `Guj` |  |
+| باجری | **bājri** | `/bɑːdʒɾiː/` | pearl millet | `n.` | Bazaar | `Guj` |  |
+| چوکھا | **chokhā** | `/tʃoːkʰɑː/` | uncooked rice grains | `n.` | Bazaar | `Guj` |  |
+| گھی | **ghī** | `/gʰiː/` | clarified butter, ghee | `n.` | Both | `Guj` |  |
+| تیل | **tel** | `/t̪eːl/` | cooking oil, sesame oil | `n.` | Bazaar | `Guj` |  |
+| گول | **gol** | `/goːl/` | jaggery, unrefined cane sugar (de-retroflexed) | `n.` | Bazaar | `Guj` |  |
+| لون | **lūn** | `/luːn/` | coarse sea salt (de-retroflexed) | `n.` | Bazaar | `Guj` |  |
+| ہلدر | **haldar** | `/həld̪əɾ/` | turmeric root or powder | `n.` | Both | `Guj` |  |
+| جیرو | **jīru** | `/dʒiːɾʊ/` | cumin seed | `n.` | Bazaar | `Guj` |  |
+| رائی | **rāi** | `/ɾɑːiː/` | black mustard seed | `n.` | Bazaar | `Guj` |  |
+| میتھی | **methi** | `/meːt̪ʰiː/` | fenugreek seed or greens | `n.` | Bazaar | `Guj` |  |
+| لونگ | **lavang** | `/ləʋəŋg/` | clove spice | `n.` | Bazaar | `Guj` |  |
+| آدو | **ādu** | `/ɑːd̪ʊ/` | fresh ginger root | `n.` | Bazaar | `Guj` |  |
+| لسن | **lasan** | `/ləsən/` | garlic bulb (de-retroflexed) | `n.` | Bazaar | `Guj` |  |
+| کاندو | **kãdo** | `/kɑ̃ːd̪oː/` | onion | `n.` | Bazaar | `Guj` |  |
+| کیری | **keri** | `/keːɾiː/` | mango | `n.` | Both | `Guj` |  |
+| لیمبو | **līmbu** | `/liːmbʊ/` | lime, lemon | `n.` | Both | `Guj` |  |
+| آملی | **āmli** | `/ɑːmliː/` | tamarind pod or pulp | `n.` | Bazaar | `Guj` |  |
+| شوربہ | **šorba** | `/ʃoːɾbə/` | spiced meat broth, soup | `n.` | Both | `Farsi 1400s–1750s` |  |
+| بریانی | **biryāni** | `/bɪɾjɑːniː/` | layered saffron-spiced rice and meat dish | `n.` | Both | `Farsi 1400s–1750s` |  |
+| پلاؤ | **pulāo** | `/pʊlɑːoː/` | fragrant broth-cooked pilaf rice | `n.` | Both | `Farsi 1400s–1750s` |  |
+| قورمہ | **qorma** | `/qoːɾmə/` | slow-braised spiced meat stew | `n.` | Both | `Farsi 1400s–1750s` |  |
+| کباب | **kabāb** | `/kəbɑːb/` | charcoal-grilled spiced meat | `n.` | Both | `Farsi 1400s–1750s` |  |
+| سموسہ | **samosa** | `/səmoːsə/` | triangular stuffed savory pastry | `n.` | Both | `Farsi 1400s–1750s` |  |
+| آچار | **āčār** | `/ɑːtʃɑːɾ/` | spiced oil pickle, relish | `n.` | Both | `Farsi 1400s–1750s` |  |
+| مربہ | **murabba** | `/mʊɾəbbə/` | sweet fruit preserve in sugar syrup | `n.` | Both | `Farsi 1400s–1750s` |  |
+| دارچینی | **dārčīni** | `/d̪ɑːɾtʃiːniː/` | cinnamon bark | `n.` | Both | `Farsi 1400s–1750s` |  |
+| بادام | **bādām** | `/bɑːd̪ɑːm/` | almond | `n.` | Both | `Farsi 1400s–1750s` |  |
+| کشمش | **kišmiš** | `/kɪʃmɪʃ/` | raisin, dried grape | `n.` | Both | `Farsi 1400s–1750s` |  |
+| انار | **anār** | `/ənɑːɾ/` | pomegranate | `n.` | Both | `Farsi 1400s–1750s` |  |
+| شیرین | **šīrīn** | `/ʃiːɾiːn/` | sweet, syrupy (literary) | `adj.` | Adabi | `Farsi 1400s–1750s` |  |
+| محماس | **miḥmās** | `/mɪhmɑːs/` | iron coffee-roasting pan | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| مدق | **madag** | `/məd̪əg/` | heavy wooden coffee pestle (Yemeni /g/) | `n.` | Bazaar | `Yemeni Ar 1500s–1720s` |  |
+| محوج | **muhawwaj** | `/mʊhəʋʋədʒ/` | spiced with cardamom and ginger (coffee) | `adj.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| شذیر | **šaḏīr** | `/ʃəz̪iːɾ/` | sweetened spiced qishr coffee-husk brew | `n.` | Bazaar | `Yemeni Ar 1500s–1720s` |  |
+| عنبر | **anbar** | `/ənbəɾ/` | ambergris incense, sea-trade perfume base | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| بخار | **buxār** | `/bʊxɑːɾ/` | fragrant steam, rising vapor | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| زنجبیل | **zanjabīl** | `/zəndʒəbiːl/` | dried ginger root (Mocha qishr spice) | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| حبہ | **ḥabba** | `/həbbə/` | single coffee bean or spice seed | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| طحین | **ṭaḥīn** | `/t̪əhiːn/` | finely milled flour or ground coffee | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| سمن | **samn** | `/səmn/` | clarified spiced Yemeni ghee | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| سلیط | **saliṭ** | `/səliːt̪/` | pressed sesame cooking oil | `n.` | Bazaar | `Yemeni Ar 1500s–1720s` |  |
+| زہاوِق | **zahāwig** | `/zəhɑːʋɪg/` | spicy Yemeni chili-herb relish (Yemeni /g/) | `n.` | Bazaar | `Yemeni Ar 1500s–1720s` |  |
+| لحوح | **laḥūḥ** | `/ləhuːh/` | spongy fermented Yemeni griddle flatbread | `n.` | Bazaar | `Yemeni Ar 1500s–1720s` |  |
+| ملوج | **malūj** | `/məluːdʒ/` | tandoor-baked Yemeni wheat bread | `n.` | Bazaar | `Yemeni Ar 1500s–1720s` |  |
+| حلبہ | **ḥulba** | `/hʊlbə/` | whipped fenugreek froth condiment | `n.` | Bazaar | `Yemeni Ar 1500s–1720s` |  |
+| زعتر | **za'tar** | `/zət̪əɾ/` | wild thyme and toasted sesame spice blend | `n.` | Both | `Levantine Ar 1500s–1750s` |  |
+| سماق | **summāq** | `/sʊmmɑːq/` | tart crimson sumac berry spice | `n.` | Both | `Levantine Ar 1500s–1750s` |  |
+| طحینہ | **ṭaḥīna** | `/t̪əhiːnə/` | ground sesame seed paste | `n.` | Both | `Levantine Ar 1500s–1750s` |  |
+| لبن | **laban** | `/ləbən/` | strained yogurt, cultured sour milk | `n.` | Both | `Levantine Ar 1500s–1750s` |  |
+| کبہ | **kibbe** | `/kɪbbeː/` | spiced cracked-wheat and minced-meat dish | `n.` | Bazaar | `Levantine Ar 1500s–1750s` |  |
+| معمول | **ma'mūl** | `/məmuːl/` | date- or pistachio-filled molded pastry | `n.` | Both | `Levantine Ar 1500s–1750s` |  |
+| فاکیہ | **fākiha** | `/fɑːkɪhə/` | fresh orchard fruit | `n.` | Both | `Levantine Ar 1500s–1750s` |  |
+| خل | **xall** | `/xəll/` | grape or date vinegar | `n.` | Both | `Levantine Ar 1500s–1750s` |  |
+| خلاوی | **xallāwi** | `/xəllɑːʋiː/` | golden sweet Basra export date variety | `n.` | Both | `Basra Ar 1600s–1700s` |  |
+| سایر | **sāyir** | `/sɑːjɪɾ/` | amber Basra sea-export date variety | `n.` | Both | `Basra Ar 1600s–1700s` |  |
+| پیرو | **perū** | `/peːɾuː/` | guava fruit | `n.` | Bazaar | `Port 1510s–1600s` | Portuguese pera ('pear'), adapted in coastal Gujarati for New World guava |
+| کوبی | **kobī** | `/koːbiː/` | cabbage | `n.` | Bazaar | `Port 1510s–1600s` | Portuguese couve ('cabbage'), attested in Gujarati kobī via Western Indian Ocean trade |
+| قرنفل | **qaranful** | `/qəɾənfʊl/` | clove spice (literary/pharmacopeia) | `n.` | Adabi | `Classical/Shared Ar` |  |
+| کمون | **kammūn** | `/kəmmuːn/` | cumin seed (trade/culinary) | `n.` | Adabi | `Classical/Shared Ar` |  |
+| کزبرہ | **kuzbara** | `/kʊzbəɾə/` | coriander seed or leaf | `n.` | Adabi | `Classical/Shared Ar` |  |
+| حنطہ | **ḥinṭa** | `/hɪnt̪ə/` | wheat grain (trade/legal) | `n.` | Adabi | `Classical/Shared Ar` |  |
+| شعیر | **ša'īr** | `/ʃəiːɾ/` | barley grain | `n.` | Adabi | `Classical/Shared Ar` |  |
 
-## 5.5 Emotions, Mind & Abstract Concepts (93 Entries)
+## 5.5 Emotions, Mind & Abstract Concepts (94 Entries)
 
 | Script | Romanization | IPA | English Meaning | POS | Register | Etymology | Notes |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
@@ -466,8 +609,9 @@ Synchronized 1:1 with `lexicon.json` (v2.3). Every entry specifies Perso-Arabic 
 | وراثت | **wirāsat** | `/ʋɪɾɑːsət̪/` | inheritance, heritage | `n.` | Both | `Classical/Shared Ar` |  |
 | نسب | **nasab** | `/nəsəb/` | genealogy, noble descent | `n.` | Adabi | `Classical/Shared Ar` |  |
 | عمر | **umr** | `/ʊmɾ/` | age, lifespan | `n.` | Both | `Classical/Shared Ar` |  |
+| ضیافت | **ziyāfat** | `/zɪjɑːfət̪/` | merchant hospitality, formal banquet | `n.` | Both | `Levantine Ar 1500s–1750s` |  |
 
-## 5.6 Core Verbs & Conjunct Verbs (74 Entries)
+## 5.6 Core Verbs & Conjunct Verbs (96 Entries)
 
 | Script | Romanization | IPA | English Meaning | POS | Register | Etymology | Notes |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
@@ -545,8 +689,30 @@ Synchronized 1:1 with `lexicon.json` (v2.3). Every entry specifies Perso-Arabic 
 | سوکاووو | **sukāvvu** | `/sʊkɑːʋʋʊ/` | to dry in the sun | `v.` | Both | `Guj` |  |
 | آرام کروو | **ārām karvu** | `/ɑːɾɑːm kəɾʋʊ/` | to rest, recover | `v.` | Both | `Farsi 1400s–1750s` |  |
 | علاج کروو | **ilāj karvu** | `/ɪlɑːdʒ kəɾʋʊ/` | to treat medically, cure | `v.` | Both | `Farsi 1400s–1750s` | Arabic root via Persianate conjunct usage |
+| راندھوو | **rāndhvu** | `/ɾɑːnd̪ʰʋʊ/` | to cook a meal | `v.` | Bazaar | `Guj` |  |
+| اکلوو | **ukalvu** | `/ʊkəlʋʊ/` | to boil (de-retroflexed) | `v.` | Bazaar | `Guj` |  |
+| تلوو | **talvu** | `/t̪əlʋʊ/` | to deep-fry in oil or ghee (de-retroflexed) | `v.` | Bazaar | `Guj` |  |
+| شیکوو | **šekvu** | `/ʃeːkʋʊ/` | to roast, toast on a griddle | `v.` | Bazaar | `Guj` |  |
+| گالوو | **gālvu** | `/gɑːlʋʊ/` | to strain, filter liquid (de-retroflexed) | `v.` | Bazaar | `Guj` |  |
+| واٹوو | **vāṭvu** | `/ʋɑːtʋʊ/` | to grind spices on a stone, pound | `v.` | Bazaar | `Guj` |  |
+| چھیلوو | **chhīlvu** | `/tʃʰiːlʋʊ/` | to peel, pare fruit or vegetables | `v.` | Bazaar | `Guj` |  |
+| ڈھانکوو | **dhãkvu** | `/dʰɑ̃ːkʋʊ/` | to cover a pot with a lid | `v.` | Bazaar | `Guj` |  |
+| پیرسوو | **pīrasvu** | `/piːɾəsʋʊ/` | to serve food onto a platter | `v.` | Bazaar | `Guj` |  |
+| چاکھوو | **chākhvu** | `/tʃɑːkʰʋʊ/` | to taste, sample food | `v.` | Bazaar | `Guj` |  |
+| مسلوو | **masalvu** | `/məsəlʋʊ/` | to mash, knead dough or spices | `v.` | Bazaar | `Guj` |  |
+| بھونجوو | **bhūnjvu** | `/bʰuːndʒʋʊ/` | to parch, dry-roast beans or grain | `v.` | Bazaar | `Guj` |  |
+| تولوو | **tolvu** | `/t̪oːlʋʊ/` | to weigh on a balance scale | `v.` | Bazaar | `Guj` |  |
+| ماپوو | **māpvu** | `/mɑːpʋʊ/` | to measure volume or length | `v.` | Bazaar | `Guj` |  |
+| باندھوو | **bãdhvu** | `/bɑ̃ːd̪ʰʋʊ/` | to tie, fasten cargo or bundles | `v.` | Bazaar | `Guj` |  |
+| اتاروو | **utārvu** | `/ʊt̪ɑːɾʋʊ/` | to unload cargo, take a pot off the fire | `v.` | Bazaar | `Guj` |  |
+| چڈھاوُوو | **chaḍhāvvu** | `/tʃədʰɑːʋʋʊ/` | to load aboard ship, set a pot on the hearth | `v.` | Bazaar | `Guj` |  |
+| ولووو | **valovu** | `/ʋəloːʋʊ/` | to churn buttermilk or butter | `v.` | Bazaar | `Guj` |  |
+| فروخت کروو | **faroxt karvu** | `/fəɾoːxt̪ kəɾʋʊ/` | to sell wholesale, vend cargo | `v.` | Adabi | `Farsi 1400s–1750s` |  |
+| پیش کروو | **peš karvu** | `/peːʃ kəɾʋʊ/` | to present, serve formally | `v.` | Both | `Farsi 1400s–1750s` |  |
+| شمار کروو | **šumār karvu** | `/ʃʊmɑːɾ kəɾʋʊ/` | to tally, audit cargo or ledger | `v.` | Adabi | `Farsi 1400s–1750s` |  |
+| روانگی تھاوو | **rawānagi thāvu** | `/ɾəʋɑːnəgiː t̪ʰɑːʋʊ/` | to depart on a sea voyage | `v.` | Adabi | `Farsi 1400s–1750s` |  |
 
-## 5.7 Nature, Time & Qualities (77 Entries)
+## 5.7 Nature, Time & Qualities (86 Entries)
 
 | Script | Romanization | IPA | English Meaning | POS | Register | Etymology | Notes |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
@@ -627,6 +793,15 @@ Synchronized 1:1 with `lexicon.json` (v2.3). Every entry specifies Perso-Arabic 
 | بیہرو | **behro** | `/beːhɾoː/` | deaf | `adj.` | Bazaar | `Guj` |  |
 | نبلو | **nablo** | `/nəbloː/` | weak, frail (de-retroflexed) | `adj.` | Bazaar | `Guj` |  |
 | ساجو | **sāju** | `/sɑːdʒʊ/` | healed, healthy | `adj.` | Bazaar | `Guj` |  |
+| شمال | **šamāl** | `/ʃəmɑːl/` | prevailing northwest sea wind | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| ازیب | **azyab** | `/əzjəb/` | southerly Red Sea sailing wind | `n.` | Bazaar | `Yemeni Ar 1500s–1720s` |  |
+| خریف | **xarīf** | `/xəɾiːf/` | southwest monsoon mist and harvest season | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| شعب | **ši'b** | `/ʃɪb/` | coral reef, coastal shoal | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| مد | **madd** | `/məd̪d̪/` | rising high tide, tidal flood | `n.` | Both | `Classical/Shared Ar` |  |
+| جزر | **jazr** | `/dʒəzɾ/` | ebbing low tide | `n.` | Both | `Classical/Shared Ar` |  |
+| طوفان | **ṭūfān** | `/t̪uːfɑːn/` | cyclone, sea gale, tempest | `n.` | Both | `Classical/Shared Ar` |  |
+| خلیج | **xalīj** | `/xəliːdʒ/` | gulf, coastal bay | `n.` | Both | `Classical/Shared Ar` |  |
+| جزیرہ | **jazīra** | `/dʒəziːɾə/` | island | `n.` | Both | `Classical/Shared Ar` |  |
 
 ## 5.8 Function Words, Discourse & Colloquialisms (58 Entries)
 

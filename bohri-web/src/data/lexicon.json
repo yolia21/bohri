@@ -1,7 +1,7 @@
 {
   "language": "Zaban-i-Bohra",
   "script_name": "زبانِ بوہرہ",
-  "version": "2.3",
+  "version": "2.4",
   "allowed_etymology_tags": [
     "Guj",
     "Yemeni Ar 1500s–1720s",
@@ -6325,14 +6325,14 @@
     },
     {
       "category": "Home, Architecture & Daily Life",
-      "script": "بٹن",
-      "romanization": "baṭan",
-      "ipa": "/bətən/",
+      "script": "بوتام",
+      "romanization": "botām",
+      "ipa": "/boːt̪ɑːm/",
       "meaning": "garment button",
       "pos": "n.",
       "register": "Bazaar",
       "etymology": "Port 1510s–1600s",
-      "origin_note": "Portuguese botão, later reinforced by English button"
+      "origin_note": "Portuguese botão, attested in older Gujarati/Urdu/coastal Indian Ocean speech (later modern equivalent: baṭan < English button)"
     },
     {
       "category": "Home, Architecture & Daily Life",
@@ -6544,40 +6544,1796 @@
       "pos": "n.",
       "register": "Bazaar",
       "etymology": "Modern Loan"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "راندھوو",
+      "romanization": "rāndhvu",
+      "ipa": "/ɾɑːnd̪ʰʋʊ/",
+      "meaning": "to cook a meal",
+      "pos": "v.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "اکلوو",
+      "romanization": "ukalvu",
+      "ipa": "/ʊkəlʋʊ/",
+      "meaning": "to boil (de-retroflexed)",
+      "pos": "v.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "تلوو",
+      "romanization": "talvu",
+      "ipa": "/t̪əlʋʊ/",
+      "meaning": "to deep-fry in oil or ghee (de-retroflexed)",
+      "pos": "v.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "شیکوو",
+      "romanization": "šekvu",
+      "ipa": "/ʃeːkʋʊ/",
+      "meaning": "to roast, toast on a griddle",
+      "pos": "v.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "گالوو",
+      "romanization": "gālvu",
+      "ipa": "/gɑːlʋʊ/",
+      "meaning": "to strain, filter liquid (de-retroflexed)",
+      "pos": "v.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "واٹوو",
+      "romanization": "vāṭvu",
+      "ipa": "/ʋɑːtʋʊ/",
+      "meaning": "to grind spices on a stone, pound",
+      "pos": "v.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "چھیلوو",
+      "romanization": "chhīlvu",
+      "ipa": "/tʃʰiːlʋʊ/",
+      "meaning": "to peel, pare fruit or vegetables",
+      "pos": "v.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "ڈھانکوو",
+      "romanization": "dhãkvu",
+      "ipa": "/dʰɑ̃ːkʋʊ/",
+      "meaning": "to cover a pot with a lid",
+      "pos": "v.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "پیرسوو",
+      "romanization": "pīrasvu",
+      "ipa": "/piːɾəsʋʊ/",
+      "meaning": "to serve food onto a platter",
+      "pos": "v.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "چاکھوو",
+      "romanization": "chākhvu",
+      "ipa": "/tʃɑːkʰʋʊ/",
+      "meaning": "to taste, sample food",
+      "pos": "v.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "مسلوو",
+      "romanization": "masalvu",
+      "ipa": "/məsəlʋʊ/",
+      "meaning": "to mash, knead dough or spices",
+      "pos": "v.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "بھونجوو",
+      "romanization": "bhūnjvu",
+      "ipa": "/bʰuːndʒʋʊ/",
+      "meaning": "to parch, dry-roast beans or grain",
+      "pos": "v.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "تولوو",
+      "romanization": "tolvu",
+      "ipa": "/t̪oːlʋʊ/",
+      "meaning": "to weigh on a balance scale",
+      "pos": "v.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "ماپوو",
+      "romanization": "māpvu",
+      "ipa": "/mɑːpʋʊ/",
+      "meaning": "to measure volume or length",
+      "pos": "v.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "باندھوو",
+      "romanization": "bãdhvu",
+      "ipa": "/bɑ̃ːd̪ʰʋʊ/",
+      "meaning": "to tie, fasten cargo or bundles",
+      "pos": "v.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "اتاروو",
+      "romanization": "utārvu",
+      "ipa": "/ʊt̪ɑːɾʋʊ/",
+      "meaning": "to unload cargo, take a pot off the fire",
+      "pos": "v.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "چڈھاوُوو",
+      "romanization": "chaḍhāvvu",
+      "ipa": "/tʃədʰɑːʋʋʊ/",
+      "meaning": "to load aboard ship, set a pot on the hearth",
+      "pos": "v.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "ولووو",
+      "romanization": "valovu",
+      "ipa": "/ʋəloːʋʊ/",
+      "meaning": "to churn buttermilk or butter",
+      "pos": "v.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "کھاٹو",
+      "romanization": "khāṭu",
+      "ipa": "/kʰɑːtʊ/",
+      "meaning": "sour, tart",
+      "pos": "adj.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "کڈوو",
+      "romanization": "kaḍvu",
+      "ipa": "/kədʋʊ/",
+      "meaning": "bitter",
+      "pos": "adj.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "مولو",
+      "romanization": "molu",
+      "ipa": "/moːlʊ/",
+      "meaning": "bland, unsalted (de-retroflexed)",
+      "pos": "adj.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "کاچو",
+      "romanization": "kāchu",
+      "ipa": "/kɑːtʃʊ/",
+      "meaning": "raw, unripe, uncooked",
+      "pos": "adj.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "پاکو",
+      "romanization": "pāku",
+      "ipa": "/pɑːkʊ/",
+      "meaning": "ripe, well-cooked",
+      "pos": "adj.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "واسی",
+      "romanization": "vāsi",
+      "ipa": "/ʋɑːsiː/",
+      "meaning": "stale, day-old food",
+      "pos": "adj.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "اونو",
+      "romanization": "ūnu",
+      "ipa": "/uːnʊ/",
+      "meaning": "piping hot (food or water)",
+      "pos": "adj.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "توو",
+      "romanization": "tavo",
+      "ipa": "/t̪əʋoː/",
+      "meaning": "iron griddle pan for flatbread",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "کڈھائی",
+      "romanization": "kaḍhāi",
+      "ipa": "/kədʰɑːiː/",
+      "meaning": "deep iron frying wok",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "تپیلی",
+      "romanization": "tapeli",
+      "ipa": "/t̪əpeːliː/",
+      "meaning": "flat-bottomed metal cooking pot",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "ویلن",
+      "romanization": "velan",
+      "ipa": "/ʋeːlən/",
+      "meaning": "wooden rolling pin (de-retroflexed)",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "پاٹلو",
+      "romanization": "pāṭlo",
+      "ipa": "/pɑːtloː/",
+      "meaning": "low wooden rolling board",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "کرچھو",
+      "romanization": "karchho",
+      "ipa": "/kəɾtʃʰoː/",
+      "meaning": "deep serving ladle",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "چھنی",
+      "romanization": "chhanni",
+      "ipa": "/tʃʰənniː/",
+      "meaning": "kitchen sieve, strainer",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "کھانڈو",
+      "romanization": "khāndo",
+      "ipa": "/kʰɑːnd̪oː/",
+      "meaning": "stone spice mortar and pestle",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "ماٹلو",
+      "romanization": "māṭlu",
+      "ipa": "/mɑːtlʊ/",
+      "meaning": "earthenware cooling water pot",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "واٹکی",
+      "romanization": "vāṭki",
+      "ipa": "/ʋɑːtkiː/",
+      "meaning": "small metal curry bowl",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "ڈھانکن",
+      "romanization": "dhãkan",
+      "ipa": "/dʰɑ̃ːkən/",
+      "meaning": "pot lid, vessel cover (de-retroflexed)",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "گھئو",
+      "romanization": "ghau",
+      "ipa": "/gʰəʊ/",
+      "meaning": "wheat grain",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "باجری",
+      "romanization": "bājri",
+      "ipa": "/bɑːdʒɾiː/",
+      "meaning": "pearl millet",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "چوکھا",
+      "romanization": "chokhā",
+      "ipa": "/tʃoːkʰɑː/",
+      "meaning": "uncooked rice grains",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "گھی",
+      "romanization": "ghī",
+      "ipa": "/gʰiː/",
+      "meaning": "clarified butter, ghee",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "تیل",
+      "romanization": "tel",
+      "ipa": "/t̪eːl/",
+      "meaning": "cooking oil, sesame oil",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "گول",
+      "romanization": "gol",
+      "ipa": "/goːl/",
+      "meaning": "jaggery, unrefined cane sugar (de-retroflexed)",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "لون",
+      "romanization": "lūn",
+      "ipa": "/luːn/",
+      "meaning": "coarse sea salt (de-retroflexed)",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "ہلدر",
+      "romanization": "haldar",
+      "ipa": "/həld̪əɾ/",
+      "meaning": "turmeric root or powder",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "جیرو",
+      "romanization": "jīru",
+      "ipa": "/dʒiːɾʊ/",
+      "meaning": "cumin seed",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "رائی",
+      "romanization": "rāi",
+      "ipa": "/ɾɑːiː/",
+      "meaning": "black mustard seed",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "میتھی",
+      "romanization": "methi",
+      "ipa": "/meːt̪ʰiː/",
+      "meaning": "fenugreek seed or greens",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "لونگ",
+      "romanization": "lavang",
+      "ipa": "/ləʋəŋg/",
+      "meaning": "clove spice",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "آدو",
+      "romanization": "ādu",
+      "ipa": "/ɑːd̪ʊ/",
+      "meaning": "fresh ginger root",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "لسن",
+      "romanization": "lasan",
+      "ipa": "/ləsən/",
+      "meaning": "garlic bulb (de-retroflexed)",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "کاندو",
+      "romanization": "kãdo",
+      "ipa": "/kɑ̃ːd̪oː/",
+      "meaning": "onion",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "کیری",
+      "romanization": "keri",
+      "ipa": "/keːɾiː/",
+      "meaning": "mango",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "لیمبو",
+      "romanization": "līmbu",
+      "ipa": "/liːmbʊ/",
+      "meaning": "lime, lemon",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "آملی",
+      "romanization": "āmli",
+      "ipa": "/ɑːmliː/",
+      "meaning": "tamarind pod or pulp",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "من",
+      "romanization": "man",
+      "ipa": "/mən/",
+      "meaning": "maund (traditional Gujarat weight unit, de-retroflexed)",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "سیر",
+      "romanization": "ser",
+      "ipa": "/seːɾ/",
+      "meaning": "seer (traditional mercantile weight unit)",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "پائی",
+      "romanization": "pāi",
+      "ipa": "/pɑːiː/",
+      "meaning": "small copper coin, quarter-anna",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "گانٹھ",
+      "romanization": "gãṭh",
+      "ipa": "/gɑ̃ːtʰ/",
+      "meaning": "tied bale, corded cargo bundle",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "کوٹھلو",
+      "romanization": "koṭhlo",
+      "ipa": "/koːtʰloː/",
+      "meaning": "coarse gunny sack for grain or spice",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "ہلیسو",
+      "romanization": "halesu",
+      "ipa": "/həleːsʊ/",
+      "meaning": "wooden boat oar, paddle",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "دیگ",
+      "romanization": "deg",
+      "ipa": "/d̪eːg/",
+      "meaning": "large tinned-copper feast cauldron",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "دیگچی",
+      "romanization": "degchi",
+      "ipa": "/d̪eːgtʃiː/",
+      "meaning": "medium copper cooking saucepan",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "تندور",
+      "romanization": "tandūr",
+      "ipa": "/t̪ənd̪uːɾ/",
+      "meaning": "cylindrical clay baking oven",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "کفگیر",
+      "romanization": "kafgīr",
+      "ipa": "/kəfgiːɾ/",
+      "meaning": "perforated skimming ladle",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "سیخ",
+      "romanization": "sīx",
+      "ipa": "/siːx/",
+      "meaning": "iron roasting skewer",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "شوربہ",
+      "romanization": "šorba",
+      "ipa": "/ʃoːɾbə/",
+      "meaning": "spiced meat broth, soup",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "بریانی",
+      "romanization": "biryāni",
+      "ipa": "/bɪɾjɑːniː/",
+      "meaning": "layered saffron-spiced rice and meat dish",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "پلاؤ",
+      "romanization": "pulāo",
+      "ipa": "/pʊlɑːoː/",
+      "meaning": "fragrant broth-cooked pilaf rice",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "قورمہ",
+      "romanization": "qorma",
+      "ipa": "/qoːɾmə/",
+      "meaning": "slow-braised spiced meat stew",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "کباب",
+      "romanization": "kabāb",
+      "ipa": "/kəbɑːb/",
+      "meaning": "charcoal-grilled spiced meat",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "سموسہ",
+      "romanization": "samosa",
+      "ipa": "/səmoːsə/",
+      "meaning": "triangular stuffed savory pastry",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "آچار",
+      "romanization": "āčār",
+      "ipa": "/ɑːtʃɑːɾ/",
+      "meaning": "spiced oil pickle, relish",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "مربہ",
+      "romanization": "murabba",
+      "ipa": "/mʊɾəbbə/",
+      "meaning": "sweet fruit preserve in sugar syrup",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "دارچینی",
+      "romanization": "dārčīni",
+      "ipa": "/d̪ɑːɾtʃiːniː/",
+      "meaning": "cinnamon bark",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "بادام",
+      "romanization": "bādām",
+      "ipa": "/bɑːd̪ɑːm/",
+      "meaning": "almond",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "کشمش",
+      "romanization": "kišmiš",
+      "ipa": "/kɪʃmɪʃ/",
+      "meaning": "raisin, dried grape",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "انار",
+      "romanization": "anār",
+      "ipa": "/ənɑːɾ/",
+      "meaning": "pomegranate",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "شیرین",
+      "romanization": "šīrīn",
+      "ipa": "/ʃiːɾiːn/",
+      "meaning": "sweet, syrupy (literary)",
+      "pos": "adj.",
+      "register": "Adabi",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "ترازو",
+      "romanization": "tarāzū",
+      "ipa": "/t̪əɾɑːzuː/",
+      "meaning": "hanging balance scale",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "گز",
+      "romanization": "gaz",
+      "ipa": "/gəz/",
+      "meaning": "yard, cloth-measuring rod",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "بستہ",
+      "romanization": "basta",
+      "ipa": "/bəst̪ə/",
+      "meaning": "wrapped parcel, cloth bundle",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "نرخ",
+      "romanization": "nirx",
+      "ipa": "/nɪɾx/",
+      "meaning": "official market price, tariff rate",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "سود",
+      "romanization": "sūd",
+      "ipa": "/suːd̪/",
+      "meaning": "profit, commercial return",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "نقصان",
+      "romanization": "nuqsān",
+      "ipa": "/nʊqsɑːn/",
+      "meaning": "loss, commercial deficit",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "قرض",
+      "romanization": "qarz",
+      "ipa": "/qəɾz/",
+      "meaning": "debt, mercantile loan",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "مہر",
+      "romanization": "muhr",
+      "ipa": "/mʊhɾ/",
+      "meaning": "signet seal, wax stamp",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "رسید",
+      "romanization": "rasīd",
+      "ipa": "/ɾəsiːd̪/",
+      "meaning": "written payment receipt",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "دستاویز",
+      "romanization": "dastāwez",
+      "ipa": "/d̪əst̪ɑːʋeːz/",
+      "meaning": "commercial deed, signed bond",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "خرچ",
+      "romanization": "xarč",
+      "ipa": "/xəɾtʃ/",
+      "meaning": "expense, voyage outlay",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "آمدنی",
+      "romanization": "āmadani",
+      "ipa": "/ɑːməd̪əniː/",
+      "meaning": "income, port revenue",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "لنگر",
+      "romanization": "langar",
+      "ipa": "/ləŋgəɾ/",
+      "meaning": "ship's iron anchor",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "سکان",
+      "romanization": "sukkān",
+      "ipa": "/sʊkkɑːn/",
+      "meaning": "rudder, ship's helm",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "دکل",
+      "romanization": "dakal",
+      "ipa": "/d̪əkəl/",
+      "meaning": "ship's mast",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "بندرگاہ",
+      "romanization": "bandargāh",
+      "ipa": "/bənd̪əɾgɑːh/",
+      "meaning": "major seaport, anchorage",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "کاروان",
+      "romanization": "kārwān",
+      "ipa": "/kɑːɾʋɑːn/",
+      "meaning": "overland merchant caravan",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "انبار",
+      "romanization": "anbār",
+      "ipa": "/ənbɑːɾ/",
+      "meaning": "port warehouse, spice granary",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "فروخت کروو",
+      "romanization": "faroxt karvu",
+      "ipa": "/fəɾoːxt̪ kəɾʋʊ/",
+      "meaning": "to sell wholesale, vend cargo",
+      "pos": "v.",
+      "register": "Adabi",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "پیش کروو",
+      "romanization": "peš karvu",
+      "ipa": "/peːʃ kəɾʋʊ/",
+      "meaning": "to present, serve formally",
+      "pos": "v.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "شمار کروو",
+      "romanization": "šumār karvu",
+      "ipa": "/ʃʊmɑːɾ kəɾʋʊ/",
+      "meaning": "to tally, audit cargo or ledger",
+      "pos": "v.",
+      "register": "Adabi",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "روانگی تھاوو",
+      "romanization": "rawānagi thāvu",
+      "ipa": "/ɾəʋɑːnəgiː t̪ʰɑːʋʊ/",
+      "meaning": "to depart on a sea voyage",
+      "pos": "v.",
+      "register": "Adabi",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "محماس",
+      "romanization": "miḥmās",
+      "ipa": "/mɪhmɑːs/",
+      "meaning": "iron coffee-roasting pan",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "مدق",
+      "romanization": "madag",
+      "ipa": "/məd̪əg/",
+      "meaning": "heavy wooden coffee pestle (Yemeni /g/)",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "صینیہ",
+      "romanization": "ṣīniya",
+      "ipa": "/siːnɪjə/",
+      "meaning": "round brass coffee serving tray",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "محوج",
+      "romanization": "muhawwaj",
+      "ipa": "/mʊhəʋʋədʒ/",
+      "meaning": "spiced with cardamom and ginger (coffee)",
+      "pos": "adj.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "شذیر",
+      "romanization": "šaḏīr",
+      "ipa": "/ʃəz̪iːɾ/",
+      "meaning": "sweetened spiced qishr coffee-husk brew",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "عنبر",
+      "romanization": "anbar",
+      "ipa": "/ənbəɾ/",
+      "meaning": "ambergris incense, sea-trade perfume base",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "بخار",
+      "romanization": "buxār",
+      "ipa": "/bʊxɑːɾ/",
+      "meaning": "fragrant steam, rising vapor",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "زنجبیل",
+      "romanization": "zanjabīl",
+      "ipa": "/zəndʒəbiːl/",
+      "meaning": "dried ginger root (Mocha qishr spice)",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "حبہ",
+      "romanization": "ḥabba",
+      "ipa": "/həbbə/",
+      "meaning": "single coffee bean or spice seed",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "طحین",
+      "romanization": "ṭaḥīn",
+      "ipa": "/t̪əhiːn/",
+      "meaning": "finely milled flour or ground coffee",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "سمن",
+      "romanization": "samn",
+      "ipa": "/səmn/",
+      "meaning": "clarified spiced Yemeni ghee",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "سلیط",
+      "romanization": "saliṭ",
+      "ipa": "/səliːt̪/",
+      "meaning": "pressed sesame cooking oil",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "زہاوِق",
+      "romanization": "zahāwig",
+      "ipa": "/zəhɑːʋɪg/",
+      "meaning": "spicy Yemeni chili-herb relish (Yemeni /g/)",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "لحوح",
+      "romanization": "laḥūḥ",
+      "ipa": "/ləhuːh/",
+      "meaning": "spongy fermented Yemeni griddle flatbread",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "ملوج",
+      "romanization": "malūj",
+      "ipa": "/məluːdʒ/",
+      "meaning": "tandoor-baked Yemeni wheat bread",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "حلبہ",
+      "romanization": "ḥulba",
+      "ipa": "/hʊlbə/",
+      "meaning": "whipped fenugreek froth condiment",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "شراع",
+      "romanization": "širā'",
+      "ipa": "/ʃɪɾɑː/",
+      "meaning": "lateen dhow sail",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "دقل",
+      "romanization": "dagal",
+      "ipa": "/d̪əgəl/",
+      "meaning": "wooden dhow mast (Yemeni /g/)",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "مجداف",
+      "romanization": "mijdāf",
+      "ipa": "/mɪdʒd̪ɑːf/",
+      "meaning": "wooden dhow oar",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "بروسی",
+      "romanization": "barūsi",
+      "ipa": "/bəɾuːsiː/",
+      "meaning": "grapnel iron dhow anchor",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "حقہ",
+      "romanization": "ḥugga",
+      "ipa": "/hʊggə/",
+      "meaning": "mariner's magnetic compass box (Yemeni /g/)",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "شمال",
+      "romanization": "šamāl",
+      "ipa": "/ʃəmɑːl/",
+      "meaning": "prevailing northwest sea wind",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "ازیب",
+      "romanization": "azyab",
+      "ipa": "/əzjəb/",
+      "meaning": "southerly Red Sea sailing wind",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "خریف",
+      "romanization": "xarīf",
+      "ipa": "/xəɾiːf/",
+      "meaning": "southwest monsoon mist and harvest season",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "شعب",
+      "romanization": "ši'b",
+      "ipa": "/ʃɪb/",
+      "meaning": "coral reef, coastal shoal",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "حمولہ",
+      "romanization": "ḥamūla",
+      "ipa": "/həmuːlə/",
+      "meaning": "ship's cargo tonnage, freight load",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "نول",
+      "romanization": "nol",
+      "ipa": "/noːl/",
+      "meaning": "maritime freight charge, sea passage fare",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "قبطان",
+      "romanization": "gubṭān",
+      "ipa": "/gʊbt̪ɑːn/",
+      "meaning": "ship captain, master mariner (Yemeni /g/)",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "زعتر",
+      "romanization": "za'tar",
+      "ipa": "/zət̪əɾ/",
+      "meaning": "wild thyme and toasted sesame spice blend",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Levantine Ar 1500s–1750s"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "سماق",
+      "romanization": "summāq",
+      "ipa": "/sʊmmɑːq/",
+      "meaning": "tart crimson sumac berry spice",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Levantine Ar 1500s–1750s"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "طحینہ",
+      "romanization": "ṭaḥīna",
+      "ipa": "/t̪əhiːnə/",
+      "meaning": "ground sesame seed paste",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Levantine Ar 1500s–1750s"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "لبن",
+      "romanization": "laban",
+      "ipa": "/ləbən/",
+      "meaning": "strained yogurt, cultured sour milk",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Levantine Ar 1500s–1750s"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "کبہ",
+      "romanization": "kibbe",
+      "ipa": "/kɪbbeː/",
+      "meaning": "spiced cracked-wheat and minced-meat dish",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Levantine Ar 1500s–1750s"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "معمول",
+      "romanization": "ma'mūl",
+      "ipa": "/məmuːl/",
+      "meaning": "date- or pistachio-filled molded pastry",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Levantine Ar 1500s–1750s"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "فاکیہ",
+      "romanization": "fākiha",
+      "ipa": "/fɑːkɪhə/",
+      "meaning": "fresh orchard fruit",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Levantine Ar 1500s–1750s"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "خل",
+      "romanization": "xall",
+      "ipa": "/xəll/",
+      "meaning": "grape or date vinegar",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Levantine Ar 1500s–1750s"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "بالہ",
+      "romanization": "bāla",
+      "ipa": "/bɑːlə/",
+      "meaning": "compressed cotton or silk shipping bale",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Levantine Ar 1500s–1750s"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "قفص",
+      "romanization": "qafaṣ",
+      "ipa": "/qəfəs/",
+      "meaning": "slatted wooden shipping crate",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Levantine Ar 1500s–1750s"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "مصرف",
+      "romanization": "maṣraf",
+      "ipa": "/məsɾəf/",
+      "meaning": "exchange counter, commercial expenditure",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Levantine Ar 1500s–1750s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "ضیافت",
+      "romanization": "ziyāfat",
+      "ipa": "/zɪjɑːfət̪/",
+      "meaning": "merchant hospitality, formal banquet",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Levantine Ar 1500s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "طاولہ",
+      "romanization": "ṭāwla",
+      "ipa": "/t̪ɑːʋlə/",
+      "meaning": "merchant counter, low dining table",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Levantine Ar 1500s–1750s"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "وقیہ",
+      "romanization": "waqīya",
+      "ipa": "/ʋəqiːjə/",
+      "meaning": "Levantine oqiyya spice weight unit",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Levantine Ar 1500s–1750s"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "قفیز",
+      "romanization": "qafīz",
+      "ipa": "/qəfiːz/",
+      "meaning": "medieval Iraqi dry grain measure",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Iraqi Ar 1225–1300s"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "قیراط",
+      "romanization": "qīrāṭ",
+      "ipa": "/qiːɾɑːt̪/",
+      "meaning": "carat, fractional gold and pearl weight",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Iraqi Ar 1225–1300s"
+    },
+    {
+      "category": "Family & People",
+      "script": "جہبذ",
+      "romanization": "jahbaḏ",
+      "ipa": "/dʒəhbəz̪/",
+      "meaning": "treasury banker, coin assayer",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Iraqi Ar 1225–1300s"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "مشحوف",
+      "romanization": "mašḥūf",
+      "ipa": "/məʃhuːf/",
+      "meaning": "narrow pitched Mesopotamian river canoe",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Iraqi Ar 1225–1300s"
+    },
+    {
+      "category": "Family & People",
+      "script": "خانجی",
+      "romanization": "xānji",
+      "ipa": "/xɑːndʒiː/",
+      "meaning": "caravanserai keeper, merchant innkeeper",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Iraqi Ar 1225–1300s"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "خلاوی",
+      "romanization": "xallāwi",
+      "ipa": "/xəllɑːʋiː/",
+      "meaning": "golden sweet Basra export date variety",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Basra Ar 1600s–1700s"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "سایر",
+      "romanization": "sāyir",
+      "ipa": "/sɑːjɪɾ/",
+      "meaning": "amber Basra sea-export date variety",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Basra Ar 1600s–1700s"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "مینا",
+      "romanization": "mīna",
+      "ipa": "/miːnə/",
+      "meaning": "river-mouth seaport, harbor wharf",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Basra Ar 1600s–1700s"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "طراد",
+      "romanization": "ṭarrād",
+      "ipa": "/t̪ərrɑːd̪/",
+      "meaning": "swift Basra estuary and marsh skiff",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Basra Ar 1600s–1700s"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "پیرو",
+      "romanization": "perū",
+      "ipa": "/peːɾuː/",
+      "meaning": "guava fruit",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Port 1510s–1600s",
+      "origin_note": "Portuguese pera ('pear'), adapted in coastal Gujarati for New World guava"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "پیپو",
+      "romanization": "pīpu",
+      "ipa": "/piːpʊ/",
+      "meaning": "wooden cask, ship's water or oil barrel",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Port 1510s–1600s",
+      "origin_note": "Portuguese pipa ('cask, barrel'), attested in Gujarati and Indian Ocean shipping"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "لیلام",
+      "romanization": "līlām",
+      "ipa": "/liːlɑːm/",
+      "meaning": "public auction, port cargo sale",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Port 1510s–1600s",
+      "origin_note": "Portuguese leilão ('auction'), attested in Gujarati līlām and coastal port commerce"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "کوبی",
+      "romanization": "kobī",
+      "ipa": "/koːbiː/",
+      "meaning": "cabbage",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Port 1510s–1600s",
+      "origin_note": "Portuguese couve ('cabbage'), attested in Gujarati kobī via Western Indian Ocean trade"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "میزان",
+      "romanization": "mīzān",
+      "ipa": "/miːzɑːn/",
+      "meaning": "merchant balance scale, measure of justice",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "قنطار",
+      "romanization": "qinṭār",
+      "ipa": "/qɪnt̪ɑːɾ/",
+      "meaning": "hundredweight, quintal bulk cargo measure",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "قرنفل",
+      "romanization": "qaranful",
+      "ipa": "/qəɾənfʊl/",
+      "meaning": "clove spice (literary/pharmacopeia)",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "کمون",
+      "romanization": "kammūn",
+      "ipa": "/kəmmuːn/",
+      "meaning": "cumin seed (trade/culinary)",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "کزبرہ",
+      "romanization": "kuzbara",
+      "ipa": "/kʊzbəɾə/",
+      "meaning": "coriander seed or leaf",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "حنطہ",
+      "romanization": "ḥinṭa",
+      "ipa": "/hɪnt̪ə/",
+      "meaning": "wheat grain (trade/legal)",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "شعیر",
+      "romanization": "ša'īr",
+      "ipa": "/ʃəiːɾ/",
+      "meaning": "barley grain",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "مد",
+      "romanization": "madd",
+      "ipa": "/məd̪d̪/",
+      "meaning": "rising high tide, tidal flood",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "جزر",
+      "romanization": "jazr",
+      "ipa": "/dʒəzɾ/",
+      "meaning": "ebbing low tide",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "طوفان",
+      "romanization": "ṭūfān",
+      "ipa": "/t̪uːfɑːn/",
+      "meaning": "cyclone, sea gale, tempest",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "خلیج",
+      "romanization": "xalīj",
+      "ipa": "/xəliːdʒ/",
+      "meaning": "gulf, coastal bay",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "جزیرہ",
+      "romanization": "jazīra",
+      "ipa": "/dʒəziːɾə/",
+      "meaning": "island",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "ربح",
+      "romanization": "ribḥ",
+      "ipa": "/ɾɪbh/",
+      "meaning": "lawful commercial profit",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "خسارہ",
+      "romanization": "xasāra",
+      "ipa": "/xəsɑːɾə/",
+      "meaning": "financial loss, maritime damage",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "دین",
+      "romanization": "dayn",
+      "ipa": "/d̪əin/",
+      "meaning": "debt, financial obligation",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "امانت",
+      "romanization": "amānat",
+      "ipa": "/əmɑːnət̪/",
+      "meaning": "entrusted deposit, safeguarded consignment",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "شرکت",
+      "romanization": "širkat",
+      "ipa": "/ʃɪɾkət̪/",
+      "meaning": "mercantile partnership, trading venture",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "وثیقہ",
+      "romanization": "waṯīqa",
+      "ipa": "/ʋəs̪iːqə/",
+      "meaning": "written contract, cargo manifest",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "کیٹلی",
+      "romanization": "keṭli",
+      "ipa": "/keːtliː/",
+      "meaning": "tea kettle",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Modern Loan",
+      "origin_note": "English kettle (19th-century port and household loan)"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "اسٹیمر",
+      "romanization": "sṭīmar",
+      "ipa": "/ɪstiːməɾ/",
+      "meaning": "steamship, ocean steamer",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Modern Loan",
+      "origin_note": "English steamer (19th-century Indian Ocean shipping loan)"
     }
   ],
   "stats": {
-    "total": 649,
+    "total": 824,
     "byEtymology": {
-      "Farsi 1400s–1750s": 154,
-      "Levantine Ar 1500s–1750s": 56,
-      "Guj": 193,
-      "Yemeni Ar 1500s–1720s": 102,
-      "Classical/Shared Ar": 78,
-      "Port 1510s–1600s": 19,
-      "Basra Ar 1600s–1700s": 17,
-      "Modern Loan": 8,
-      "Iraqi Ar 1225–1300s": 22
+      "Farsi 1400s–1750s": 194,
+      "Levantine Ar 1500s–1750s": 70,
+      "Guj": 253,
+      "Yemeni Ar 1500s–1720s": 130,
+      "Classical/Shared Ar": 96,
+      "Port 1510s–1600s": 23,
+      "Basra Ar 1600s–1700s": 21,
+      "Modern Loan": 10,
+      "Iraqi Ar 1225–1300s": 27
     },
     "byCategory": {
-      "Family & People": 80,
-      "Home, Architecture & Daily Life": 160,
-      "Trade, Finance & Sea": 62,
-      "Food, Coffee, Spice & Market": 45,
-      "Emotions, Mind & Abstract Concepts": 93,
-      "Core Verbs & Conjunct Verbs": 74,
-      "Nature, Time & Qualities": 77,
+      "Family & People": 82,
+      "Home, Architecture & Daily Life": 179,
+      "Trade, Finance & Sea": 114,
+      "Food, Coffee, Spice & Market": 115,
+      "Emotions, Mind & Abstract Concepts": 94,
+      "Core Verbs & Conjunct Verbs": 96,
+      "Nature, Time & Qualities": 86,
       "Function Words, Discourse & Colloquialisms": 58
     },
     "byRegister": {
-      "Both": 435,
-      "Bazaar": 126,
-      "Adabi": 88
+      "Both": 517,
+      "Bazaar": 200,
+      "Adabi": 107
     },
     "byPos": {
-      "n.": 443,
-      "adj.": 72,
-      "v.": 75,
+      "n.": 587,
+      "adj.": 81,
+      "v.": 97,
       "adv.": 15,
       "pron.": 3,
       "conj.": 5,
