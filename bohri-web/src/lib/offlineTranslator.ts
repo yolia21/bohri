@@ -212,6 +212,12 @@ const ENGLISH_GRAMMAR_MAP: Record<string, WordBreakdownToken> = {
   today: { surface_script: "آجے", romanization: "āje", ipa: "/ɑːdʒeː/", gloss: "today", grammar_role: "ADV", etymology: "Guj" },
   tomorrow: { surface_script: "کالے", romanization: "kāle", ipa: "/kɑːleː/", gloss: "tomorrow", grammar_role: "ADV", etymology: "Guj" },
   yesterday: { surface_script: "کالے", romanization: "kāle", ipa: "/kɑːleː/", gloss: "yesterday", grammar_role: "ADV", etymology: "Guj" },
+  hello: { surface_script: "السلام علیکم", romanization: "Assalām-u-alaikum", ipa: "/əssəlɑːmʊ ələikʊm/", gloss: "hello / peace", grammar_role: "INTERJ", etymology: "Classical/Shared Ar" },
+  hi: { surface_script: "السلام علیکم", romanization: "Assalām-u-alaikum", ipa: "/əssəlɑːmʊ ələikʊm/", gloss: "hi / peace", grammar_role: "INTERJ", etymology: "Classical/Shared Ar" },
+  hey: { surface_script: "السلام علیکم", romanization: "Assalām-u-alaikum", ipa: "/əssəlɑːmʊ ələikʊm/", gloss: "hey / peace", grammar_role: "INTERJ", etymology: "Classical/Shared Ar" },
+  goodbye: { surface_script: "خدا حافظ", romanization: "Xudā ḥāfiz", ipa: "/xʊd̪ɑː hɑːfɪz/", gloss: "goodbye", grammar_role: "INTERJ", etymology: "Farsi 1400s–1750s" },
+  bye: { surface_script: "خدا حافظ", romanization: "Xudā ḥāfiz", ipa: "/xʊd̪ɑː hɑːfɪz/", gloss: "bye", grammar_role: "INTERJ", etymology: "Farsi 1400s–1750s" },
+  thanks: { surface_script: "شکراً", romanization: "Šukran", ipa: "/ʃʊkɾən/", gloss: "thanks", grammar_role: "INTERJ", etymology: "Classical/Shared Ar" },
 };
 
 interface PhrasePair {
@@ -741,6 +747,8 @@ export function offlineTranslate(
       isArabic ? "" : workingText
     );
     const englishGloss = breakdown.map((t) => t.gloss).join(" ");
+    const isMissingKey =
+      !fallbackReason || /GEMINI_API_KEY/i.test(fallbackReason);
     return {
       translation_script: breakdown.map((t) => t.surface_script).join(" "),
       translation_roman: breakdown.map((t) => t.romanization).join(" "),
@@ -749,8 +757,9 @@ export function offlineTranslate(
       register_used: register,
       did_you_mean: dym.hasIssues ? dym : null,
       word_breakdown: breakdown,
-      grammar_note:
-        "Offline Dictionary Mode: word-by-word lookup across all 299 lexicon entries and Randeri Gujarati grammar particles. Add a Google AI Studio GEMINI_API_KEY for full open-ended AI translation.",
+      grammar_note: isMissingKey
+        ? "Offline Dictionary Mode: word-by-word lookup across all 299 lexicon entries and Randeri Gujarati grammar particles. Configure GEMINI_API_KEY for full open-ended AI translation."
+        : "AI model temporarily busy — showing offline dictionary lookup. Try again in a moment for full SOV AI translation.",
       engine: "offline-dictionary",
       fallback_reason: fallbackReason,
     };
@@ -828,6 +837,9 @@ export function offlineTranslate(
     });
   }
 
+  const isMissingKey =
+    !fallbackReason || /GEMINI_API_KEY/i.test(fallbackReason);
+
   return {
     translation_script: matchedTokens.map((t) => t.surface_script).join(" "),
     translation_roman: matchedTokens.map((t) => t.romanization).join(" "),
@@ -835,12 +847,13 @@ export function offlineTranslate(
     register_used: register,
     did_you_mean: null,
     word_breakdown: matchedTokens,
-    grammar_note:
-      unmatchedCount > 0
-        ? `Offline Dictionary Mode: strict whole-word lookup (${unmatchedCount} word${
-            unmatchedCount > 1 ? "s" : ""
-          } had no exact lexicon match and stayed untranslated). Configure GEMINI_API_KEY for full open-ended SOV AI translation.`
-        : "Offline Dictionary Mode: strict whole-word lexical lookup across all 299 entries (full SOV verb conjugation requires Live AI Grounded Mode via GEMINI_API_KEY).",
+    grammar_note: !isMissingKey
+      ? "AI model temporarily busy — showing offline dictionary lookup. Try again in a moment for full SOV AI translation."
+      : unmatchedCount > 0
+      ? `Offline Dictionary Mode: strict whole-word lookup (${unmatchedCount} word${
+          unmatchedCount > 1 ? "s" : ""
+        } had no exact lexicon match and stayed untranslated). Configure GEMINI_API_KEY for full open-ended SOV AI translation.`
+      : "Offline Dictionary Mode: strict whole-word lexical lookup across all 299 entries (full SOV verb conjugation requires Live AI Grounded Mode via GEMINI_API_KEY).",
     engine: "offline-dictionary",
     fallback_reason: fallbackReason,
   };

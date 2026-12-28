@@ -15,7 +15,17 @@ const calibration = (calibrationJson as { sentences: CalibrationSentence[] })
   .sentences;
 
 const DEFAULT_PRIMARY_MODEL = "gemini-3.8-flash";
-const FALLBACK_MODELS = ["gemini-flash-latest", "gemini-3.5-flash-lite"];
+const FALLBACK_MODELS = [
+  "gemini-3.8-flash",
+  "gemini-flash-latest",
+  "gemini-3.5-flash-lite",
+  "gemini-2.5-flash",
+  "gemini-2.5-flash-lite",
+];
+
+function delay(ms: number): Promise<void> {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
 
 const RequestSchema = z.object({
   text: z.string().trim().min(1).max(400),
@@ -262,50 +272,71 @@ Respond ONLY with valid JSON matching this exact schema:
       ? `Translate this English sentence into natural ${register}-register Zaban-i-Bohra:\n"${effectiveInput}"`
       : `Translate this Zaban-i-Bohra input into natural English and provide a full word-by-word interlinear breakdown (register context: ${register}):\n"${effectiveInput}"`;
 
-  const controller = new AbortController();
-  const timeout = setTimeout(() => controller.abort(), 18_000);
-
   let activeModel = primaryModel;
+  let lastTransientReason = "";
   try {
     let res: Response | null = null;
 
     for (let i = 0; i < candidateModels.length; i++) {
       activeModel = candidateModels[i];
-      res = await callGeminiModel(
-        activeModel,
-        apiKey,
-        systemPrompt,
-        userPrompt,
-        true,
-        controller.signal
-      );
+      const attemptController = new AbortController();
+      const attemptTimeout = setTimeout(() => attemptController.abort(), 7_500);
 
-      // If model rejects thinkingConfig with HTTP 400, retry same model cleanly without thinkingConfig
-      if (res.status === 400) {
+      try {
         res = await callGeminiModel(
           activeModel,
           apiKey,
           systemPrompt,
           userPrompt,
-          false,
-          controller.signal
+          true,
+          attemptController.signal
         );
+
+        // If model rejects thinkingConfig with HTTP 400, retry same model cleanly without thinkingConfig
+        if (res.status === 400) {
+          res = await callGeminiModel(
+            activeModel,
+            apiKey,
+            systemPrompt,
+            userPrompt,
+            false,
+            attemptController.signal
+          );
+        }
+      } catch (err) {
+        clearTimeout(attemptTimeout);
+        const isAbort = err instanceof Error && err.name === "AbortError";
+        lastTransientReason = isAbort
+          ? `Gemini timeout on ${activeModel}`
+          : `Gemini network error on ${activeModel}`;
+        console.warn(`[/api/translate] ${lastTransientReason}; advancing fallback chain`);
+        res = null;
+        if (i < candidateModels.length - 1) {
+          continue;
+        }
+        break;
+      } finally {
+        clearTimeout(attemptTimeout);
       }
 
-      // Retry next fallback model ONLY on HTTP 404 (model not found)
-      if (res.status === 404 && i < candidateModels.length - 1) {
+      // Advance to next model on 404, 503, or 429
+      if (
+        (res.status === 404 || res.status === 503 || res.status === 429) &&
+        i < candidateModels.length - 1
+      ) {
         console.warn(
-          `[/api/translate] Model ${activeModel} returned HTTP 404; retrying with ${candidateModels[i + 1]}`
+          `[/api/translate] Model ${activeModel} returned HTTP ${res.status}; retrying with ${candidateModels[i + 1]}`
         );
+        if (res.status === 503) {
+          await delay(400);
+        }
         continue;
       }
       break;
     }
 
-    clearTimeout(timeout);
-
     if (!res || !res.ok) {
-      const status = res?.status ?? 502;
+      const status = res?.status ?? 503;
       let apiMsg = "";
       try {
         const errJson = (await res?.json()) as GeminiResponse | undefined;
@@ -318,21 +349,24 @@ Respond ONLY with valid JSON matching this exact schema:
       console.error(
         `[/api/translate] Gemini API HTTP ${status} for model=${activeModel}${apiMsg}`
       );
-      const shortReason =
-        status === 404
-          ? `Model ${activeModel} not found (HTTP 404)`
-          : status === 400 || status === 403
-          ? `Gemini API key or model ${activeModel} rejected (HTTP ${status})`
-          : status === 429
-          ? `Gemini quota/rate limit on ${activeModel} (HTTP 429)`
-          : `Gemini error on ${activeModel} (HTTP ${status})`;
+      const shortReason = !res && lastTransientReason
+        ? lastTransientReason
+        : status === 404
+        ? `Model ${activeModel} not found (HTTP 404)`
+        : status === 400 || status === 403
+        ? `Gemini API key or model ${activeModel} rejected (HTTP ${status})`
+        : status === 429
+        ? `Gemini quota/rate limit on ${activeModel} (HTTP 429)`
+        : status === 503
+        ? `Gemini temporarily busy on ${activeModel} (HTTP 503)`
+        : `Gemini error on ${activeModel} (HTTP ${status})`;
       return NextResponse.json(
         {
           error: shortReason,
           fallback: "offline",
           fallback_reason: shortReason,
         },
-        { status: 502 }
+        { status: status === 503 ? 503 : 502 }
       );
     }
 
@@ -418,7 +452,6 @@ Respond ONLY with valid JSON matching this exact schema:
 
     return NextResponse.json(responsePayload);
   } catch (err) {
-    clearTimeout(timeout);
     const isAbort = err instanceof Error && err.name === "AbortError";
     const reason = isAbort
       ? `Gemini timeout on ${activeModel}`
