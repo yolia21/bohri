@@ -160,7 +160,7 @@ export default function HomePage() {
             Persian and Arabic nouns in Urdu-style conjunct verbs.
           </p>
           <span className="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-[var(--accent-brass)] group-hover:underline">
-            Browse 299-Word Dictionary <ArrowRight className="h-3.5 w-3.5" />
+            Browse {lexicon.stats.total}-Word Dictionary <ArrowRight className="h-3.5 w-3.5" />
           </span>
         </Link>
 

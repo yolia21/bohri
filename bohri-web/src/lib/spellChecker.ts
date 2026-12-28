@@ -387,7 +387,7 @@ export function checkBohriInput(input: string): DidYouMeanResult {
     }
   }
 
-  // Pass 2: Fuzzy Levenshtein typo check against all 299 lexicon entries
+  // Pass 2: Fuzzy Levenshtein typo check against all lexicon entries
   const tokens = corrected.split(/(\s+|[.,!?;:؟،۔]+)/);
   let fuzzyChanged = false;
   const rebuiltTokens = tokens.map((tok) => {

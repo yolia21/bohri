@@ -1,7 +1,7 @@
 {
   "language": "Zaban-i-Bohra",
   "script_name": "زبانِ بوہرہ",
-  "version": "2.2",
+  "version": "2.3",
   "allowed_etymology_tags": [
     "Guj",
     "Yemeni Ar 1500s–1720s",
@@ -4778,6 +4778,1769 @@
       "romanization": "bank",
       "ipa": "/bəŋk/",
       "meaning": "modern bank",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Modern Loan"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "ماتھو",
+      "romanization": "māthu",
+      "ipa": "/mɑːt̪ʰʊ/",
+      "meaning": "head, forehead",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "آنکھ",
+      "romanization": "ãkh",
+      "ipa": "/ɑ̃ːkʰ/",
+      "meaning": "eye",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "کان",
+      "romanization": "kān",
+      "ipa": "/kɑːn/",
+      "meaning": "ear",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "ناک",
+      "romanization": "nāk",
+      "ipa": "/nɑːk/",
+      "meaning": "nose",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "موڈھو",
+      "romanization": "moḍhu",
+      "ipa": "/moːdʰʊ/",
+      "meaning": "mouth, face",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "دانت",
+      "romanization": "dãt",
+      "ipa": "/d̪ɑ̃ːt̪/",
+      "meaning": "tooth, teeth",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "جیبھ",
+      "romanization": "jībh",
+      "ipa": "/dʒiːbʰ/",
+      "meaning": "tongue",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "گلو",
+      "romanization": "galu",
+      "ipa": "/gəlʊ/",
+      "meaning": "throat, neck (de-retroflexed)",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "پگ",
+      "romanization": "pag",
+      "ipa": "/pəg/",
+      "meaning": "foot, leg",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "آنگلی",
+      "romanization": "ãngli",
+      "ipa": "/ɑ̃ːgliː/",
+      "meaning": "finger, toe (de-retroflexed)",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "پیٹ",
+      "romanization": "peṭ",
+      "ipa": "/peːt/",
+      "meaning": "stomach, belly",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "پیٹھ",
+      "romanization": "pīṭh",
+      "ipa": "/piːtʰ/",
+      "meaning": "back (anatomy)",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "ہاڈکو",
+      "romanization": "hāḍku",
+      "ipa": "/hɑːdkʊ/",
+      "meaning": "bone",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "چامڈی",
+      "romanization": "chāmḍi",
+      "ipa": "/tʃɑːmdiː/",
+      "meaning": "skin, hide",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "لوہی",
+      "romanization": "lohi",
+      "ipa": "/loːhiː/",
+      "meaning": "blood",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "وال",
+      "romanization": "vāl",
+      "ipa": "/ʋɑːl/",
+      "meaning": "hair (de-retroflexed)",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "ہونٹھ",
+      "romanization": "honṭh",
+      "ipa": "/hoːntʰ/",
+      "meaning": "lip",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "کھبھو",
+      "romanization": "khabho",
+      "ipa": "/kʰəbʰoː/",
+      "meaning": "shoulder",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "تاو",
+      "romanization": "tāv",
+      "ipa": "/t̪ɑːʋ/",
+      "meaning": "fever",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "دکھاوو",
+      "romanization": "dukhāvo",
+      "ipa": "/d̪ʊkʰɑːʋoː/",
+      "meaning": "pain, ache",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "کھانسی",
+      "romanization": "khãsi",
+      "ipa": "/kʰɑ̃ːsiː/",
+      "meaning": "cough",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "شردی",
+      "romanization": "šardi",
+      "ipa": "/ʃəɾd̪iː/",
+      "meaning": "head cold, sniffles",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "پرسیوو",
+      "romanization": "parsevo",
+      "ipa": "/pəɾseːʋoː/",
+      "meaning": "sweat, perspiration",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "گھا",
+      "romanization": "ghā",
+      "ipa": "/gʰɑː/",
+      "meaning": "wound, cut",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "آندھلو",
+      "romanization": "ãdhlo",
+      "ipa": "/ɑ̃ːd̪ʰloː/",
+      "meaning": "blind (de-retroflexed)",
+      "pos": "adj.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "بیہرو",
+      "romanization": "behro",
+      "ipa": "/beːhɾoː/",
+      "meaning": "deaf",
+      "pos": "adj.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "نبلو",
+      "romanization": "nablo",
+      "ipa": "/nəbloː/",
+      "meaning": "weak, frail (de-retroflexed)",
+      "pos": "adj.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "ساجو",
+      "romanization": "sāju",
+      "ipa": "/sɑːdʒʊ/",
+      "meaning": "healed, healthy",
+      "pos": "adj.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "چھاپرو",
+      "romanization": "chhāpru",
+      "ipa": "/tʃʰɑːpɾʊ/",
+      "meaning": "tiled roof, eaves",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "بھینت",
+      "romanization": "bhĩt",
+      "ipa": "/bʰĩːt̪/",
+      "meaning": "wall (household)",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "دادر",
+      "romanization": "dādar",
+      "ipa": "/d̪ɑːd̪əɾ/",
+      "meaning": "staircase, steps",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "آنگنو",
+      "romanization": "ãngnu",
+      "ipa": "/ɑ̃ːgnʊ/",
+      "meaning": "inner courtyard (de-retroflexed)",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "کھاٹلو",
+      "romanization": "khāṭlo",
+      "ipa": "/kʰɑːtloː/",
+      "meaning": "woven charpoy cot",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "اوسیکو",
+      "romanization": "osīku",
+      "ipa": "/oːsiːkʊ/",
+      "meaning": "head pillow",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "پٹی",
+      "romanization": "peṭi",
+      "ipa": "/peːtiː/",
+      "meaning": "wooden chest, trunk",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "تالو",
+      "romanization": "tālu",
+      "ipa": "/t̪ɑːlʊ/",
+      "meaning": "padlock, lock (de-retroflexed)",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "دیوو",
+      "romanization": "dīvo",
+      "ipa": "/d̪iːʋoː/",
+      "meaning": "clay oil lamp",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "ساورنو",
+      "romanization": "sāvarno",
+      "ipa": "/sɑːʋəɾnoː/",
+      "meaning": "broom (de-retroflexed)",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "اوتلو",
+      "romanization": "oṭlo",
+      "ipa": "/oːtloː/",
+      "meaning": "raised front stoop, stone porch",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "چوک",
+      "romanization": "chok",
+      "ipa": "/tʃoːk/",
+      "meaning": "open square, household courtyard",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Family & People",
+      "script": "مامو",
+      "romanization": "māmo",
+      "ipa": "/mɑːmoː/",
+      "meaning": "maternal uncle",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Family & People",
+      "script": "ماسی",
+      "romanization": "māsi",
+      "ipa": "/mɑːsiː/",
+      "meaning": "maternal aunt",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Family & People",
+      "script": "کاکو",
+      "romanization": "kāko",
+      "ipa": "/kɑːkoː/",
+      "meaning": "paternal uncle",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Family & People",
+      "script": "فوئی",
+      "romanization": "foi",
+      "ipa": "/foːiː/",
+      "meaning": "paternal aunt",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Family & People",
+      "script": "سسرو",
+      "romanization": "sasro",
+      "ipa": "/səsɾoː/",
+      "meaning": "father-in-law",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Family & People",
+      "script": "ساسو",
+      "romanization": "sāsu",
+      "ipa": "/sɑːsʊ/",
+      "meaning": "mother-in-law",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Family & People",
+      "script": "جمئی",
+      "romanization": "jamai",
+      "ipa": "/dʒəməi/",
+      "meaning": "son-in-law",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Family & People",
+      "script": "وہو",
+      "romanization": "vahu",
+      "ipa": "/ʋəhʊ/",
+      "meaning": "daughter-in-law, bride",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Family & People",
+      "script": "بھتریجو",
+      "romanization": "bhatrījo",
+      "ipa": "/bʰət̪ɾiːdʒoː/",
+      "meaning": "nephew (brother's son)",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Family & People",
+      "script": "بھانجو",
+      "romanization": "bhānjo",
+      "ipa": "/bʰɑːndʒoː/",
+      "meaning": "nephew (sister's son)",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "سیووو",
+      "romanization": "sīvvu",
+      "ipa": "/siːʋʋʊ/",
+      "meaning": "to sew, stitch",
+      "pos": "v.",
+      "register": "Both",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "ونوو",
+      "romanization": "vanvu",
+      "ipa": "/ʋənʋʊ/",
+      "meaning": "to weave (de-retroflexed)",
+      "pos": "v.",
+      "register": "Both",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "رنگوو",
+      "romanization": "rangvu",
+      "ipa": "/ɾəŋgʋʊ/",
+      "meaning": "to dye, color",
+      "pos": "v.",
+      "register": "Both",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "دھووو",
+      "romanization": "dhovu",
+      "ipa": "/d̪ʰoːʋʊ/",
+      "meaning": "to wash (clothes/hands)",
+      "pos": "v.",
+      "register": "Both",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "سوکاووو",
+      "romanization": "sukāvvu",
+      "ipa": "/sʊkɑːʋʋʊ/",
+      "meaning": "to dry in the sun",
+      "pos": "v.",
+      "register": "Both",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "سوئی",
+      "romanization": "soi",
+      "ipa": "/soːiː/",
+      "meaning": "sewing needle",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "دورو",
+      "romanization": "doro",
+      "ipa": "/d̪oːɾoː/",
+      "meaning": "thread, cord",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "کھاڈی",
+      "romanization": "khāḍi",
+      "ipa": "/kʰɑːdiː/",
+      "meaning": "handloom, handspun cloth",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "خیسو",
+      "romanization": "khīsu",
+      "ipa": "/kʰiːsʊ/",
+      "meaning": "pocket",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "بانہ",
+      "romanization": "bãh",
+      "ipa": "/bɑ̃ːh/",
+      "meaning": "sleeve, upper arm",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "ریشم",
+      "romanization": "rešam",
+      "ipa": "/ɾeːʃəm/",
+      "meaning": "silk thread, raw silk",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "مخمل",
+      "romanization": "maxmal",
+      "ipa": "/məxməl/",
+      "meaning": "velvet",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "زری",
+      "romanization": "zari",
+      "ipa": "/zəɾiː/",
+      "meaning": "gold-thread brocade (Surat specialty)",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "کمخواب",
+      "romanization": "kamxwāb",
+      "ipa": "/kəmxʋɑːb/",
+      "meaning": "rich silk brocade (kinkhab)",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "کمربند",
+      "romanization": "kamarband",
+      "ipa": "/kəməɾbənd̪/",
+      "meaning": "woven waist sash, cummerbund",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "آستین",
+      "romanization": "āstīn",
+      "ipa": "/ɑːst̪iːn/",
+      "meaning": "tailored sleeve",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "دامن",
+      "romanization": "dāman",
+      "ipa": "/d̪ɑːmən/",
+      "meaning": "hem, skirt of a robe",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "گریبان",
+      "romanization": "garebān",
+      "ipa": "/gəɾeːbɑːn/",
+      "meaning": "collar, neckline",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "کشیدہ",
+      "romanization": "kašīda",
+      "ipa": "/kəʃiːd̪ə/",
+      "meaning": "fine embroidery",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "رومال",
+      "romanization": "rūmāl",
+      "ipa": "/ɾuːmɑːl/",
+      "meaning": "handkerchief, square scarf",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Family & People",
+      "script": "درزی",
+      "romanization": "darzi",
+      "ipa": "/d̪əɾziː/",
+      "meaning": "tailor",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Family & People",
+      "script": "رنگریز",
+      "romanization": "rangrez",
+      "ipa": "/ɾəŋgɾeːz/",
+      "meaning": "master cloth dyer",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Family & People",
+      "script": "جولاہا",
+      "romanization": "julāha",
+      "ipa": "/dʒʊlɑːhə/",
+      "meaning": "weaver",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "پوستین",
+      "romanization": "postīn",
+      "ipa": "/poːst̪iːn/",
+      "meaning": "lined cloak, winter coat",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "دیوار",
+      "romanization": "dīwār",
+      "ipa": "/d̪iːʋɑːɾ/",
+      "meaning": "wall, rampart",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "بام",
+      "romanization": "bām",
+      "ipa": "/bɑːm/",
+      "meaning": "terrace roof, rooftop",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "زینہ",
+      "romanization": "zīna",
+      "ipa": "/ziːnə/",
+      "meaning": "stairway, ladder",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "ایوان",
+      "romanization": "aiwān",
+      "ipa": "/əiʋɑːn/",
+      "meaning": "arched hall, grand veranda",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "تخت",
+      "romanization": "taxt",
+      "ipa": "/t̪əxt̪/",
+      "meaning": "wooden divan, raised seat",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "شمع",
+      "romanization": "šam'",
+      "ipa": "/ʃəm/",
+      "meaning": "wax candle",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Farsi 1400s–1750s",
+      "origin_note": "Arabic root mediated via Persian literary usage"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "قفل",
+      "romanization": "qufl",
+      "ipa": "/qʊfl/",
+      "meaning": "iron lock",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Farsi 1400s–1750s",
+      "origin_note": "Arabic root mediated via Indo-Persian"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "کارخانہ",
+      "romanization": "kārxāna",
+      "ipa": "/kɑːɾxɑːnə/",
+      "meaning": "workshop, weaving manufactory",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "چہرہ",
+      "romanization": "chehra",
+      "ipa": "/tʃeːhɾə/",
+      "meaning": "face, countenance",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "چشم",
+      "romanization": "čašm",
+      "ipa": "/tʃəʃm/",
+      "meaning": "eye (poetic/literary)",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "خون",
+      "romanization": "xūn",
+      "ipa": "/xuːn/",
+      "meaning": "blood",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "سینہ",
+      "romanization": "sīna",
+      "ipa": "/siːnə/",
+      "meaning": "chest, bosom",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "درد",
+      "romanization": "dard",
+      "ipa": "/d̪əɾd̪/",
+      "meaning": "pain, ache, sorrow",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "دوا",
+      "romanization": "dawā",
+      "ipa": "/d̪əʋɑː/",
+      "meaning": "medicine, remedy",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s",
+      "origin_note": "Arabic root dawā' via Indo-Persian daily usage"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "زخم",
+      "romanization": "zaxm",
+      "ipa": "/zəxm/",
+      "meaning": "wound, injury",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "بیمار",
+      "romanization": "bīmār",
+      "ipa": "/biːmɑːɾ/",
+      "meaning": "ill, sick",
+      "pos": "adj.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "تندرست",
+      "romanization": "tandurust",
+      "ipa": "/t̪ənd̪ʊɾʊst̪/",
+      "meaning": "healthy, vigorous",
+      "pos": "adj.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "کمزور",
+      "romanization": "kamzor",
+      "ipa": "/kəmzoːɾ/",
+      "meaning": "weak, feeble",
+      "pos": "adj.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "آرام کروو",
+      "romanization": "ārām karvu",
+      "ipa": "/ɑːɾɑːm kəɾʋʊ/",
+      "meaning": "to rest, recover",
+      "pos": "v.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "علاج کروو",
+      "romanization": "ilāj karvu",
+      "ipa": "/ɪlɑːdʒ kəɾʋʊ/",
+      "meaning": "to treat medically, cure",
+      "pos": "v.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s",
+      "origin_note": "Arabic root via Persianate conjunct usage"
+    },
+    {
+      "category": "Family & People",
+      "script": "خاندان",
+      "romanization": "xāndān",
+      "ipa": "/xɑːnd̪ɑːn/",
+      "meaning": "lineage, extended family",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Family & People",
+      "script": "داماد",
+      "romanization": "dāmād",
+      "ipa": "/d̪ɑːmɑːd̪/",
+      "meaning": "son-in-law, bridegroom",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Family & People",
+      "script": "بیوہ",
+      "romanization": "bewa",
+      "ipa": "/beːʋə/",
+      "meaning": "widow",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Family & People",
+      "script": "ہمسایہ",
+      "romanization": "hamsāya",
+      "ipa": "/həmsɑːjə/",
+      "meaning": "neighbor (literary)",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Family & People",
+      "script": "شوہر",
+      "romanization": "šauhar",
+      "ipa": "/ʃəuhəɾ/",
+      "meaning": "husband",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Family & People",
+      "script": "فرزند",
+      "romanization": "farzand",
+      "ipa": "/fəɾzənd̪/",
+      "meaning": "son, offspring (formal)",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "معوز",
+      "romanization": "ma'waz",
+      "ipa": "/məʋəz/",
+      "meaning": "woven Hadhrami/Yemeni men's wrap",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "ثوب",
+      "romanization": "saub",
+      "ipa": "/səub/",
+      "meaning": "long flowing robe",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "عمامہ",
+      "romanization": "imāma",
+      "ipa": "/ɪmɑːmə/",
+      "meaning": "wrapped scholarly turban",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "حزام",
+      "romanization": "ḥizām",
+      "ipa": "/hɪzɑːm/",
+      "meaning": "embroidered waist belt",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "شال",
+      "romanization": "šāl",
+      "ipa": "/ʃɑːl/",
+      "meaning": "shoulder shawl (Yemeni/Indian Ocean trade)",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s",
+      "origin_note": "Persian šāl circulated via Red Sea–Surat textile trade"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "حنا",
+      "romanization": "ḥinnā",
+      "ipa": "/hɪnnɑː/",
+      "meaning": "henna dye (hands/beard)",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "کحل",
+      "romanization": "kuḥl",
+      "ipa": "/kʊhl/",
+      "meaning": "kohl eyeliner (medicinal & cosmetic)",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "مر",
+      "romanization": "murr",
+      "ipa": "/mʊɾɾ/",
+      "meaning": "Arabian myrrh resin (remedy & incense)",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "دیوانیہ",
+      "romanization": "dīwāniya",
+      "ipa": "/d̪iːʋɑːnɪjə/",
+      "meaning": "men's reception parlor",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "مسند",
+      "romanization": "masnad",
+      "ipa": "/məsnəd̪/",
+      "meaning": "firm floor backrest cushion",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "فرش",
+      "romanization": "farš",
+      "ipa": "/fəɾʃ/",
+      "meaning": "floor seating mat, spread",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "صندوق",
+      "romanization": "sandūg",
+      "ipa": "/sənd̪uːg/",
+      "meaning": "brass-studded wooden sea chest (Yemeni /g/)",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "مفتاح",
+      "romanization": "miftāḥ",
+      "ipa": "/mɪft̪ɑːh/",
+      "meaning": "ornate iron key",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "فانوس",
+      "romanization": "fānūs",
+      "ipa": "/fɑːnuːs/",
+      "meaning": "hanging glass lantern",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "سطح",
+      "romanization": "saṭḥ",
+      "ipa": "/səth/",
+      "meaning": "flat rooftop terrace",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "حمی",
+      "romanization": "ḥummā",
+      "ipa": "/hʊmmɑː/",
+      "meaning": "malarial or coastal fever",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "وجع",
+      "romanization": "waja'",
+      "ipa": "/ʋədʒə/",
+      "meaning": "sharp ache, bodily pain",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "زکام",
+      "romanization": "zukām",
+      "ipa": "/zʊkɑːm/",
+      "meaning": "nasal catarrh, head cold",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "حجامہ",
+      "romanization": "ḥijāma",
+      "ipa": "/hɪdʒɑːmə/",
+      "meaning": "cupping therapy",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "عرق",
+      "romanization": "arag",
+      "ipa": "/əɾəg/",
+      "meaning": "sweat, distilled herbal essence (Yemeni /g/)",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "مرہم",
+      "romanization": "marham",
+      "ipa": "/məɾhəm/",
+      "meaning": "herbal salve, ointment",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "رگبہ",
+      "romanization": "ragaba",
+      "ipa": "/ɾəgəbə/",
+      "meaning": "neck, nape (Yemeni /g/)",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Family & People",
+      "script": "عروس",
+      "romanization": "arūs",
+      "ipa": "/əɾuːs/",
+      "meaning": "bride",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Family & People",
+      "script": "عریس",
+      "romanization": "arīs",
+      "ipa": "/əɾiːs/",
+      "meaning": "bridegroom",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Family & People",
+      "script": "نسیب",
+      "romanization": "nasīb",
+      "ipa": "/nəsiːb/",
+      "meaning": "brother-in-law, kinsman by marriage",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Family & People",
+      "script": "حفید",
+      "romanization": "ḥafīd",
+      "ipa": "/həfiːd̪/",
+      "meaning": "grandchild, grandson",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Family & People",
+      "script": "اہلِ بیت",
+      "romanization": "ahl-i-bait",
+      "ipa": "/əhlɪ bəit̪/",
+      "meaning": "household folk, family members",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Family & People",
+      "script": "قبائل",
+      "romanization": "gabāil",
+      "ipa": "/gəbɑːɪl/",
+      "meaning": "tribes, ancestral clans (Yemeni /g/)",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "قماش",
+      "romanization": "qumāš",
+      "ipa": "/qʊmɑːʃ/",
+      "meaning": "woven textile, yardage cloth",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Levantine Ar 1500s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "دیباج",
+      "romanization": "dībāj",
+      "ipa": "/d̪iːbɑːdʒ/",
+      "meaning": "Damascus silk brocade",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Levantine Ar 1500s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "خیاط",
+      "romanization": "xayyāṭ",
+      "ipa": "/xəjjɑːt/",
+      "meaning": "tailor, seamster",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Levantine Ar 1500s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "جیب",
+      "romanization": "jeb",
+      "ipa": "/dʒeːb/",
+      "meaning": "garment pocket",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Levantine Ar 1500s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "مخدہ",
+      "romanization": "maxadda",
+      "ipa": "/məxəd̪d̪ə/",
+      "meaning": "stuffed cushion, bed pillow",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Levantine Ar 1500s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "دربزین",
+      "romanization": "darabzīn",
+      "ipa": "/d̪əɾəbziːn/",
+      "meaning": "carved wooden balustrade, stair railing",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Levantine Ar 1500s–1750s",
+      "origin_note": "Ottoman-Levantine architectural term (ult. Persian/Greek)"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "مکنسہ",
+      "romanization": "miknasa",
+      "ipa": "/mɪknəsə/",
+      "meaning": "household broom",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Levantine Ar 1500s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "عتبہ",
+      "romanization": "ataba",
+      "ipa": "/ət̪əbə/",
+      "meaning": "stone threshold, doorstep",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Levantine Ar 1500s–1750s"
+    },
+    {
+      "category": "Family & People",
+      "script": "کنہ",
+      "romanization": "kanna",
+      "ipa": "/kənnə/",
+      "meaning": "daughter-in-law",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Levantine Ar 1500s–1750s"
+    },
+    {
+      "category": "Family & People",
+      "script": "صہر",
+      "romanization": "ṣihr",
+      "ipa": "/sɪhɾ/",
+      "meaning": "son-in-law, brother-in-law",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Levantine Ar 1500s–1750s"
+    },
+    {
+      "category": "Family & People",
+      "script": "ارملہ",
+      "romanization": "armala",
+      "ipa": "/əɾmələ/",
+      "meaning": "widow",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Levantine Ar 1500s–1750s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "تعبان",
+      "romanization": "ta'bān",
+      "ipa": "/t̪əbɑːn/",
+      "meaning": "tired, worn out",
+      "pos": "adj.",
+      "register": "Bazaar",
+      "etymology": "Levantine Ar 1500s–1750s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "مریض",
+      "romanization": "marīz",
+      "ipa": "/məɾiːz/",
+      "meaning": "sick, patient",
+      "pos": "adj.",
+      "register": "Both",
+      "etymology": "Levantine Ar 1500s–1750s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "نفس",
+      "romanization": "nafas",
+      "ipa": "/nəfəs/",
+      "meaning": "breath, breathing",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Levantine Ar 1500s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "دار",
+      "romanization": "dār",
+      "ipa": "/d̪ɑːɾ/",
+      "meaning": "courtyard mansion, residence",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Iraqi Ar 1225–1300s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "طراز",
+      "romanization": "ṭirāz",
+      "ipa": "/tɪɾɑːz/",
+      "meaning": "inscribed royal-band silk textile",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Iraqi Ar 1225–1300s",
+      "origin_note": "Abbasid Iraq textile workshop tradition (ult. Persian)"
+    },
+    {
+      "category": "Family & People",
+      "script": "حکیم",
+      "romanization": "ḥakīm",
+      "ipa": "/həkiːm/",
+      "meaning": "Unani physician, sage",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Iraqi Ar 1225–1300s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "سرداب",
+      "romanization": "sardāb",
+      "ipa": "/səɾd̪ɑːb/",
+      "meaning": "cool subterranean cellar room",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Iraqi Ar 1225–1300s",
+      "origin_note": "Baghdad/Kufa summer architecture (ult. Persian sard-āb)"
+    },
+    {
+      "category": "Family & People",
+      "script": "نقیب",
+      "romanization": "naqīb",
+      "ipa": "/nəqiːb/",
+      "meaning": "guild head, lineage warden",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Iraqi Ar 1225–1300s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "بشت",
+      "romanization": "bišt",
+      "ipa": "/bɪʃt̪/",
+      "meaning": "sheer gold-trimmed Gulf/Basra cloak",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Basra Ar 1600s–1700s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "شناشیل",
+      "romanization": "šanāšīl",
+      "ipa": "/ʃənɑːʃiːl/",
+      "meaning": "projecting carved teak balcony",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Basra Ar 1600s–1700s",
+      "origin_note": "Iconic Ottoman Basra wooden architecture (ult. Persian šāh-nišīn)"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "حصیر",
+      "romanization": "ḥaṣīr",
+      "ipa": "/həsiːɾ/",
+      "meaning": "woven reed floor mat",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Basra Ar 1600s–1700s"
+    },
+    {
+      "category": "Family & People",
+      "script": "خویہ",
+      "romanization": "xūya",
+      "ipa": "/xuːjə/",
+      "meaning": "my brother, mate (Basra colloquial)",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Basra Ar 1600s–1700s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "توال",
+      "romanization": "tuvāl",
+      "ipa": "/t̪ʊʋɑːl/",
+      "meaning": "bath or hand towel",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Port 1510s–1600s",
+      "origin_note": "Portuguese toalha via Gujarat coastal contact"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "استری",
+      "romanization": "istri",
+      "ipa": "/ɪst̪ɾiː/",
+      "meaning": "clothes pressing iron",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Port 1510s–1600s",
+      "origin_note": "Portuguese estirar ('to stretch/press') in Gujarati/Urdu textile usage"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "بٹن",
+      "romanization": "baṭan",
+      "ipa": "/bətən/",
+      "meaning": "garment button",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Port 1510s–1600s",
+      "origin_note": "Portuguese botão, later reinforced by English button"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "الپن",
+      "romanization": "alpin",
+      "ipa": "/əlpɪn/",
+      "meaning": "dressmaker's straight pin",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Port 1510s–1600s",
+      "origin_note": "Portuguese alfinete attested in coastal Gujarati"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "بدن",
+      "romanization": "badan",
+      "ipa": "/bəd̪ən/",
+      "meaning": "body, physique",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "جسم",
+      "romanization": "jism",
+      "ipa": "/dʒɪsm/",
+      "meaning": "physical body",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "روح",
+      "romanization": "rūḥ",
+      "ipa": "/ɾuːh/",
+      "meaning": "spirit, soul",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "صحت",
+      "romanization": "ṣiḥḥat",
+      "ipa": "/sɪhhət̪/",
+      "meaning": "health, soundness",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "شفا",
+      "romanization": "šifā",
+      "ipa": "/ʃɪfɑː/",
+      "meaning": "healing, recovery",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "مرض",
+      "romanization": "maraz",
+      "ipa": "/məɾəz/",
+      "meaning": "disease, malady",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "طب",
+      "romanization": "ṭibb",
+      "ipa": "/tɪbb/",
+      "meaning": "classical medicine, medical science",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Family & People",
+      "script": "طبیب",
+      "romanization": "ṭabīb",
+      "ipa": "/təbiːb/",
+      "meaning": "physician, doctor",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "نبض",
+      "romanization": "nabz",
+      "ipa": "/nəbz/",
+      "meaning": "pulse (medical)",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "خلط",
+      "romanization": "xilṭ",
+      "ipa": "/xɪlt/",
+      "meaning": "bodily humor (Unani medicine)",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "نکاح",
+      "romanization": "nikāḥ",
+      "ipa": "/nɪkɑːh/",
+      "meaning": "Islamic marriage contract",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "مہر",
+      "romanization": "mahr",
+      "ipa": "/məhɾ/",
+      "meaning": "bridal dower",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "وراثت",
+      "romanization": "wirāsat",
+      "ipa": "/ʋɪɾɑːsət̪/",
+      "meaning": "inheritance, heritage",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "نسب",
+      "romanization": "nasab",
+      "ipa": "/nəsəb/",
+      "meaning": "genealogy, noble descent",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Family & People",
+      "script": "یتیم",
+      "romanization": "yatīm",
+      "ipa": "/jət̪iːm/",
+      "meaning": "orphan",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "لباس",
+      "romanization": "libās",
+      "ipa": "/lɪbɑːs/",
+      "meaning": "attire, dress, raiment",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "کفن",
+      "romanization": "kafan",
+      "ipa": "/kəfən/",
+      "meaning": "burial shroud",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "عمر",
+      "romanization": "umr",
+      "ipa": "/ʊmɾ/",
+      "meaning": "age, lifespan",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Family & People",
+      "script": "ڈاکٹر",
+      "romanization": "ḍokṭar",
+      "ipa": "/doːktəɾ/",
+      "meaning": "modern medical doctor",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Modern Loan"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "ہسپتال",
+      "romanization": "haspatāl",
+      "ipa": "/həspət̪ɑːl/",
+      "meaning": "modern hospital",
       "pos": "n.",
       "register": "Bazaar",
       "etymology": "Modern Loan"

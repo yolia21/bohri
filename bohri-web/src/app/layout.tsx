@@ -38,7 +38,7 @@ const notoNastaliq = Noto_Nastaliq_Urdu({
 export const metadata: Metadata = {
   title: "Zaban-i-Bohra (زبانِ بوہرہ) — Language, Translator & Rander Heritage",
   description:
-    "Explore Zaban-i-Bohra: a naturalistic Indian Ocean contact language rooted in Rander, Gujarat with a two-way translator, interactive monsoon map, 299-entry lexicon, and living literature.",
+    "Explore Zaban-i-Bohra: a naturalistic Indian Ocean contact language rooted in Rander, Gujarat with a two-way translator, interactive monsoon map, searchable lexicon, and living literature.",
 };
 
 const THEME_INIT_SCRIPT = `

@@ -758,7 +758,7 @@ export function offlineTranslate(
       did_you_mean: dym.hasIssues ? dym : null,
       word_breakdown: breakdown,
       grammar_note: isMissingKey
-        ? "Offline Dictionary Mode: word-by-word lookup across all 299 lexicon entries and Randeri Gujarati grammar particles. Configure GEMINI_API_KEY for full open-ended AI translation."
+        ? `Offline Dictionary Mode: word-by-word lookup across all ${lexicon.stats.total} lexicon entries and Randeri Gujarati grammar particles. Configure GEMINI_API_KEY for full open-ended AI translation.`
         : "AI model temporarily busy — showing offline dictionary lookup. Try again in a moment for full SOV AI translation.",
       engine: "offline-dictionary",
       fallback_reason: fallbackReason,
@@ -853,7 +853,7 @@ export function offlineTranslate(
       ? `Offline Dictionary Mode: strict whole-word lookup (${unmatchedCount} word${
           unmatchedCount > 1 ? "s" : ""
         } had no exact lexicon match and stayed untranslated). Configure GEMINI_API_KEY for full open-ended SOV AI translation.`
-      : "Offline Dictionary Mode: strict whole-word lexical lookup across all 299 entries (full SOV verb conjugation requires Live AI Grounded Mode via GEMINI_API_KEY).",
+      : `Offline Dictionary Mode: strict whole-word lexical lookup across all ${lexicon.stats.total} entries (full SOV verb conjugation requires Live AI Grounded Mode via GEMINI_API_KEY).`,
     engine: "offline-dictionary",
     fallback_reason: fallbackReason,
   };

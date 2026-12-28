@@ -1,8 +1,8 @@
-# 5. Core Lexicon (474 Entries)
+# 5. Core Lexicon (649 Entries)
 
-Synchronized 1:1 with `lexicon.json` (v2.2). Every entry specifies Perso-Arabic script (no `ڑ`, standard Perso-Arabic `ی` and `ک`), Romanization, IPA, English meaning, part of speech, register (`Bazaar`, `Adabi`, or `Both`), era-specific etymology tag, and optional relay/origin note.
+Synchronized 1:1 with `lexicon.json` (v2.3). Every entry specifies Perso-Arabic script (no `ڑ`, standard Perso-Arabic `ی` and `ک`), Romanization, IPA, English meaning, part of speech, register (`Bazaar`, `Adabi`, or `Both`), era-specific etymology tag, and optional relay/origin note.
 
-## 5.1 Family & People (46 Entries)
+## 5.1 Family & People (80 Entries)
 
 | Script | Romanization | IPA | English Meaning | POS | Register | Etymology | Notes |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
@@ -52,8 +52,42 @@ Synchronized 1:1 with `lexicon.json` (v2.2). Every entry specifies Perso-Arabic 
 | بزاز | **bazzāz** | `/bəzzɑːz/` | draper, fine cloth merchant | `n.` | Adabi | `Iraqi Ar 1225–1300s` |  |
 | پادری | **pādri** | `/pɑːd̪ɾiː/` | Christian priest, friar | `n.` | Both | `Port 1510s–1600s` | Portuguese padre attested in Mughal Surat and Gujarat coast |
 | قاضی | **qāzī** | `/qɑːziː/` | Islamic judge, magistrate | `n.` | Both | `Classical/Shared Ar` |  |
+| مامو | **māmo** | `/mɑːmoː/` | maternal uncle | `n.` | Bazaar | `Guj` |  |
+| ماسی | **māsi** | `/mɑːsiː/` | maternal aunt | `n.` | Bazaar | `Guj` |  |
+| کاکو | **kāko** | `/kɑːkoː/` | paternal uncle | `n.` | Bazaar | `Guj` |  |
+| فوئی | **foi** | `/foːiː/` | paternal aunt | `n.` | Bazaar | `Guj` |  |
+| سسرو | **sasro** | `/səsɾoː/` | father-in-law | `n.` | Bazaar | `Guj` |  |
+| ساسو | **sāsu** | `/sɑːsʊ/` | mother-in-law | `n.` | Bazaar | `Guj` |  |
+| جمئی | **jamai** | `/dʒəməi/` | son-in-law | `n.` | Bazaar | `Guj` |  |
+| وہو | **vahu** | `/ʋəhʊ/` | daughter-in-law, bride | `n.` | Bazaar | `Guj` |  |
+| بھتریجو | **bhatrījo** | `/bʰət̪ɾiːdʒoː/` | nephew (brother's son) | `n.` | Bazaar | `Guj` |  |
+| بھانجو | **bhānjo** | `/bʰɑːndʒoː/` | nephew (sister's son) | `n.` | Bazaar | `Guj` |  |
+| درزی | **darzi** | `/d̪əɾziː/` | tailor | `n.` | Both | `Farsi 1400s–1750s` |  |
+| رنگریز | **rangrez** | `/ɾəŋgɾeːz/` | master cloth dyer | `n.` | Both | `Farsi 1400s–1750s` |  |
+| جولاہا | **julāha** | `/dʒʊlɑːhə/` | weaver | `n.` | Both | `Farsi 1400s–1750s` |  |
+| خاندان | **xāndān** | `/xɑːnd̪ɑːn/` | lineage, extended family | `n.` | Both | `Farsi 1400s–1750s` |  |
+| داماد | **dāmād** | `/d̪ɑːmɑːd̪/` | son-in-law, bridegroom | `n.` | Adabi | `Farsi 1400s–1750s` |  |
+| بیوہ | **bewa** | `/beːʋə/` | widow | `n.` | Both | `Farsi 1400s–1750s` |  |
+| ہمسایہ | **hamsāya** | `/həmsɑːjə/` | neighbor (literary) | `n.` | Adabi | `Farsi 1400s–1750s` |  |
+| شوہر | **šauhar** | `/ʃəuhəɾ/` | husband | `n.` | Both | `Farsi 1400s–1750s` |  |
+| فرزند | **farzand** | `/fəɾzənd̪/` | son, offspring (formal) | `n.` | Adabi | `Farsi 1400s–1750s` |  |
+| عروس | **arūs** | `/əɾuːs/` | bride | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| عریس | **arīs** | `/əɾiːs/` | bridegroom | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| نسیب | **nasīb** | `/nəsiːb/` | brother-in-law, kinsman by marriage | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| حفید | **ḥafīd** | `/həfiːd̪/` | grandchild, grandson | `n.` | Adabi | `Yemeni Ar 1500s–1720s` |  |
+| اہلِ بیت | **ahl-i-bait** | `/əhlɪ bəit̪/` | household folk, family members | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| قبائل | **gabāil** | `/gəbɑːɪl/` | tribes, ancestral clans (Yemeni /g/) | `n.` | Bazaar | `Yemeni Ar 1500s–1720s` |  |
+| کنہ | **kanna** | `/kənnə/` | daughter-in-law | `n.` | Bazaar | `Levantine Ar 1500s–1750s` |  |
+| صہر | **ṣihr** | `/sɪhɾ/` | son-in-law, brother-in-law | `n.` | Both | `Levantine Ar 1500s–1750s` |  |
+| ارملہ | **armala** | `/əɾmələ/` | widow | `n.` | Adabi | `Levantine Ar 1500s–1750s` |  |
+| حکیم | **ḥakīm** | `/həkiːm/` | Unani physician, sage | `n.` | Both | `Iraqi Ar 1225–1300s` |  |
+| نقیب | **naqīb** | `/nəqiːb/` | guild head, lineage warden | `n.` | Adabi | `Iraqi Ar 1225–1300s` |  |
+| خویہ | **xūya** | `/xuːjə/` | my brother, mate (Basra colloquial) | `n.` | Bazaar | `Basra Ar 1600s–1700s` |  |
+| طبیب | **ṭabīb** | `/təbiːb/` | physician, doctor | `n.` | Adabi | `Classical/Shared Ar` |  |
+| یتیم | **yatīm** | `/jət̪iːm/` | orphan | `n.` | Both | `Classical/Shared Ar` |  |
+| ڈاکٹر | **ḍokṭar** | `/doːktəɾ/` | modern medical doctor | `n.` | Bazaar | `Modern Loan` |  |
 
-## 5.2 Home, Architecture & Daily Life (63 Entries)
+## 5.2 Home, Architecture & Daily Life (160 Entries)
 
 | Script | Romanization | IPA | English Meaning | POS | Register | Etymology | Notes |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
@@ -120,6 +154,103 @@ Synchronized 1:1 with `lexicon.json` (v2.2). Every entry specifies Perso-Arabic 
 | سجادہ | **sajjāda** | `/sədʒdʒɑːd̪ə/` | prayer rug, woven mat | `n.` | Both | `Levantine Ar 1500s–1750s` |  |
 | جامع | **jāmi'** | `/dʒɑːmɪ/` | Friday congregational mosque | `n.` | Adabi | `Classical/Shared Ar` |  |
 | رسالہ | **risāla** | `/ɾɪsɑːlə/` | treatise, epistle, booklet | `n.` | Adabi | `Classical/Shared Ar` |  |
+| ماتھو | **māthu** | `/mɑːt̪ʰʊ/` | head, forehead | `n.` | Both | `Guj` |  |
+| آنکھ | **ãkh** | `/ɑ̃ːkʰ/` | eye | `n.` | Both | `Guj` |  |
+| کان | **kān** | `/kɑːn/` | ear | `n.` | Both | `Guj` |  |
+| ناک | **nāk** | `/nɑːk/` | nose | `n.` | Both | `Guj` |  |
+| موڈھو | **moḍhu** | `/moːdʰʊ/` | mouth, face | `n.` | Bazaar | `Guj` |  |
+| دانت | **dãt** | `/d̪ɑ̃ːt̪/` | tooth, teeth | `n.` | Both | `Guj` |  |
+| جیبھ | **jībh** | `/dʒiːbʰ/` | tongue | `n.` | Bazaar | `Guj` |  |
+| گلو | **galu** | `/gəlʊ/` | throat, neck (de-retroflexed) | `n.` | Both | `Guj` |  |
+| پگ | **pag** | `/pəg/` | foot, leg | `n.` | Both | `Guj` |  |
+| آنگلی | **ãngli** | `/ɑ̃ːgliː/` | finger, toe (de-retroflexed) | `n.` | Both | `Guj` |  |
+| پیٹ | **peṭ** | `/peːt/` | stomach, belly | `n.` | Both | `Guj` |  |
+| پیٹھ | **pīṭh** | `/piːtʰ/` | back (anatomy) | `n.` | Both | `Guj` |  |
+| ہاڈکو | **hāḍku** | `/hɑːdkʊ/` | bone | `n.` | Both | `Guj` |  |
+| چامڈی | **chāmḍi** | `/tʃɑːmdiː/` | skin, hide | `n.` | Bazaar | `Guj` |  |
+| لوہی | **lohi** | `/loːhiː/` | blood | `n.` | Bazaar | `Guj` |  |
+| وال | **vāl** | `/ʋɑːl/` | hair (de-retroflexed) | `n.` | Both | `Guj` |  |
+| ہونٹھ | **honṭh** | `/hoːntʰ/` | lip | `n.` | Both | `Guj` |  |
+| کھبھو | **khabho** | `/kʰəbʰoː/` | shoulder | `n.` | Bazaar | `Guj` |  |
+| چھاپرو | **chhāpru** | `/tʃʰɑːpɾʊ/` | tiled roof, eaves | `n.` | Bazaar | `Guj` |  |
+| بھینت | **bhĩt** | `/bʰĩːt̪/` | wall (household) | `n.` | Bazaar | `Guj` |  |
+| دادر | **dādar** | `/d̪ɑːd̪əɾ/` | staircase, steps | `n.` | Bazaar | `Guj` |  |
+| آنگنو | **ãngnu** | `/ɑ̃ːgnʊ/` | inner courtyard (de-retroflexed) | `n.` | Bazaar | `Guj` |  |
+| کھاٹلو | **khāṭlo** | `/kʰɑːtloː/` | woven charpoy cot | `n.` | Bazaar | `Guj` |  |
+| اوسیکو | **osīku** | `/oːsiːkʊ/` | head pillow | `n.` | Bazaar | `Guj` |  |
+| پٹی | **peṭi** | `/peːtiː/` | wooden chest, trunk | `n.` | Bazaar | `Guj` |  |
+| تالو | **tālu** | `/t̪ɑːlʊ/` | padlock, lock (de-retroflexed) | `n.` | Both | `Guj` |  |
+| دیوو | **dīvo** | `/d̪iːʋoː/` | clay oil lamp | `n.` | Bazaar | `Guj` |  |
+| ساورنو | **sāvarno** | `/sɑːʋəɾnoː/` | broom (de-retroflexed) | `n.` | Bazaar | `Guj` |  |
+| اوتلو | **oṭlo** | `/oːtloː/` | raised front stoop, stone porch | `n.` | Bazaar | `Guj` |  |
+| چوک | **chok** | `/tʃoːk/` | open square, household courtyard | `n.` | Both | `Guj` |  |
+| سوئی | **soi** | `/soːiː/` | sewing needle | `n.` | Both | `Guj` |  |
+| دورو | **doro** | `/d̪oːɾoː/` | thread, cord | `n.` | Both | `Guj` |  |
+| کھاڈی | **khāḍi** | `/kʰɑːdiː/` | handloom, handspun cloth | `n.` | Bazaar | `Guj` |  |
+| خیسو | **khīsu** | `/kʰiːsʊ/` | pocket | `n.` | Bazaar | `Guj` |  |
+| بانہ | **bãh** | `/bɑ̃ːh/` | sleeve, upper arm | `n.` | Bazaar | `Guj` |  |
+| ریشم | **rešam** | `/ɾeːʃəm/` | silk thread, raw silk | `n.` | Both | `Farsi 1400s–1750s` |  |
+| مخمل | **maxmal** | `/məxməl/` | velvet | `n.` | Both | `Farsi 1400s–1750s` |  |
+| زری | **zari** | `/zəɾiː/` | gold-thread brocade (Surat specialty) | `n.` | Both | `Farsi 1400s–1750s` |  |
+| کمخواب | **kamxwāb** | `/kəmxʋɑːb/` | rich silk brocade (kinkhab) | `n.` | Adabi | `Farsi 1400s–1750s` |  |
+| کمربند | **kamarband** | `/kəməɾbənd̪/` | woven waist sash, cummerbund | `n.` | Both | `Farsi 1400s–1750s` |  |
+| آستین | **āstīn** | `/ɑːst̪iːn/` | tailored sleeve | `n.` | Adabi | `Farsi 1400s–1750s` |  |
+| دامن | **dāman** | `/d̪ɑːmən/` | hem, skirt of a robe | `n.` | Adabi | `Farsi 1400s–1750s` |  |
+| گریبان | **garebān** | `/gəɾeːbɑːn/` | collar, neckline | `n.` | Adabi | `Farsi 1400s–1750s` |  |
+| کشیدہ | **kašīda** | `/kəʃiːd̪ə/` | fine embroidery | `n.` | Both | `Farsi 1400s–1750s` |  |
+| رومال | **rūmāl** | `/ɾuːmɑːl/` | handkerchief, square scarf | `n.` | Both | `Farsi 1400s–1750s` |  |
+| پوستین | **postīn** | `/poːst̪iːn/` | lined cloak, winter coat | `n.` | Adabi | `Farsi 1400s–1750s` |  |
+| دیوار | **dīwār** | `/d̪iːʋɑːɾ/` | wall, rampart | `n.` | Both | `Farsi 1400s–1750s` |  |
+| بام | **bām** | `/bɑːm/` | terrace roof, rooftop | `n.` | Adabi | `Farsi 1400s–1750s` |  |
+| زینہ | **zīna** | `/ziːnə/` | stairway, ladder | `n.` | Adabi | `Farsi 1400s–1750s` |  |
+| ایوان | **aiwān** | `/əiʋɑːn/` | arched hall, grand veranda | `n.` | Adabi | `Farsi 1400s–1750s` |  |
+| تخت | **taxt** | `/t̪əxt̪/` | wooden divan, raised seat | `n.` | Both | `Farsi 1400s–1750s` |  |
+| شمع | **šam'** | `/ʃəm/` | wax candle | `n.` | Adabi | `Farsi 1400s–1750s` | Arabic root mediated via Persian literary usage |
+| قفل | **qufl** | `/qʊfl/` | iron lock | `n.` | Adabi | `Farsi 1400s–1750s` | Arabic root mediated via Indo-Persian |
+| کارخانہ | **kārxāna** | `/kɑːɾxɑːnə/` | workshop, weaving manufactory | `n.` | Both | `Farsi 1400s–1750s` |  |
+| چہرہ | **chehra** | `/tʃeːhɾə/` | face, countenance | `n.` | Both | `Farsi 1400s–1750s` |  |
+| چشم | **čašm** | `/tʃəʃm/` | eye (poetic/literary) | `n.` | Adabi | `Farsi 1400s–1750s` |  |
+| خون | **xūn** | `/xuːn/` | blood | `n.` | Both | `Farsi 1400s–1750s` |  |
+| سینہ | **sīna** | `/siːnə/` | chest, bosom | `n.` | Both | `Farsi 1400s–1750s` |  |
+| معوز | **ma'waz** | `/məʋəz/` | woven Hadhrami/Yemeni men's wrap | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| ثوب | **saub** | `/səub/` | long flowing robe | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| عمامہ | **imāma** | `/ɪmɑːmə/` | wrapped scholarly turban | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| حزام | **ḥizām** | `/hɪzɑːm/` | embroidered waist belt | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| شال | **šāl** | `/ʃɑːl/` | shoulder shawl (Yemeni/Indian Ocean trade) | `n.` | Both | `Yemeni Ar 1500s–1720s` | Persian šāl circulated via Red Sea–Surat textile trade |
+| حنا | **ḥinnā** | `/hɪnnɑː/` | henna dye (hands/beard) | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| کحل | **kuḥl** | `/kʊhl/` | kohl eyeliner (medicinal & cosmetic) | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| مر | **murr** | `/mʊɾɾ/` | Arabian myrrh resin (remedy & incense) | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| دیوانیہ | **dīwāniya** | `/d̪iːʋɑːnɪjə/` | men's reception parlor | `n.` | Adabi | `Yemeni Ar 1500s–1720s` |  |
+| مسند | **masnad** | `/məsnəd̪/` | firm floor backrest cushion | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| فرش | **farš** | `/fəɾʃ/` | floor seating mat, spread | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| صندوق | **sandūg** | `/sənd̪uːg/` | brass-studded wooden sea chest (Yemeni /g/) | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| مفتاح | **miftāḥ** | `/mɪft̪ɑːh/` | ornate iron key | `n.` | Adabi | `Yemeni Ar 1500s–1720s` |  |
+| فانوس | **fānūs** | `/fɑːnuːs/` | hanging glass lantern | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| سطح | **saṭḥ** | `/səth/` | flat rooftop terrace | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| رگبہ | **ragaba** | `/ɾəgəbə/` | neck, nape (Yemeni /g/) | `n.` | Bazaar | `Yemeni Ar 1500s–1720s` |  |
+| قماش | **qumāš** | `/qʊmɑːʃ/` | woven textile, yardage cloth | `n.` | Both | `Levantine Ar 1500s–1750s` |  |
+| دیباج | **dībāj** | `/d̪iːbɑːdʒ/` | Damascus silk brocade | `n.` | Adabi | `Levantine Ar 1500s–1750s` |  |
+| خیاط | **xayyāṭ** | `/xəjjɑːt/` | tailor, seamster | `n.` | Both | `Levantine Ar 1500s–1750s` |  |
+| جیب | **jeb** | `/dʒeːb/` | garment pocket | `n.` | Both | `Levantine Ar 1500s–1750s` |  |
+| مخدہ | **maxadda** | `/məxəd̪d̪ə/` | stuffed cushion, bed pillow | `n.` | Bazaar | `Levantine Ar 1500s–1750s` |  |
+| دربزین | **darabzīn** | `/d̪əɾəbziːn/` | carved wooden balustrade, stair railing | `n.` | Both | `Levantine Ar 1500s–1750s` | Ottoman-Levantine architectural term (ult. Persian/Greek) |
+| مکنسہ | **miknasa** | `/mɪknəsə/` | household broom | `n.` | Bazaar | `Levantine Ar 1500s–1750s` |  |
+| عتبہ | **ataba** | `/ət̪əbə/` | stone threshold, doorstep | `n.` | Both | `Levantine Ar 1500s–1750s` |  |
+| دار | **dār** | `/d̪ɑːɾ/` | courtyard mansion, residence | `n.` | Adabi | `Iraqi Ar 1225–1300s` |  |
+| طراز | **ṭirāz** | `/tɪɾɑːz/` | inscribed royal-band silk textile | `n.` | Adabi | `Iraqi Ar 1225–1300s` | Abbasid Iraq textile workshop tradition (ult. Persian) |
+| سرداب | **sardāb** | `/səɾd̪ɑːb/` | cool subterranean cellar room | `n.` | Adabi | `Iraqi Ar 1225–1300s` | Baghdad/Kufa summer architecture (ult. Persian sard-āb) |
+| بشت | **bišt** | `/bɪʃt̪/` | sheer gold-trimmed Gulf/Basra cloak | `n.` | Both | `Basra Ar 1600s–1700s` |  |
+| شناشیل | **šanāšīl** | `/ʃənɑːʃiːl/` | projecting carved teak balcony | `n.` | Adabi | `Basra Ar 1600s–1700s` | Iconic Ottoman Basra wooden architecture (ult. Persian šāh-nišīn) |
+| حصیر | **ḥaṣīr** | `/həsiːɾ/` | woven reed floor mat | `n.` | Bazaar | `Basra Ar 1600s–1700s` |  |
+| توال | **tuvāl** | `/t̪ʊʋɑːl/` | bath or hand towel | `n.` | Bazaar | `Port 1510s–1600s` | Portuguese toalha via Gujarat coastal contact |
+| استری | **istri** | `/ɪst̪ɾiː/` | clothes pressing iron | `n.` | Both | `Port 1510s–1600s` | Portuguese estirar ('to stretch/press') in Gujarati/Urdu textile usage |
+| بٹن | **baṭan** | `/bətən/` | garment button | `n.` | Bazaar | `Port 1510s–1600s` | Portuguese botão, later reinforced by English button |
+| الپن | **alpin** | `/əlpɪn/` | dressmaker's straight pin | `n.` | Bazaar | `Port 1510s–1600s` | Portuguese alfinete attested in coastal Gujarati |
+| بدن | **badan** | `/bəd̪ən/` | body, physique | `n.` | Both | `Classical/Shared Ar` |  |
+| جسم | **jism** | `/dʒɪsm/` | physical body | `n.` | Both | `Classical/Shared Ar` |  |
+| لباس | **libās** | `/lɪbɑːs/` | attire, dress, raiment | `n.` | Both | `Classical/Shared Ar` |  |
+| کفن | **kafan** | `/kəfən/` | burial shroud | `n.` | Both | `Classical/Shared Ar` |  |
+| ہسپتال | **haspatāl** | `/həspət̪ɑːl/` | modern hospital | `n.` | Bazaar | `Modern Loan` |  |
 
 ## 5.3 Trade, Finance & Sea (62 Entries)
 
@@ -238,7 +369,7 @@ Synchronized 1:1 with `lexicon.json` (v2.2). Every entry specifies Perso-Arabic 
 | اناناس | **anānās** | `/ənɑːnɑːs/` | pineapple | `n.` | Both | `Port 1510s–1600s` | Portuguese ananás (ult. Tupi nanas via Gujarat coastal trade) |
 | تماکو | **tamāku** | `/t̪əmɑːkʊ/` | tobacco | `n.` | Bazaar | `Port 1510s–1600s` | Portuguese tabaco (ult. Taíno via 16th-century coastal trade) |
 
-## 5.5 Emotions, Mind & Abstract Concepts (60 Entries)
+## 5.5 Emotions, Mind & Abstract Concepts (93 Entries)
 
 | Script | Romanization | IPA | English Meaning | POS | Register | Etymology | Notes |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
@@ -302,8 +433,41 @@ Synchronized 1:1 with `lexicon.json` (v2.2). Every entry specifies Perso-Arabic 
 | آخرت | **āxirat** | `/ɑːxɪɾət̪/` | the Hereafter | `n.` | Both | `Classical/Shared Ar` |  |
 | امت | **ummat** | `/ʊmmət̪/` | community of believers | `n.` | Both | `Classical/Shared Ar` |  |
 | عدالت | **adālat** | `/əd̪ɑːlət̪/` | court of law, justice | `n.` | Both | `Classical/Shared Ar` |  |
+| تاو | **tāv** | `/t̪ɑːʋ/` | fever | `n.` | Both | `Guj` |  |
+| دکھاوو | **dukhāvo** | `/d̪ʊkʰɑːʋoː/` | pain, ache | `n.` | Bazaar | `Guj` |  |
+| کھانسی | **khãsi** | `/kʰɑ̃ːsiː/` | cough | `n.` | Both | `Guj` |  |
+| شردی | **šardi** | `/ʃəɾd̪iː/` | head cold, sniffles | `n.` | Bazaar | `Guj` |  |
+| پرسیوو | **parsevo** | `/pəɾseːʋoː/` | sweat, perspiration | `n.` | Both | `Guj` |  |
+| گھا | **ghā** | `/gʰɑː/` | wound, cut | `n.` | Bazaar | `Guj` |  |
+| درد | **dard** | `/d̪əɾd̪/` | pain, ache, sorrow | `n.` | Both | `Farsi 1400s–1750s` |  |
+| دوا | **dawā** | `/d̪əʋɑː/` | medicine, remedy | `n.` | Both | `Farsi 1400s–1750s` | Arabic root dawā' via Indo-Persian daily usage |
+| زخم | **zaxm** | `/zəxm/` | wound, injury | `n.` | Both | `Farsi 1400s–1750s` |  |
+| بیمار | **bīmār** | `/biːmɑːɾ/` | ill, sick | `adj.` | Both | `Farsi 1400s–1750s` |  |
+| تندرست | **tandurust** | `/t̪ənd̪ʊɾʊst̪/` | healthy, vigorous | `adj.` | Both | `Farsi 1400s–1750s` |  |
+| کمزور | **kamzor** | `/kəmzoːɾ/` | weak, feeble | `adj.` | Both | `Farsi 1400s–1750s` |  |
+| حمی | **ḥummā** | `/hʊmmɑː/` | malarial or coastal fever | `n.` | Adabi | `Yemeni Ar 1500s–1720s` |  |
+| وجع | **waja'** | `/ʋədʒə/` | sharp ache, bodily pain | `n.` | Bazaar | `Yemeni Ar 1500s–1720s` |  |
+| زکام | **zukām** | `/zʊkɑːm/` | nasal catarrh, head cold | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| حجامہ | **ḥijāma** | `/hɪdʒɑːmə/` | cupping therapy | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| عرق | **arag** | `/əɾəg/` | sweat, distilled herbal essence (Yemeni /g/) | `n.` | Bazaar | `Yemeni Ar 1500s–1720s` |  |
+| مرہم | **marham** | `/məɾhəm/` | herbal salve, ointment | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| تعبان | **ta'bān** | `/t̪əbɑːn/` | tired, worn out | `adj.` | Bazaar | `Levantine Ar 1500s–1750s` |  |
+| مریض | **marīz** | `/məɾiːz/` | sick, patient | `adj.` | Both | `Levantine Ar 1500s–1750s` |  |
+| نفس | **nafas** | `/nəfəs/` | breath, breathing | `n.` | Both | `Levantine Ar 1500s–1750s` |  |
+| روح | **rūḥ** | `/ɾuːh/` | spirit, soul | `n.` | Both | `Classical/Shared Ar` |  |
+| صحت | **ṣiḥḥat** | `/sɪhhət̪/` | health, soundness | `n.` | Both | `Classical/Shared Ar` |  |
+| شفا | **šifā** | `/ʃɪfɑː/` | healing, recovery | `n.` | Both | `Classical/Shared Ar` |  |
+| مرض | **maraz** | `/məɾəz/` | disease, malady | `n.` | Adabi | `Classical/Shared Ar` |  |
+| طب | **ṭibb** | `/tɪbb/` | classical medicine, medical science | `n.` | Adabi | `Classical/Shared Ar` |  |
+| نبض | **nabz** | `/nəbz/` | pulse (medical) | `n.` | Both | `Classical/Shared Ar` |  |
+| خلط | **xilṭ** | `/xɪlt/` | bodily humor (Unani medicine) | `n.` | Adabi | `Classical/Shared Ar` |  |
+| نکاح | **nikāḥ** | `/nɪkɑːh/` | Islamic marriage contract | `n.` | Both | `Classical/Shared Ar` |  |
+| مہر | **mahr** | `/məhɾ/` | bridal dower | `n.` | Both | `Classical/Shared Ar` |  |
+| وراثت | **wirāsat** | `/ʋɪɾɑːsət̪/` | inheritance, heritage | `n.` | Both | `Classical/Shared Ar` |  |
+| نسب | **nasab** | `/nəsəb/` | genealogy, noble descent | `n.` | Adabi | `Classical/Shared Ar` |  |
+| عمر | **umr** | `/ʊmɾ/` | age, lifespan | `n.` | Both | `Classical/Shared Ar` |  |
 
-## 5.6 Core Verbs & Conjunct Verbs (67 Entries)
+## 5.6 Core Verbs & Conjunct Verbs (74 Entries)
 
 | Script | Romanization | IPA | English Meaning | POS | Register | Etymology | Notes |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
@@ -374,8 +538,15 @@ Synchronized 1:1 with `lexicon.json` (v2.2). Every entry specifies Perso-Arabic 
 | معاف کروو | **māf karvu** | `/mɑːf kəɾʋʊ/` | to forgive, pardon | `v.` | Both | `Farsi 1400s–1750s` | Arabic root muʿāf via Persianate conjunct usage |
 | قبول کروو | **qabūl karvu** | `/qəbuːl kəɾʋʊ/` | to accept, agree | `v.` | Both | `Farsi 1400s–1750s` | Arabic root via Persianate conjunct usage |
 | تیار تھاوو | **tayyār thāvu** | `/t̪əjjɑːɾ t̪ʰɑːʋʊ/` | to get ready | `v.` | Both | `Farsi 1400s–1750s` |  |
+| سیووو | **sīvvu** | `/siːʋʋʊ/` | to sew, stitch | `v.` | Both | `Guj` |  |
+| ونوو | **vanvu** | `/ʋənʋʊ/` | to weave (de-retroflexed) | `v.` | Both | `Guj` |  |
+| رنگوو | **rangvu** | `/ɾəŋgʋʊ/` | to dye, color | `v.` | Both | `Guj` |  |
+| دھووو | **dhovu** | `/d̪ʰoːʋʊ/` | to wash (clothes/hands) | `v.` | Both | `Guj` |  |
+| سوکاووو | **sukāvvu** | `/sʊkɑːʋʋʊ/` | to dry in the sun | `v.` | Both | `Guj` |  |
+| آرام کروو | **ārām karvu** | `/ɑːɾɑːm kəɾʋʊ/` | to rest, recover | `v.` | Both | `Farsi 1400s–1750s` |  |
+| علاج کروو | **ilāj karvu** | `/ɪlɑːdʒ kəɾʋʊ/` | to treat medically, cure | `v.` | Both | `Farsi 1400s–1750s` | Arabic root via Persianate conjunct usage |
 
-## 5.7 Nature, Time & Qualities (73 Entries)
+## 5.7 Nature, Time & Qualities (77 Entries)
 
 | Script | Romanization | IPA | English Meaning | POS | Register | Etymology | Notes |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
@@ -452,6 +623,10 @@ Synchronized 1:1 with `lexicon.json` (v2.2). Every entry specifies Perso-Arabic 
 | خور | **xor** | `/xoːɾ/` | tidal creek, saltwater inlet | `n.` | Both | `Basra Ar 1600s–1700s` |  |
 | نخل | **naxal** | `/nəxəl/` | date palm tree | `n.` | Both | `Basra Ar 1600s–1700s` |  |
 | خوش | **xoš** | `/xoːʃ/` | fine, swell (Basra colloquial) | `adj.` | Bazaar | `Basra Ar 1600s–1700s` | Persianate xoš adopted into Ottoman Basra colloquial Arabic |
+| آندھلو | **ãdhlo** | `/ɑ̃ːd̪ʰloː/` | blind (de-retroflexed) | `adj.` | Bazaar | `Guj` |  |
+| بیہرو | **behro** | `/beːhɾoː/` | deaf | `adj.` | Bazaar | `Guj` |  |
+| نبلو | **nablo** | `/nəbloː/` | weak, frail (de-retroflexed) | `adj.` | Bazaar | `Guj` |  |
+| ساجو | **sāju** | `/sɑːdʒʊ/` | healed, healthy | `adj.` | Bazaar | `Guj` |  |
 
 ## 5.8 Function Words, Discourse & Colloquialisms (58 Entries)
 
