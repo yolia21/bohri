@@ -119,6 +119,7 @@ export function TranslatorClient() {
       setLoading(true);
       setSelectedToken(null);
 
+      let fallbackReason: string | undefined;
       try {
         const res = await fetch("/api/translate", {
           method: "POST",
@@ -132,11 +133,21 @@ export function TranslatorClient() {
           setLoading(false);
           return;
         }
+        try {
+          const errBody = await res.json();
+          if (typeof errBody?.fallback_reason === "string") {
+            fallbackReason = errBody.fallback_reason;
+          } else if (typeof errBody?.error === "string") {
+            fallbackReason = errBody.error;
+          }
+        } catch {
+          fallbackReason = `API unavailable (HTTP ${res.status})`;
+        }
       } catch {
-        // Fallback smoothly to deterministic offline mode
+        fallbackReason = "Network offline";
       }
 
-      const fallback = offlineTranslate(clean, dir, reg);
+      const fallback = offlineTranslate(clean, dir, reg, fallbackReason);
       setResult(fallback);
       setLoading(false);
     },
@@ -287,16 +298,21 @@ export function TranslatorClient() {
 
             {result && (
               <span
+                title={result.fallback_reason || undefined}
                 className={`inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-[11px] font-semibold ${
                   result.engine === "ai-grounded"
                     ? "bg-emerald-500/15 text-emerald-800 dark:text-emerald-300"
                     : "bg-amber-500/15 text-amber-900 dark:text-amber-300"
                 }`}
               >
-                <Sparkles className="h-3 w-3" />
-                {result.engine === "ai-grounded"
-                  ? "AI Grounded Mode"
-                  : "Offline Dictionary Mode"}
+                <Sparkles className="h-3 w-3 shrink-0" />
+                <span>
+                  {result.engine === "ai-grounded"
+                    ? "AI Grounded Mode"
+                    : result.fallback_reason
+                    ? `Offline Mode · ${result.fallback_reason}`
+                    : "Offline Dictionary Mode"}
+                </span>
               </span>
             )}
           </div>

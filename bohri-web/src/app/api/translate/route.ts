@@ -106,7 +106,11 @@ export async function POST(req: NextRequest) {
   const apiKey = process.env.GEMINI_API_KEY?.trim();
   if (!apiKey) {
     return NextResponse.json(
-      { error: "GEMINI_API_KEY not configured", fallback: "offline" },
+      {
+        error: "GEMINI_API_KEY not configured",
+        fallback: "offline",
+        fallback_reason: "GEMINI_API_KEY not configured",
+      },
       { status: 503 }
     );
   }
@@ -217,8 +221,26 @@ Respond ONLY with valid JSON matching this exact schema:
     clearTimeout(timeout);
 
     if (!res.ok) {
+      let apiMsg = "";
+      try {
+        const errJson = await res.json();
+        apiMsg = errJson?.error?.message ? ` (${String(errJson.error.message).slice(0, 80)})` : "";
+      } catch {
+        // ignore parse failure
+      }
+      console.error(`[/api/translate] Gemini API HTTP ${res.status} for model=${model}${apiMsg}`);
+      const shortReason =
+        res.status === 400 || res.status === 403
+          ? `Gemini API key or model rejected (HTTP ${res.status})`
+          : res.status === 429
+          ? "Gemini API quota/rate limit reached (HTTP 429)"
+          : `Upstream Gemini API error (HTTP ${res.status})`;
       return NextResponse.json(
-        { error: `Upstream Gemini API error (${res.status})`, fallback: "offline" },
+        {
+          error: shortReason,
+          fallback: "offline",
+          fallback_reason: shortReason,
+        },
         { status: 502 }
       );
     }
@@ -227,8 +249,13 @@ Respond ONLY with valid JSON matching this exact schema:
     const rawText: string | undefined =
       data?.candidates?.[0]?.content?.parts?.[0]?.text;
     if (!rawText) {
+      console.error("[/api/translate] Empty candidate text from Gemini API");
       return NextResponse.json(
-        { error: "Empty response from Gemini", fallback: "offline" },
+        {
+          error: "Empty response from Gemini",
+          fallback: "offline",
+          fallback_reason: "Empty response from Gemini",
+        },
         { status: 502 }
       );
     }
@@ -236,8 +263,13 @@ Respond ONLY with valid JSON matching this exact schema:
     const aiJson = JSON.parse(rawText);
     const validated = AiOutputSchema.safeParse(aiJson);
     if (!validated.success) {
+      console.error("[/api/translate] Gemini JSON schema mismatch");
       return NextResponse.json(
-        { error: "Schema validation failed", fallback: "offline" },
+        {
+          error: "Schema validation failed",
+          fallback: "offline",
+          fallback_reason: "AI output schema mismatch",
+        },
         { status: 502 }
       );
     }
@@ -282,10 +314,15 @@ Respond ONLY with valid JSON matching this exact schema:
     };
 
     return NextResponse.json(responsePayload);
-  } catch {
+  } catch (err) {
     clearTimeout(timeout);
+    const isAbort = err instanceof Error && err.name === "AbortError";
+    const reason = isAbort
+      ? "Gemini API request timed out"
+      : "Gemini API network error";
+    console.error(`[/api/translate] ${reason}`);
     return NextResponse.json(
-      { error: "Translation request failed or timed out", fallback: "offline" },
+      { error: reason, fallback: "offline", fallback_reason: reason },
       { status: 504 }
     );
   }

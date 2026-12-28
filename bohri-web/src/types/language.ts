@@ -136,5 +136,6 @@ export interface TranslationResponse {
   word_breakdown: WordBreakdownToken[];
   grammar_note: string;
   engine: "ai-grounded" | "offline-dictionary";
+  fallback_reason?: string;
   post_sanitized?: boolean;
 }
