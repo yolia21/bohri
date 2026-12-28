@@ -14,6 +14,9 @@ const lexicon = lexiconJson as LexiconData;
 const calibration = (calibrationJson as { sentences: CalibrationSentence[] })
   .sentences;
 
+const DEFAULT_PRIMARY_MODEL = "gemini-3.8-flash";
+const FALLBACK_MODELS = ["gemini-flash-latest", "gemini-3.5-flash-lite"];
+
 const RequestSchema = z.object({
   text: z.string().trim().min(1).max(400),
   direction: z.enum(["en-to-bohri", "bohri-to-en"]),
@@ -50,6 +53,22 @@ const AiOutputSchema = z.object({
   grammar_note: z.string(),
 });
 
+interface GeminiPart {
+  text?: string;
+  thought?: boolean;
+}
+
+interface GeminiResponse {
+  candidates?: Array<{
+    content?: {
+      parts?: GeminiPart[];
+    };
+  }>;
+  error?: {
+    message?: string;
+  };
+}
+
 // Basic in-memory IP rate limit (25 requests / minute)
 const rateMap = new Map<string, { count: number; resetAt: number }>();
 function checkRateLimit(ip: string): boolean {
@@ -64,11 +83,21 @@ function checkRateLimit(ip: string): boolean {
   return true;
 }
 
+function sanitizeModelName(raw: string | undefined): string {
+  if (!raw) return DEFAULT_PRIMARY_MODEL;
+  const cleaned = raw
+    .trim()
+    .replace(/^["']+|["']+$/g, "")
+    .trim()
+    .replace(/^models\//i, "")
+    .trim();
+  return cleaned || DEFAULT_PRIMARY_MODEL;
+}
+
 function retrieveRelevantLexicon(inputText: string): string {
   const norm = stripDiacritics(inputText.toLowerCase());
   const words = norm.split(/[^a-z0-9\u0600-\u06FF]+/).filter((w) => w.length >= 2);
 
-  // Always include core verbs + function words + keyword matches (capped to ~95 entries for crisp context)
   const selected = new Map<string, (typeof lexicon.entries)[number]>();
 
   for (const e of lexicon.entries) {
@@ -100,6 +129,40 @@ function retrieveRelevantLexicon(inputText: string): string {
         }`
     )
     .join("\n");
+}
+
+async function callGeminiModel(
+  model: string,
+  apiKey: string,
+  systemPrompt: string,
+  userPrompt: string,
+  includeThinkingBudget: boolean,
+  signal: AbortSignal
+): Promise<Response> {
+  const generationConfig: Record<string, unknown> = {
+    temperature: 0.2,
+    maxOutputTokens: 2048,
+    responseMimeType: "application/json",
+  };
+  if (includeThinkingBudget) {
+    generationConfig.thinkingConfig = { thinkingBudget: 0 };
+  }
+
+  return fetch(
+    `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(
+      model
+    )}:generateContent?key=${encodeURIComponent(apiKey)}`,
+    {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      signal,
+      body: JSON.stringify({
+        systemInstruction: { parts: [{ text: systemPrompt }] },
+        contents: [{ role: "user", parts: [{ text: userPrompt }] }],
+        generationConfig,
+      }),
+    }
+  );
 }
 
 export async function POST(req: NextRequest) {
@@ -148,12 +211,15 @@ export async function POST(req: NextRequest) {
     .join("\n");
 
   const ragLexicon = retrieveRelevantLexicon(effectiveInput);
-  const model = process.env.GEMINI_MODEL?.trim() || "gemini-2.5-flash";
+  const primaryModel = sanitizeModelName(process.env.GEMINI_MODEL);
+  const candidateModels = Array.from(
+    new Set([primaryModel, ...FALLBACK_MODELS])
+  );
 
   const systemPrompt = `You are the authoritative Zaban-i-Bohra (زبانِ بوہرہ) linguistic translator.
 STRICT RULES:
 1. Grammatical spine: Colloquial Surti-Randeri Gujarati (SOV, split-ergative with ergative 'e' [NOT Hindi-Urdu 'ne'], non-ergative 'lāvu' ["to bring"], Bazaar past copula uto/uti/uthi/utā vs Adabi hato/hati/hatā, exclusive 1pl ame, 3pl e lokon/ai loko, Gujarati 'so' = "all" [< sau], 'šū' = "what").
-2. Orthography: NEVER use retroflex flap ڑ (always ر). NEVER use Arabic ي (U+064A); ALWAYS use Perso-Arabic ی (U+06CC). Use چھ (not چھا), کہی (not کدی), تازہ (not طازہ), شنطہ (not شنظہ), نوو/نوا (not ناوو/ناوا), دریائے (never دریائےِ).
+2. Orthography: NEVER use retroflex flap ڑ (always ر). NEVER use Arabic ي (U+064A) or Arabic ك (U+0643); ALWAYS use Perso-Arabic ی (U+06CC) and ک (U+06A9). Use چھ (not چھا), کہی (not کدی), تازہ (not طازہ), شنطہ (not شنظہ), نوو/نوا (not ناوو/ناوا), دریائے (never دریائےِ).
 3. Etymology tags MUST be one of: Guj, Yemeni Ar 1500s–1720s, Farsi 1400s–1750s, Levantine Ar 1500s–1750s, Iraqi Ar 1225–1300s, Basra Ar 1600s–1700s, Port 1510s–1600s, Classical/Shared Ar, Modern Loan.
 4. Register requested: ${register}. Also provide an alt_register preview in the opposite register (${register === "Bazaar" ? "Adabi" : "Bazaar"}).
 
@@ -197,44 +263,69 @@ Respond ONLY with valid JSON matching this exact schema:
       : `Translate this Zaban-i-Bohra input into natural English and provide a full word-by-word interlinear breakdown (register context: ${register}):\n"${effectiveInput}"`;
 
   const controller = new AbortController();
-  const timeout = setTimeout(() => controller.abort(), 14_000);
+  const timeout = setTimeout(() => controller.abort(), 18_000);
 
+  let activeModel = primaryModel;
   try {
-    const res = await fetch(
-      `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(
-        model
-      )}:generateContent?key=${encodeURIComponent(apiKey)}`,
-      {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        signal: controller.signal,
-        body: JSON.stringify({
-          systemInstruction: { parts: [{ text: systemPrompt }] },
-          contents: [{ role: "user", parts: [{ text: userPrompt }] }],
-          generationConfig: {
-            temperature: 0.2,
-            responseMimeType: "application/json",
-          },
-        }),
+    let res: Response | null = null;
+
+    for (let i = 0; i < candidateModels.length; i++) {
+      activeModel = candidateModels[i];
+      res = await callGeminiModel(
+        activeModel,
+        apiKey,
+        systemPrompt,
+        userPrompt,
+        true,
+        controller.signal
+      );
+
+      // If model rejects thinkingConfig with HTTP 400, retry same model cleanly without thinkingConfig
+      if (res.status === 400) {
+        res = await callGeminiModel(
+          activeModel,
+          apiKey,
+          systemPrompt,
+          userPrompt,
+          false,
+          controller.signal
+        );
       }
-    );
+
+      // Retry next fallback model ONLY on HTTP 404 (model not found)
+      if (res.status === 404 && i < candidateModels.length - 1) {
+        console.warn(
+          `[/api/translate] Model ${activeModel} returned HTTP 404; retrying with ${candidateModels[i + 1]}`
+        );
+        continue;
+      }
+      break;
+    }
+
     clearTimeout(timeout);
 
-    if (!res.ok) {
+    if (!res || !res.ok) {
+      const status = res?.status ?? 502;
       let apiMsg = "";
       try {
-        const errJson = await res.json();
-        apiMsg = errJson?.error?.message ? ` (${String(errJson.error.message).slice(0, 80)})` : "";
+        const errJson = (await res?.json()) as GeminiResponse | undefined;
+        apiMsg = errJson?.error?.message
+          ? ` (${String(errJson.error.message).slice(0, 80)})`
+          : "";
       } catch {
         // ignore parse failure
       }
-      console.error(`[/api/translate] Gemini API HTTP ${res.status} for model=${model}${apiMsg}`);
+      console.error(
+        `[/api/translate] Gemini API HTTP ${status} for model=${activeModel}${apiMsg}`
+      );
       const shortReason =
-        res.status === 400 || res.status === 403
-          ? `Gemini API key or model rejected (HTTP ${res.status})`
-          : res.status === 429
-          ? "Gemini API quota/rate limit reached (HTTP 429)"
-          : `Upstream Gemini API error (HTTP ${res.status})`;
+        status === 404
+          ? `Model ${activeModel} not found (HTTP 404)`
+          : status === 400 || status === 403
+          ? `Gemini API key or model ${activeModel} rejected (HTTP ${status})`
+          : status === 429
+          ? `Gemini quota/rate limit on ${activeModel} (HTTP 429)`
+          : `Gemini error on ${activeModel} (HTTP ${status})`;
       return NextResponse.json(
         {
           error: shortReason,
@@ -245,16 +336,26 @@ Respond ONLY with valid JSON matching this exact schema:
       );
     }
 
-    const data = await res.json();
-    const rawText: string | undefined =
-      data?.candidates?.[0]?.content?.parts?.[0]?.text;
+    const data = (await res.json()) as GeminiResponse;
+    const parts = data?.candidates?.[0]?.content?.parts ?? [];
+    // Filter out thinking parts (part.thought === true) before reading JSON text
+    const textPart = parts.find((p) => p.thought !== true && typeof p.text === "string");
+    const rawText = textPart?.text
+      ?.trim()
+      .replace(/^```json\s*/i, "")
+      .replace(/^```\s*/i, "")
+      .replace(/\s*```$/i, "")
+      .trim();
+
     if (!rawText) {
-      console.error("[/api/translate] Empty candidate text from Gemini API");
+      console.error(
+        `[/api/translate] Empty non-thought response from model=${activeModel}`
+      );
       return NextResponse.json(
         {
-          error: "Empty response from Gemini",
+          error: `Empty response from ${activeModel}`,
           fallback: "offline",
-          fallback_reason: "Empty response from Gemini",
+          fallback_reason: `Empty response from ${activeModel}`,
         },
         { status: 502 }
       );
@@ -263,12 +364,14 @@ Respond ONLY with valid JSON matching this exact schema:
     const aiJson = JSON.parse(rawText);
     const validated = AiOutputSchema.safeParse(aiJson);
     if (!validated.success) {
-      console.error("[/api/translate] Gemini JSON schema mismatch");
+      console.error(
+        `[/api/translate] JSON schema mismatch from model=${activeModel}`
+      );
       return NextResponse.json(
         {
-          error: "Schema validation failed",
+          error: `Schema validation failed on ${activeModel}`,
           fallback: "offline",
-          fallback_reason: "AI output schema mismatch",
+          fallback_reason: `AI schema mismatch (${activeModel})`,
         },
         { status: 502 }
       );
@@ -318,8 +421,8 @@ Respond ONLY with valid JSON matching this exact schema:
     clearTimeout(timeout);
     const isAbort = err instanceof Error && err.name === "AbortError";
     const reason = isAbort
-      ? "Gemini API request timed out"
-      : "Gemini API network error";
+      ? `Gemini timeout on ${activeModel}`
+      : `Gemini network/parse error on ${activeModel}`;
     console.error(`[/api/translate] ${reason}`);
     return NextResponse.json(
       { error: reason, fallback: "offline", fallback_reason: reason },
