@@ -1,7 +1,7 @@
 {
   "language": "Zaban-i-Bohra",
   "script_name": "زبانِ بوہرہ",
-  "version": "2.4",
+  "version": "2.5",
   "allowed_etymology_tags": [
     "Guj",
     "Yemeni Ar 1500s–1720s",
@@ -8300,40 +8300,1796 @@
       "register": "Both",
       "etymology": "Modern Loan",
       "origin_note": "English steamer (19th-century Indian Ocean shipping loan)"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "وادل",
+      "romanization": "vādal",
+      "ipa": "/ʋɑːd̪əl/",
+      "meaning": "cloud (de-retroflexed)",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "ویجلی",
+      "romanization": "vījli",
+      "ipa": "/ʋiːdʒliː/",
+      "meaning": "lightning bolt (de-retroflexed)",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "گڈگڈاٹ",
+      "romanization": "gaḍgaḍāṭ",
+      "ipa": "/gədgədɑːt/",
+      "meaning": "rumbling thunderclap",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "چھانئڈو",
+      "romanization": "chhãyḍo",
+      "ipa": "/tʃʰɑ̃ːjdoː/",
+      "meaning": "cool tree shade, shadow",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "لو",
+      "romanization": "lū",
+      "ipa": "/luː/",
+      "meaning": "scorching summer heatwave wind",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "دھمس",
+      "romanization": "dhummas",
+      "ipa": "/d̪ʰʊmməs/",
+      "meaning": "coastal fog, morning mist",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "پور",
+      "romanization": "pūr",
+      "ipa": "/puːɾ/",
+      "meaning": "monsoon river flood",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "کادو",
+      "romanization": "kādav",
+      "ipa": "/kɑːd̪əʋ/",
+      "meaning": "mud, tidal river silt",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "کانکرو",
+      "romanization": "kãkro",
+      "ipa": "/kɑ̃ːkɾoː/",
+      "meaning": "pebble, small stone",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "ڈنگر",
+      "romanization": "ḍungar",
+      "ipa": "/dʊŋgəɾ/",
+      "meaning": "hill, rocky ridge",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "تارو",
+      "romanization": "tāro",
+      "ipa": "/t̪ɑːɾoː/",
+      "meaning": "star in the night sky",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "چاندو",
+      "romanization": "chãdo",
+      "ipa": "/tʃɑ̃ːd̪oː/",
+      "meaning": "moon",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "سورج",
+      "romanization": "sūraj",
+      "ipa": "/suːɾədʒ/",
+      "meaning": "sun",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "ریتی",
+      "romanization": "reti",
+      "ipa": "/ɾeːt̪iː/",
+      "meaning": "sand, coastal sandbank",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "ٹاڈھ",
+      "romanization": "ṭāḍh",
+      "ipa": "/tɑːdʰ/",
+      "meaning": "winter chill, cold snap",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "اونٹ",
+      "romanization": "ũṭ",
+      "ipa": "/ũːt/",
+      "meaning": "camel",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "گدھیڈو",
+      "romanization": "gadheḍo",
+      "ipa": "/gəd̪ʰeːdoː/",
+      "meaning": "donkey",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "گھوڈو",
+      "romanization": "ghoḍo",
+      "ipa": "/gʰoːdoː/",
+      "meaning": "horse",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "بکرو",
+      "romanization": "bakru",
+      "ipa": "/bəkɾʊ/",
+      "meaning": "goat",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "گائے",
+      "romanization": "gāy",
+      "ipa": "/gɑːj/",
+      "meaning": "cow",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "بلد",
+      "romanization": "balad",
+      "ipa": "/bələd̪/",
+      "meaning": "ox, cart bullock",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "کوترو",
+      "romanization": "kūtro",
+      "ipa": "/kuːt̪ɾoː/",
+      "meaning": "dog",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "بلاڈی",
+      "romanization": "bilāḍi",
+      "ipa": "/bɪlɑːdiː/",
+      "meaning": "cat",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "کاگڈو",
+      "romanization": "kāgḍo",
+      "ipa": "/kɑːgdoː/",
+      "meaning": "crow",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "چکلی",
+      "romanization": "chakli",
+      "ipa": "/tʃəkliː/",
+      "meaning": "house sparrow",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "سمڈی",
+      "romanization": "samḍi",
+      "ipa": "/səmdiː/",
+      "meaning": "coastal kite, hawk",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "کرچلو",
+      "romanization": "karachlo",
+      "ipa": "/kəɾətʃloː/",
+      "meaning": "shore crab (de-retroflexed)",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "مچھر",
+      "romanization": "machchhar",
+      "ipa": "/mətʃtʃʰəɾ/",
+      "meaning": "mosquito",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "کیڈی",
+      "romanization": "kīḍi",
+      "ipa": "/kiːdiː/",
+      "meaning": "ant",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "کرولیو",
+      "romanization": "karoliyo",
+      "ipa": "/kəɾoːlɪjoː/",
+      "meaning": "spider (de-retroflexed)",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "وڈ",
+      "romanization": "vaḍ",
+      "ipa": "/ʋəd/",
+      "meaning": "banyan tree",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "لیمڈو",
+      "romanization": "līmḍo",
+      "ipa": "/liːmdoː/",
+      "meaning": "neem tree",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "نارییل",
+      "romanization": "nāriyel",
+      "ipa": "/nɑːɾɪjeːl/",
+      "meaning": "coconut palm or fruit (de-retroflexed)",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "جوئی",
+      "romanization": "jūi",
+      "ipa": "/dʒuːiː/",
+      "meaning": "fragrant coastal jasmine",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "پنکھی",
+      "romanization": "pankhi",
+      "ipa": "/pəŋkʰiː/",
+      "meaning": "bird",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "شیری",
+      "romanization": "šeri",
+      "ipa": "/ʃeːɾiː/",
+      "meaning": "narrow neighborhood lane, alley",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "کووو",
+      "romanization": "kūvo",
+      "ipa": "/kuːʋoː/",
+      "meaning": "stone water well",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "تلاو",
+      "romanization": "talāv",
+      "ipa": "/t̪əlɑːʋ/",
+      "meaning": "town reservoir, stone water tank",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "گام",
+      "romanization": "gām",
+      "ipa": "/gɑːm/",
+      "meaning": "village, coastal settlement",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "کھانچو",
+      "romanization": "khãncho",
+      "ipa": "/kʰɑ̃ːtʃoː/",
+      "meaning": "side alley, cul-de-sac",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "واڈو",
+      "romanization": "vāḍo",
+      "ipa": "/ʋɑːdoː/",
+      "meaning": "walled yard, household enclosure",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "ہاٹ",
+      "romanization": "hāṭ",
+      "ipa": "/hɑːt/",
+      "meaning": "weekly market stall, bazaar booth",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Family & People",
+      "script": "رکھوالو",
+      "romanization": "rakhvālo",
+      "ipa": "/ɾəkʰʋɑːloː/",
+      "meaning": "watchman, night guard (de-retroflexed)",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Family & People",
+      "script": "ماچھی",
+      "romanization": "māchhi",
+      "ipa": "/mɑːtʃʰiː/",
+      "meaning": "coastal fisherman",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Family & People",
+      "script": "کمہار",
+      "romanization": "kumhār",
+      "ipa": "/kʊmhɑːɾ/",
+      "meaning": "earthenware potter",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "ورسوو",
+      "romanization": "varsvu",
+      "ipa": "/ʋəɾsʋʊ/",
+      "meaning": "to rain, shower down",
+      "pos": "v.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "چمکوو",
+      "romanization": "chamakvu",
+      "ipa": "/tʃəməkʋʊ/",
+      "meaning": "to shine, flash like lightning",
+      "pos": "v.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "اڈوو",
+      "romanization": "uḍvu",
+      "ipa": "/ʊdʋʊ/",
+      "meaning": "to fly",
+      "pos": "v.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "تروو",
+      "romanization": "tarvu",
+      "ipa": "/t̪əɾʋʊ/",
+      "meaning": "to swim, stay afloat",
+      "pos": "v.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "ڈروو",
+      "romanization": "ḍarvu",
+      "ipa": "/dəɾʋʊ/",
+      "meaning": "to fear, be afraid",
+      "pos": "v.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "ہاروو",
+      "romanization": "hārvu",
+      "ipa": "/hɑːɾʋʊ/",
+      "meaning": "to lose, be defeated",
+      "pos": "v.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "جیتوو",
+      "romanization": "jītvu",
+      "ipa": "/dʒiːt̪ʋʊ/",
+      "meaning": "to win, prevail",
+      "pos": "v.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "مانوو",
+      "romanization": "mānvu",
+      "ipa": "/mɑːnʋʊ/",
+      "meaning": "to believe, heed, accept",
+      "pos": "v.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "سمجاووو",
+      "romanization": "samjāvvu",
+      "ipa": "/səmdʒɑːʋʋʊ/",
+      "meaning": "to explain, counsel",
+      "pos": "v.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "بالوو",
+      "romanization": "bālvu",
+      "ipa": "/bɑːlʋʊ/",
+      "meaning": "to kindle a lamp, burn (de-retroflexed)",
+      "pos": "v.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "بیک",
+      "romanization": "bīk",
+      "ipa": "/biːk/",
+      "meaning": "fear, fright",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "لاج",
+      "romanization": "lāj",
+      "ipa": "/lɑːdʒ/",
+      "meaning": "modesty, shyness, sense of shame",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "بھروسو",
+      "romanization": "bharoso",
+      "ipa": "/bʰəɾoːsoː/",
+      "meaning": "trust, confidence, reliance",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "دکھ",
+      "romanization": "dukh",
+      "ipa": "/d̪ʊkʰ/",
+      "meaning": "sorrow, hardship, affliction",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "سکھ",
+      "romanization": "sukh",
+      "ipa": "/sʊkʰ/",
+      "meaning": "ease, comfort, contentment",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Guj"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "چمن",
+      "romanization": "čaman",
+      "ipa": "/tʃəmən/",
+      "meaning": "flower garden, verdant lawn",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "یاسمین",
+      "romanization": "yāsmīn",
+      "ipa": "/jɑːsmiːn/",
+      "meaning": "white jasmine blossom",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "بلبل",
+      "romanization": "bulbul",
+      "ipa": "/bʊlbʊl/",
+      "meaning": "songbird, nightingale",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "کبوتر",
+      "romanization": "kabūtar",
+      "ipa": "/kəbuːt̪əɾ/",
+      "meaning": "pigeon, dove",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "باز",
+      "romanization": "bāz",
+      "ipa": "/bɑːz/",
+      "meaning": "falcon, hunting hawk",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "ابر",
+      "romanization": "abr",
+      "ipa": "/əbɾ/",
+      "meaning": "raincloud (poetic)",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "شبنم",
+      "romanization": "šabnam",
+      "ipa": "/ʃəbnəm/",
+      "meaning": "morning dew",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "سایہ",
+      "romanization": "sāya",
+      "ipa": "/sɑːjə/",
+      "meaning": "shade, protective shadow",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "مہتاب",
+      "romanization": "mahtāb",
+      "ipa": "/məht̪ɑːb/",
+      "meaning": "moonlight, full moon",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "ستارہ",
+      "romanization": "sitāra",
+      "ipa": "/sɪt̪ɑːɾə/",
+      "meaning": "star, celestial fortune",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "کوچہ",
+      "romanization": "kūča",
+      "ipa": "/kuːtʃə/",
+      "meaning": "walled city lane, residential alley",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "میدان",
+      "romanization": "maidān",
+      "ipa": "/məid̪ɑːn/",
+      "meaning": "open civic square, esplanade",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "پل",
+      "romanization": "pul",
+      "ipa": "/pʊl/",
+      "meaning": "stone or timber bridge",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "زندان",
+      "romanization": "zindān",
+      "ipa": "/zɪnd̪ɑːn/",
+      "meaning": "prison, debtor's dungeon",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "درگاہ",
+      "romanization": "dargāh",
+      "ipa": "/d̪əɾgɑːh/",
+      "meaning": "Sufi saint's shrine, sacred threshold",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Family & People",
+      "script": "چوکیدار",
+      "romanization": "čaukīdār",
+      "ipa": "/tʃəukiːd̪ɑːɾ/",
+      "meaning": "warehouse watchman, gatekeeper",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Family & People",
+      "script": "پاسبان",
+      "romanization": "pāsbān",
+      "ipa": "/pɑːsbɑːn/",
+      "meaning": "city sentinel, night guard",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Family & People",
+      "script": "گواہ",
+      "romanization": "gawāh",
+      "ipa": "/gəʋɑːh/",
+      "meaning": "legal witness, attestor",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Family & People",
+      "script": "قرضدار",
+      "romanization": "qarzdār",
+      "ipa": "/qəɾzd̪ɑːɾ/",
+      "meaning": "debtor, borrower",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "مکتب",
+      "romanization": "maktab",
+      "ipa": "/məkt̪əb/",
+      "meaning": "elementary Qur'an and writing school",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "چبوترہ",
+      "romanization": "čabūtara",
+      "ipa": "/tʃəbuːt̪əɾə/",
+      "meaning": "raised civic stone platform, courtyard dais",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "روزہ",
+      "romanization": "roza",
+      "ipa": "/ɾoːzə/",
+      "meaning": "Ramadan fast, ritual fasting",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "غرور",
+      "romanization": "ġurūr",
+      "ipa": "/ɣʊɾuːɾ/",
+      "meaning": "pride, haughtiness",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "شرم",
+      "romanization": "šarm",
+      "ipa": "/ʃəɾm/",
+      "meaning": "shame, bashfulness, decorum",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "ہمت",
+      "romanization": "himmat",
+      "ipa": "/hɪmmət̪/",
+      "meaning": "courage, high resolve",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "فریب",
+      "romanization": "fareb",
+      "ipa": "/fəɾeːb/",
+      "meaning": "deceit, commercial fraud",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "افواہ",
+      "romanization": "afwāh",
+      "ipa": "/əfʋɑːh/",
+      "meaning": "bazaar rumor, hearsay",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "رواج",
+      "romanization": "rawāj",
+      "ipa": "/ɾəʋɑːdʒ/",
+      "meaning": "social custom, prevailing practice",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "اندوہ",
+      "romanization": "andoh",
+      "ipa": "/ənd̪oːh/",
+      "meaning": "deep grief, literary melancholy",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "شادی",
+      "romanization": "šādi",
+      "ipa": "/ʃɑːd̪iː/",
+      "meaning": "joy, wedding celebration",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "گمان",
+      "romanization": "gumān",
+      "ipa": "/gʊmɑːn/",
+      "meaning": "suspicion, conjecture, doubt",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "دانائی",
+      "romanization": "dānāi",
+      "ipa": "/d̪ɑːnɑːiː/",
+      "meaning": "wisdom, sagacity",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "دلیری",
+      "romanization": "dilerī",
+      "ipa": "/d̪ɪleːɾiː/",
+      "meaning": "bravery, stout-heartedness",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "ناز",
+      "romanization": "nāz",
+      "ipa": "/nɑːz/",
+      "meaning": "graceful pride, affectionate coquetry",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "آرزو",
+      "romanization": "ārzū",
+      "ipa": "/ɑːɾzuː/",
+      "meaning": "yearning, heartfelt wish",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "افسوس کروو",
+      "romanization": "afsos karvu",
+      "ipa": "/əfsoːs kəɾʋʊ/",
+      "meaning": "to regret, grieve over a loss",
+      "pos": "v.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "خدمت کروو",
+      "romanization": "xidmat karvu",
+      "ipa": "/xɪd̪mət̪ kəɾʋʊ/",
+      "meaning": "to serve, attend upon elders or guests",
+      "pos": "v.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "بخشش دیوو",
+      "romanization": "baxšiš devu",
+      "ipa": "/bəxʃɪʃ d̪eːʋʊ/",
+      "meaning": "to bestow a gift, grant pardon",
+      "pos": "v.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "شرم آوو",
+      "romanization": "šarm āvu",
+      "ipa": "/ʃəɾm ɑːʋʊ/",
+      "meaning": "to feel shy or ashamed",
+      "pos": "v.",
+      "register": "Both",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Core Verbs & Conjunct Verbs",
+      "script": "یادگار راکھوو",
+      "romanization": "yādgār rākhvu",
+      "ipa": "/jɑːd̪gɑːɾ ɾɑːkʰʋʊ/",
+      "meaning": "to commemorate, keep as a memorial",
+      "pos": "v.",
+      "register": "Adabi",
+      "etymology": "Farsi 1400s–1750s"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "وادی",
+      "romanization": "wādi",
+      "ipa": "/ʋɑːd̪iː/",
+      "meaning": "seasonal riverbed, Hadhrami valley",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "جبل",
+      "romanization": "jabal",
+      "ipa": "/dʒəbəl/",
+      "meaning": "mountain, coastal headland",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "سیل",
+      "romanization": "sel",
+      "ipa": "/seːl/",
+      "meaning": "flash flood, seasonal valley torrent",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "مطر",
+      "romanization": "maṭar",
+      "ipa": "/mət̪əɾ/",
+      "meaning": "rain, monsoon downpour",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "برق",
+      "romanization": "barg",
+      "ipa": "/bəɾg/",
+      "meaning": "lightning flash (Yemeni /g/)",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "رعد",
+      "romanization": "ra'd",
+      "ipa": "/ɾəd̪/",
+      "meaning": "thunder",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "سہیل",
+      "romanization": "suhail",
+      "ipa": "/sʊhəil/",
+      "meaning": "Canopus star (monsoon navigation star)",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "فجر",
+      "romanization": "fajr",
+      "ipa": "/fədʒɾ/",
+      "meaning": "first dawn, pre-sunrise prayer hour",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "غبار",
+      "romanization": "ġubār",
+      "ipa": "/ɣʊbɑːɾ/",
+      "meaning": "dust haze, coastal sand-wind",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "رمل",
+      "romanization": "raml",
+      "ipa": "/ɾəml/",
+      "meaning": "coastal sand, shoal sandbank",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "جمل",
+      "romanization": "jamal",
+      "ipa": "/dʒəməl/",
+      "meaning": "caravan camel",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "حمار",
+      "romanization": "ḥimār",
+      "ipa": "/hɪmɑːɾ/",
+      "meaning": "pack donkey",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "سدر",
+      "romanization": "sidr",
+      "ipa": "/sɪd̪ɾ/",
+      "meaning": "Hadhrami lote tree (source of prized honey)",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "قمر",
+      "romanization": "gamar",
+      "ipa": "/gəməɾ/",
+      "meaning": "moon (Yemeni /g/; Adabi: qamar)",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "قبہ",
+      "romanization": "gubba",
+      "ipa": "/gʊbbə/",
+      "meaning": "whitewashed domed saint's shrine (Yemeni /g/)",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "مولد",
+      "romanization": "mawlid",
+      "ipa": "/məulɪd̪/",
+      "meaning": "Prophet's birthday assembly, devotional recitation",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "حول",
+      "romanization": "ḥawl",
+      "ipa": "/həul/",
+      "meaning": "annual saint's shrine commemoration",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Family & People",
+      "script": "منصب",
+      "romanization": "manṣab",
+      "ipa": "/mənsəb/",
+      "meaning": "Hadhrami shrine arbiter, hereditary mediator",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "خلوہ",
+      "romanization": "xalwa",
+      "ipa": "/xəlʋə/",
+      "meaning": "spiritual retreat chamber, solitary devotion",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Family & People",
+      "script": "قبیلہ",
+      "romanization": "gabīla",
+      "ipa": "/gəbiːlə/",
+      "meaning": "tribe, ancestral clan (Yemeni /g/)",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "کرم",
+      "romanization": "karam",
+      "ipa": "/kəɾəm/",
+      "meaning": "generosity, open-handed nobility",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "غیرت",
+      "romanization": "ġīrat",
+      "ipa": "/ɣiːɾət̪/",
+      "meaning": "protective honor, dignified zeal",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "حشمہ",
+      "romanization": "ḥašma",
+      "ipa": "/həʃmə/",
+      "meaning": "modesty, dignified reserve",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "رحمت",
+      "romanization": "raḥmat",
+      "ipa": "/ɾəhmət̪/",
+      "meaning": "mercy, divine compassion",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "طمع",
+      "romanization": "ṭama'",
+      "ipa": "/t̪əmə/",
+      "meaning": "greed, covetousness",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "شک",
+      "romanization": "šakk",
+      "ipa": "/ʃəkk/",
+      "meaning": "doubt, uncertainty",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "فرح",
+      "romanization": "faraḥ",
+      "ipa": "/fəɾəh/",
+      "meaning": "gladness, festive joy",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "حزن",
+      "romanization": "ḥuzn",
+      "ipa": "/hʊzn/",
+      "meaning": "sorrow, solemn grief",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Yemeni Ar 1500s–1720s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "حارہ",
+      "romanization": "ḥāra",
+      "ipa": "/hɑːɾə/",
+      "meaning": "walled urban quarter, residential alley",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Levantine Ar 1500s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "زقاق",
+      "romanization": "zuqāq",
+      "ipa": "/zʊqɑːq/",
+      "meaning": "narrow cobbled backstreet, lane",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Levantine Ar 1500s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "سبیل",
+      "romanization": "sabīl",
+      "ipa": "/səbiːl/",
+      "meaning": "charitable public water fountain",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Levantine Ar 1500s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "قصر",
+      "romanization": "qaṣr",
+      "ipa": "/qəsɾ/",
+      "meaning": "stone merchant mansion, palace",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Levantine Ar 1500s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "حبس",
+      "romanization": "ḥabs",
+      "ipa": "/həbs/",
+      "meaning": "city jail, detention house",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Levantine Ar 1500s–1750s"
+    },
+    {
+      "category": "Family & People",
+      "script": "مختار",
+      "romanization": "muxtār",
+      "ipa": "/mʊxt̪ɑːɾ/",
+      "meaning": "neighborhood headman, ward elder",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Levantine Ar 1500s–1750s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "قندیل",
+      "romanization": "qandīl",
+      "ipa": "/qənd̪iːl/",
+      "meaning": "hanging glass oil lamp in mosque or alley",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Levantine Ar 1500s–1750s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "کریم",
+      "romanization": "karīm",
+      "ipa": "/kəɾiːm/",
+      "meaning": "generous, noble-hearted",
+      "pos": "adj.",
+      "register": "Both",
+      "etymology": "Levantine Ar 1500s–1750s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "بخیل",
+      "romanization": "baxīl",
+      "ipa": "/bəxiːl/",
+      "meaning": "stingy, miserly",
+      "pos": "adj.",
+      "register": "Both",
+      "etymology": "Levantine Ar 1500s–1750s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "شجاعت",
+      "romanization": "šajā'at",
+      "ipa": "/ʃədʒɑːət̪/",
+      "meaning": "valor, steadfast bravery",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Levantine Ar 1500s–1750s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "لطف",
+      "romanization": "luṭf",
+      "ipa": "/lʊt̪f/",
+      "meaning": "graciousness, gentle kindness",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Levantine Ar 1500s–1750s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "حسد",
+      "romanization": "ḥasad",
+      "ipa": "/həsəd̪/",
+      "meaning": "envy, begrudging jealousy",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Levantine Ar 1500s–1750s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "کبر",
+      "romanization": "kibr",
+      "ipa": "/kɪbɾ/",
+      "meaning": "arrogance, vain pride",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Levantine Ar 1500s–1750s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "صدق",
+      "romanization": "ṣidq",
+      "ipa": "/sɪd̪q/",
+      "meaning": "sincerity, truthfulness",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Levantine Ar 1500s–1750s"
+    },
+    {
+      "category": "Family & People",
+      "script": "شرطہ",
+      "romanization": "šurṭa",
+      "ipa": "/ʃʊɾt̪ə/",
+      "meaning": "municipal city watch, constabulary",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Iraqi Ar 1225–1300s"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "مظالم",
+      "romanization": "maẓālim",
+      "ipa": "/məzɑːlɪm/",
+      "meaning": "court of grievances, equity tribunal",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Iraqi Ar 1225–1300s"
+    },
+    {
+      "category": "Family & People",
+      "script": "وراق",
+      "romanization": "warrāq",
+      "ipa": "/ʋərrɑːq/",
+      "meaning": "stationer, manuscript copyist and bookseller",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Iraqi Ar 1225–1300s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "حلقہ",
+      "romanization": "ḥalqa",
+      "ipa": "/həlqə/",
+      "meaning": "mosque scholarly study circle",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Iraqi Ar 1225–1300s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "مجلس",
+      "romanization": "majlis",
+      "ipa": "/mədʒlɪs/",
+      "meaning": "council assembly, learned salon",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Iraqi Ar 1225–1300s"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "ہور",
+      "romanization": "hor",
+      "ipa": "/hoːɾ/",
+      "meaning": "southern marshland, tidal reed wetland",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Basra Ar 1600s–1700s"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "قصب",
+      "romanization": "qaṣab",
+      "ipa": "/qəsəb/",
+      "meaning": "tall river marsh reed, cane",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Basra Ar 1600s–1700s"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "نہر",
+      "romanization": "nahr",
+      "ipa": "/nəhɾ/",
+      "meaning": "tidal palm-grove canal, river branch",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Basra Ar 1600s–1700s"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "ساحہ",
+      "romanization": "sāḥa",
+      "ipa": "/sɑːhə/",
+      "meaning": "waterfront plaza, harbor town square",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Basra Ar 1600s–1700s"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "پگار",
+      "romanization": "pagār",
+      "ipa": "/pəgɑːɾ/",
+      "meaning": "wages, monthly artisan or crew salary",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Port 1510s–1600s",
+      "origin_note": "Portuguese pagar ('to pay'), widely attested in Gujarati and coastal Indian Ocean payrolls"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "گرجو",
+      "romanization": "girjo",
+      "ipa": "/gɪɾdʒoː/",
+      "meaning": "church, Christian chapel",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Port 1510s–1600s",
+      "origin_note": "Portuguese igreja ('church'), attested in Gujarati girjo in Surat, Diu, and Daman"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "مارتول",
+      "romanization": "mārtol",
+      "ipa": "/mɑːɾt̪oːl/",
+      "meaning": "carpenter's or shipwright's hammer",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Port 1510s–1600s",
+      "origin_note": "Portuguese martelo ('hammer'), attested in Gujarati mārtol and coastal dockyard trades"
+    },
+    {
+      "category": "Food, Coffee, Spice & Market",
+      "script": "پپئیو",
+      "romanization": "papaiyu",
+      "ipa": "/pəpəijʊ/",
+      "meaning": "papaya tree or fruit",
+      "pos": "n.",
+      "register": "Bazaar",
+      "etymology": "Port 1510s–1600s",
+      "origin_note": "Portuguese papaia (ult. Taíno/Carib via 16th-century coastal trade into Gujarat)"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "محراب",
+      "romanization": "miḥrāb",
+      "ipa": "/mɪhɾɑːb/",
+      "meaning": "mosque prayer niche facing Mecca",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "منارہ",
+      "romanization": "mināra",
+      "ipa": "/mɪnɑːɾə/",
+      "meaning": "minaret, mosque call-to-prayer tower",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "وضو",
+      "romanization": "wuzū",
+      "ipa": "/ʋʊzuː/",
+      "meaning": "ritual ablution before prayer",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "خطبہ",
+      "romanization": "xuṭba",
+      "ipa": "/xʊt̪bə/",
+      "meaning": "Friday congregational sermon",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "صوم",
+      "romanization": "ṣawm",
+      "ipa": "/səum/",
+      "meaning": "ritual fasting (formal/jurisprudential)",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "صدقہ",
+      "romanization": "ṣadaqa",
+      "ipa": "/səd̪əqə/",
+      "meaning": "voluntary charity, alms",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "نذر",
+      "romanization": "naḏr",
+      "ipa": "/nəz̪ɾ/",
+      "meaning": "sacred vow, devotional offering",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "عید",
+      "romanization": "īd",
+      "ipa": "/iːd̪/",
+      "meaning": "Islamic feast day, Eid festival",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "جنازہ",
+      "romanization": "janāza",
+      "ipa": "/dʒənɑːzə/",
+      "meaning": "funeral prayer, burial procession",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "مغفرت",
+      "romanization": "maġfirat",
+      "ipa": "/məɣfɪɾət̪/",
+      "meaning": "divine pardon, forgiveness",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "تقویٰ",
+      "romanization": "taqwā",
+      "ipa": "/t̪əqʋɑː/",
+      "meaning": "God-consciousness, spiritual piety",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "توکل",
+      "romanization": "tawakkul",
+      "ipa": "/t̪əʋəkkʊl/",
+      "meaning": "trust in God, steadfast reliance",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "شہادت",
+      "romanization": "šahādat",
+      "ipa": "/ʃəhɑːd̪ət̪/",
+      "meaning": "legal testimony, profession of faith",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Trade, Finance & Sea",
+      "script": "وقف",
+      "romanization": "waqf",
+      "ipa": "/ʋəqf/",
+      "meaning": "charitable religious endowment, civic trust",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Emotions, Mind & Abstract Concepts",
+      "script": "قیامت",
+      "romanization": "qiyāmat",
+      "ipa": "/qɪjɑːmət̪/",
+      "meaning": "Day of Resurrection, Judgment Day",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "فلک",
+      "romanization": "falak",
+      "ipa": "/fələk/",
+      "meaning": "celestial sphere, firmament",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "ہلال",
+      "romanization": "hilāl",
+      "ipa": "/hɪlɑːl/",
+      "meaning": "new crescent moon (lunar calendar)",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Nature, Time & Qualities",
+      "script": "شفق",
+      "romanization": "šafaq",
+      "ipa": "/ʃəfəq/",
+      "meaning": "crimson evening twilight, dusk glow",
+      "pos": "n.",
+      "register": "Adabi",
+      "etymology": "Classical/Shared Ar"
+    },
+    {
+      "category": "Home, Architecture & Daily Life",
+      "script": "اسکول",
+      "romanization": "skūl",
+      "ipa": "/ɪskuːl/",
+      "meaning": "modern school",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Modern Loan",
+      "origin_note": "English school (19th-century civic/educational loan)"
+    },
+    {
+      "category": "Family & People",
+      "script": "پولیس",
+      "romanization": "polīs",
+      "ipa": "/poːliːs/",
+      "meaning": "city police, constabulary",
+      "pos": "n.",
+      "register": "Both",
+      "etymology": "Modern Loan",
+      "origin_note": "English police (19th-century municipal loan)"
     }
   ],
   "stats": {
-    "total": 824,
+    "total": 999,
     "byEtymology": {
-      "Farsi 1400s–1750s": 194,
-      "Levantine Ar 1500s–1750s": 70,
-      "Guj": 253,
-      "Yemeni Ar 1500s–1720s": 130,
-      "Classical/Shared Ar": 96,
-      "Port 1510s–1600s": 23,
-      "Basra Ar 1600s–1700s": 21,
-      "Modern Loan": 10,
-      "Iraqi Ar 1225–1300s": 27
+      "Farsi 1400s–1750s": 234,
+      "Levantine Ar 1500s–1750s": 84,
+      "Guj": 313,
+      "Yemeni Ar 1500s–1720s": 158,
+      "Classical/Shared Ar": 114,
+      "Port 1510s–1600s": 27,
+      "Basra Ar 1600s–1700s": 25,
+      "Modern Loan": 12,
+      "Iraqi Ar 1225–1300s": 32
     },
     "byCategory": {
-      "Family & People": 82,
-      "Home, Architecture & Daily Life": 179,
-      "Trade, Finance & Sea": 114,
-      "Food, Coffee, Spice & Market": 115,
-      "Emotions, Mind & Abstract Concepts": 94,
-      "Core Verbs & Conjunct Verbs": 96,
-      "Nature, Time & Qualities": 86,
+      "Family & People": 95,
+      "Home, Architecture & Daily Life": 207,
+      "Trade, Finance & Sea": 117,
+      "Food, Coffee, Spice & Market": 116,
+      "Emotions, Mind & Abstract Concepts": 142,
+      "Core Verbs & Conjunct Verbs": 111,
+      "Nature, Time & Qualities": 153,
       "Function Words, Discourse & Colloquialisms": 58
     },
     "byRegister": {
-      "Both": 517,
-      "Bazaar": 200,
-      "Adabi": 107
+      "Both": 598,
+      "Bazaar": 265,
+      "Adabi": 136
     },
     "byPos": {
-      "n.": 587,
-      "adj.": 81,
-      "v.": 97,
+      "n.": 745,
+      "adj.": 83,
+      "v.": 112,
       "adv.": 15,
       "pron.": 3,
       "conj.": 5,

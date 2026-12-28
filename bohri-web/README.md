@@ -7,7 +7,7 @@ Production Next.js (App Router) + TypeScript + Tailwind CSS web application show
 - **Interactive Two-Way Translator (`/translate`):** English ⇄ Zaban-i-Bohra with Bazaar/Adabi register toggle, collapsible Perso-Arabic & diacritic keyboard helper, Google-Translate-style **"Did you mean?"** orthography/grammar/anachronism checker, word-by-word interlinear etymology tiles (LTR/RTL, Compact/Expanded, clickable token details), and **Hybrid AI + Offline Dictionary Mode**.
 - **History & Trade Strata (`/history`):** Interactive SVG Indian Ocean monsoon & caravan route map, verified 1225–1750s chronology timeline, and live lexicon etymology chart.
 - **Language Characteristics (`/language`):** Tabbed reference covering the Randeri Alveolar Shift, Perso-Arabic orthography, 100% Gujarati verb spine, all 12 calibration sentences, and Bazaar vs. Adabi switcher.
-- **Searchable Dictionary (`/dictionary`):** Full 649-entry lexicon with multi-facet filters and relay `origin_note` cards.
+- **Searchable Dictionary (`/dictionary`):** Full 999-entry lexicon with multi-facet filters and relay `origin_note` cards.
 - **Living Literature (`/showcase`):** c. 1700–1720 Rander dialogue, Adabi prose, and *Rubā'ī* quatrain with Nastaliq/Naskh and gloss toggles.
 
 ## Local Development

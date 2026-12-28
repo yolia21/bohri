@@ -1,8 +1,8 @@
-# 5. Core Lexicon (824 Entries)
+# 5. Core Lexicon (999 Entries)
 
-Synchronized 1:1 with `lexicon.json` (v2.4). Every entry specifies Perso-Arabic script (no `ڑ`, standard Perso-Arabic `ی` and `ک`), Romanization, IPA, English meaning, part of speech, register (`Bazaar`, `Adabi`, or `Both`), era-specific etymology tag, and optional relay/origin note.
+Synchronized 1:1 with `lexicon.json` (v2.5). Every entry specifies Perso-Arabic script (no `ڑ`, standard Perso-Arabic `ی` and `ک`), Romanization, IPA, English meaning, part of speech, register (`Bazaar`, `Adabi`, or `Both`), era-specific etymology tag, and optional relay/origin note.
 
-## 5.1 Family & People (82 Entries)
+## 5.1 Family & People (95 Entries)
 
 | Script | Romanization | IPA | English Meaning | POS | Register | Etymology | Notes |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
@@ -88,8 +88,21 @@ Synchronized 1:1 with `lexicon.json` (v2.4). Every entry specifies Perso-Arabic 
 | ڈاکٹر | **ḍokṭar** | `/doːktəɾ/` | modern medical doctor | `n.` | Bazaar | `Modern Loan` |  |
 | جہبذ | **jahbaḏ** | `/dʒəhbəz̪/` | treasury banker, coin assayer | `n.` | Adabi | `Iraqi Ar 1225–1300s` |  |
 | خانجی | **xānji** | `/xɑːndʒiː/` | caravanserai keeper, merchant innkeeper | `n.` | Bazaar | `Iraqi Ar 1225–1300s` |  |
+| رکھوالو | **rakhvālo** | `/ɾəkʰʋɑːloː/` | watchman, night guard (de-retroflexed) | `n.` | Bazaar | `Guj` |  |
+| ماچھی | **māchhi** | `/mɑːtʃʰiː/` | coastal fisherman | `n.` | Bazaar | `Guj` |  |
+| کمہار | **kumhār** | `/kʊmhɑːɾ/` | earthenware potter | `n.` | Bazaar | `Guj` |  |
+| چوکیدار | **čaukīdār** | `/tʃəukiːd̪ɑːɾ/` | warehouse watchman, gatekeeper | `n.` | Both | `Farsi 1400s–1750s` |  |
+| پاسبان | **pāsbān** | `/pɑːsbɑːn/` | city sentinel, night guard | `n.` | Adabi | `Farsi 1400s–1750s` |  |
+| گواہ | **gawāh** | `/gəʋɑːh/` | legal witness, attestor | `n.` | Both | `Farsi 1400s–1750s` |  |
+| قرضدار | **qarzdār** | `/qəɾzd̪ɑːɾ/` | debtor, borrower | `n.` | Both | `Farsi 1400s–1750s` |  |
+| منصب | **manṣab** | `/mənsəb/` | Hadhrami shrine arbiter, hereditary mediator | `n.` | Adabi | `Yemeni Ar 1500s–1720s` |  |
+| قبیلہ | **gabīla** | `/gəbiːlə/` | tribe, ancestral clan (Yemeni /g/) | `n.` | Bazaar | `Yemeni Ar 1500s–1720s` |  |
+| مختار | **muxtār** | `/mʊxt̪ɑːɾ/` | neighborhood headman, ward elder | `n.` | Both | `Levantine Ar 1500s–1750s` |  |
+| شرطہ | **šurṭa** | `/ʃʊɾt̪ə/` | municipal city watch, constabulary | `n.` | Adabi | `Iraqi Ar 1225–1300s` |  |
+| وراق | **warrāq** | `/ʋərrɑːq/` | stationer, manuscript copyist and bookseller | `n.` | Adabi | `Iraqi Ar 1225–1300s` |  |
+| پولیس | **polīs** | `/poːliːs/` | city police, constabulary | `n.` | Both | `Modern Loan` | English police (19th-century municipal loan) |
 
-## 5.2 Home, Architecture & Daily Life (179 Entries)
+## 5.2 Home, Architecture & Daily Life (207 Entries)
 
 | Script | Romanization | IPA | English Meaning | POS | Register | Etymology | Notes |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
@@ -272,8 +285,36 @@ Synchronized 1:1 with `lexicon.json` (v2.4). Every entry specifies Perso-Arabic 
 | صینیہ | **ṣīniya** | `/siːnɪjə/` | round brass coffee serving tray | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
 | طاولہ | **ṭāwla** | `/t̪ɑːʋlə/` | merchant counter, low dining table | `n.` | Bazaar | `Levantine Ar 1500s–1750s` |  |
 | کیٹلی | **keṭli** | `/keːtliː/` | tea kettle | `n.` | Bazaar | `Modern Loan` | English kettle (19th-century port and household loan) |
+| شیری | **šeri** | `/ʃeːɾiː/` | narrow neighborhood lane, alley | `n.` | Bazaar | `Guj` |  |
+| کووو | **kūvo** | `/kuːʋoː/` | stone water well | `n.` | Bazaar | `Guj` |  |
+| کھانچو | **khãncho** | `/kʰɑ̃ːtʃoː/` | side alley, cul-de-sac | `n.` | Bazaar | `Guj` |  |
+| واڈو | **vāḍo** | `/ʋɑːdoː/` | walled yard, household enclosure | `n.` | Bazaar | `Guj` |  |
+| کوچہ | **kūča** | `/kuːtʃə/` | walled city lane, residential alley | `n.` | Adabi | `Farsi 1400s–1750s` |  |
+| میدان | **maidān** | `/məid̪ɑːn/` | open civic square, esplanade | `n.` | Both | `Farsi 1400s–1750s` |  |
+| پل | **pul** | `/pʊl/` | stone or timber bridge | `n.` | Both | `Farsi 1400s–1750s` |  |
+| زندان | **zindān** | `/zɪnd̪ɑːn/` | prison, debtor's dungeon | `n.` | Adabi | `Farsi 1400s–1750s` |  |
+| درگاہ | **dargāh** | `/d̪əɾgɑːh/` | Sufi saint's shrine, sacred threshold | `n.` | Both | `Farsi 1400s–1750s` |  |
+| مکتب | **maktab** | `/məkt̪əb/` | elementary Qur'an and writing school | `n.` | Both | `Farsi 1400s–1750s` |  |
+| چبوترہ | **čabūtara** | `/tʃəbuːt̪əɾə/` | raised civic stone platform, courtyard dais | `n.` | Both | `Farsi 1400s–1750s` |  |
+| روزہ | **roza** | `/ɾoːzə/` | Ramadan fast, ritual fasting | `n.` | Both | `Farsi 1400s–1750s` |  |
+| قبہ | **gubba** | `/gʊbbə/` | whitewashed domed saint's shrine (Yemeni /g/) | `n.` | Bazaar | `Yemeni Ar 1500s–1720s` |  |
+| خلوہ | **xalwa** | `/xəlʋə/` | spiritual retreat chamber, solitary devotion | `n.` | Adabi | `Yemeni Ar 1500s–1720s` |  |
+| حارہ | **ḥāra** | `/hɑːɾə/` | walled urban quarter, residential alley | `n.` | Both | `Levantine Ar 1500s–1750s` |  |
+| زقاق | **zuqāq** | `/zʊqɑːq/` | narrow cobbled backstreet, lane | `n.` | Both | `Levantine Ar 1500s–1750s` |  |
+| سبیل | **sabīl** | `/səbiːl/` | charitable public water fountain | `n.` | Both | `Levantine Ar 1500s–1750s` |  |
+| قصر | **qaṣr** | `/qəsɾ/` | stone merchant mansion, palace | `n.` | Both | `Levantine Ar 1500s–1750s` |  |
+| حبس | **ḥabs** | `/həbs/` | city jail, detention house | `n.` | Both | `Levantine Ar 1500s–1750s` |  |
+| قندیل | **qandīl** | `/qənd̪iːl/` | hanging glass oil lamp in mosque or alley | `n.` | Both | `Levantine Ar 1500s–1750s` |  |
+| حلقہ | **ḥalqa** | `/həlqə/` | mosque scholarly study circle | `n.` | Adabi | `Iraqi Ar 1225–1300s` |  |
+| مجلس | **majlis** | `/mədʒlɪs/` | council assembly, learned salon | `n.` | Both | `Iraqi Ar 1225–1300s` |  |
+| ساحہ | **sāḥa** | `/sɑːhə/` | waterfront plaza, harbor town square | `n.` | Both | `Basra Ar 1600s–1700s` |  |
+| گرجو | **girjo** | `/gɪɾdʒoː/` | church, Christian chapel | `n.` | Bazaar | `Port 1510s–1600s` | Portuguese igreja ('church'), attested in Gujarati girjo in Surat, Diu, and Daman |
+| مارتول | **mārtol** | `/mɑːɾt̪oːl/` | carpenter's or shipwright's hammer | `n.` | Bazaar | `Port 1510s–1600s` | Portuguese martelo ('hammer'), attested in Gujarati mārtol and coastal dockyard trades |
+| محراب | **miḥrāb** | `/mɪhɾɑːb/` | mosque prayer niche facing Mecca | `n.` | Both | `Classical/Shared Ar` |  |
+| منارہ | **mināra** | `/mɪnɑːɾə/` | minaret, mosque call-to-prayer tower | `n.` | Both | `Classical/Shared Ar` |  |
+| اسکول | **skūl** | `/ɪskuːl/` | modern school | `n.` | Both | `Modern Loan` | English school (19th-century civic/educational loan) |
 
-## 5.3 Trade, Finance & Sea (114 Entries)
+## 5.3 Trade, Finance & Sea (117 Entries)
 
 | Script | Romanization | IPA | English Meaning | POS | Register | Etymology | Notes |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
@@ -391,8 +432,11 @@ Synchronized 1:1 with `lexicon.json` (v2.4). Every entry specifies Perso-Arabic 
 | شرکت | **širkat** | `/ʃɪɾkət̪/` | mercantile partnership, trading venture | `n.` | Both | `Classical/Shared Ar` |  |
 | وثیقہ | **waṯīqa** | `/ʋəs̪iːqə/` | written contract, cargo manifest | `n.` | Adabi | `Classical/Shared Ar` |  |
 | اسٹیمر | **sṭīmar** | `/ɪstiːməɾ/` | steamship, ocean steamer | `n.` | Both | `Modern Loan` | English steamer (19th-century Indian Ocean shipping loan) |
+| ہاٹ | **hāṭ** | `/hɑːt/` | weekly market stall, bazaar booth | `n.` | Bazaar | `Guj` |  |
+| پگار | **pagār** | `/pəgɑːɾ/` | wages, monthly artisan or crew salary | `n.` | Both | `Port 1510s–1600s` | Portuguese pagar ('to pay'), widely attested in Gujarati and coastal Indian Ocean payrolls |
+| وقف | **waqf** | `/ʋəqf/` | charitable religious endowment, civic trust | `n.` | Adabi | `Classical/Shared Ar` |  |
 
-## 5.4 Food, Coffee, Spice & Market (115 Entries)
+## 5.4 Food, Coffee, Spice & Market (116 Entries)
 
 | Script | Romanization | IPA | English Meaning | POS | Register | Etymology | Notes |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
@@ -511,8 +555,9 @@ Synchronized 1:1 with `lexicon.json` (v2.4). Every entry specifies Perso-Arabic 
 | کزبرہ | **kuzbara** | `/kʊzbəɾə/` | coriander seed or leaf | `n.` | Adabi | `Classical/Shared Ar` |  |
 | حنطہ | **ḥinṭa** | `/hɪnt̪ə/` | wheat grain (trade/legal) | `n.` | Adabi | `Classical/Shared Ar` |  |
 | شعیر | **ša'īr** | `/ʃəiːɾ/` | barley grain | `n.` | Adabi | `Classical/Shared Ar` |  |
+| پپئیو | **papaiyu** | `/pəpəijʊ/` | papaya tree or fruit | `n.` | Bazaar | `Port 1510s–1600s` | Portuguese papaia (ult. Taíno/Carib via 16th-century coastal trade into Gujarat) |
 
-## 5.5 Emotions, Mind & Abstract Concepts (94 Entries)
+## 5.5 Emotions, Mind & Abstract Concepts (142 Entries)
 
 | Script | Romanization | IPA | English Meaning | POS | Register | Etymology | Notes |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
@@ -610,8 +655,56 @@ Synchronized 1:1 with `lexicon.json` (v2.4). Every entry specifies Perso-Arabic 
 | نسب | **nasab** | `/nəsəb/` | genealogy, noble descent | `n.` | Adabi | `Classical/Shared Ar` |  |
 | عمر | **umr** | `/ʊmɾ/` | age, lifespan | `n.` | Both | `Classical/Shared Ar` |  |
 | ضیافت | **ziyāfat** | `/zɪjɑːfət̪/` | merchant hospitality, formal banquet | `n.` | Both | `Levantine Ar 1500s–1750s` |  |
+| بیک | **bīk** | `/biːk/` | fear, fright | `n.` | Bazaar | `Guj` |  |
+| لاج | **lāj** | `/lɑːdʒ/` | modesty, shyness, sense of shame | `n.` | Bazaar | `Guj` |  |
+| بھروسو | **bharoso** | `/bʰəɾoːsoː/` | trust, confidence, reliance | `n.` | Both | `Guj` |  |
+| دکھ | **dukh** | `/d̪ʊkʰ/` | sorrow, hardship, affliction | `n.` | Bazaar | `Guj` |  |
+| سکھ | **sukh** | `/sʊkʰ/` | ease, comfort, contentment | `n.` | Bazaar | `Guj` |  |
+| غرور | **ġurūr** | `/ɣʊɾuːɾ/` | pride, haughtiness | `n.` | Both | `Farsi 1400s–1750s` |  |
+| شرم | **šarm** | `/ʃəɾm/` | shame, bashfulness, decorum | `n.` | Both | `Farsi 1400s–1750s` |  |
+| ہمت | **himmat** | `/hɪmmət̪/` | courage, high resolve | `n.` | Both | `Farsi 1400s–1750s` |  |
+| فریب | **fareb** | `/fəɾeːb/` | deceit, commercial fraud | `n.` | Both | `Farsi 1400s–1750s` |  |
+| افواہ | **afwāh** | `/əfʋɑːh/` | bazaar rumor, hearsay | `n.` | Both | `Farsi 1400s–1750s` |  |
+| رواج | **rawāj** | `/ɾəʋɑːdʒ/` | social custom, prevailing practice | `n.` | Both | `Farsi 1400s–1750s` |  |
+| اندوہ | **andoh** | `/ənd̪oːh/` | deep grief, literary melancholy | `n.` | Adabi | `Farsi 1400s–1750s` |  |
+| شادی | **šādi** | `/ʃɑːd̪iː/` | joy, wedding celebration | `n.` | Both | `Farsi 1400s–1750s` |  |
+| گمان | **gumān** | `/gʊmɑːn/` | suspicion, conjecture, doubt | `n.` | Adabi | `Farsi 1400s–1750s` |  |
+| دانائی | **dānāi** | `/d̪ɑːnɑːiː/` | wisdom, sagacity | `n.` | Adabi | `Farsi 1400s–1750s` |  |
+| دلیری | **dilerī** | `/d̪ɪleːɾiː/` | bravery, stout-heartedness | `n.` | Adabi | `Farsi 1400s–1750s` |  |
+| ناز | **nāz** | `/nɑːz/` | graceful pride, affectionate coquetry | `n.` | Adabi | `Farsi 1400s–1750s` |  |
+| آرزو | **ārzū** | `/ɑːɾzuː/` | yearning, heartfelt wish | `n.` | Adabi | `Farsi 1400s–1750s` |  |
+| مولد | **mawlid** | `/məulɪd̪/` | Prophet's birthday assembly, devotional recitation | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| حول | **ḥawl** | `/həul/` | annual saint's shrine commemoration | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| کرم | **karam** | `/kəɾəm/` | generosity, open-handed nobility | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| غیرت | **ġīrat** | `/ɣiːɾət̪/` | protective honor, dignified zeal | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| حشمہ | **ḥašma** | `/həʃmə/` | modesty, dignified reserve | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| رحمت | **raḥmat** | `/ɾəhmət̪/` | mercy, divine compassion | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| طمع | **ṭama'** | `/t̪əmə/` | greed, covetousness | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| شک | **šakk** | `/ʃəkk/` | doubt, uncertainty | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| فرح | **faraḥ** | `/fəɾəh/` | gladness, festive joy | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| حزن | **ḥuzn** | `/hʊzn/` | sorrow, solemn grief | `n.` | Adabi | `Yemeni Ar 1500s–1720s` |  |
+| کریم | **karīm** | `/kəɾiːm/` | generous, noble-hearted | `adj.` | Both | `Levantine Ar 1500s–1750s` |  |
+| بخیل | **baxīl** | `/bəxiːl/` | stingy, miserly | `adj.` | Both | `Levantine Ar 1500s–1750s` |  |
+| شجاعت | **šajā'at** | `/ʃədʒɑːət̪/` | valor, steadfast bravery | `n.` | Both | `Levantine Ar 1500s–1750s` |  |
+| لطف | **luṭf** | `/lʊt̪f/` | graciousness, gentle kindness | `n.` | Both | `Levantine Ar 1500s–1750s` |  |
+| حسد | **ḥasad** | `/həsəd̪/` | envy, begrudging jealousy | `n.` | Both | `Levantine Ar 1500s–1750s` |  |
+| کبر | **kibr** | `/kɪbɾ/` | arrogance, vain pride | `n.` | Adabi | `Levantine Ar 1500s–1750s` |  |
+| صدق | **ṣidq** | `/sɪd̪q/` | sincerity, truthfulness | `n.` | Both | `Levantine Ar 1500s–1750s` |  |
+| مظالم | **maẓālim** | `/məzɑːlɪm/` | court of grievances, equity tribunal | `n.` | Adabi | `Iraqi Ar 1225–1300s` |  |
+| وضو | **wuzū** | `/ʋʊzuː/` | ritual ablution before prayer | `n.` | Both | `Classical/Shared Ar` |  |
+| خطبہ | **xuṭba** | `/xʊt̪bə/` | Friday congregational sermon | `n.` | Both | `Classical/Shared Ar` |  |
+| صوم | **ṣawm** | `/səum/` | ritual fasting (formal/jurisprudential) | `n.` | Adabi | `Classical/Shared Ar` |  |
+| صدقہ | **ṣadaqa** | `/səd̪əqə/` | voluntary charity, alms | `n.` | Both | `Classical/Shared Ar` |  |
+| نذر | **naḏr** | `/nəz̪ɾ/` | sacred vow, devotional offering | `n.` | Both | `Classical/Shared Ar` |  |
+| عید | **īd** | `/iːd̪/` | Islamic feast day, Eid festival | `n.` | Both | `Classical/Shared Ar` |  |
+| جنازہ | **janāza** | `/dʒənɑːzə/` | funeral prayer, burial procession | `n.` | Both | `Classical/Shared Ar` |  |
+| مغفرت | **maġfirat** | `/məɣfɪɾət̪/` | divine pardon, forgiveness | `n.` | Adabi | `Classical/Shared Ar` |  |
+| تقویٰ | **taqwā** | `/t̪əqʋɑː/` | God-consciousness, spiritual piety | `n.` | Adabi | `Classical/Shared Ar` |  |
+| توکل | **tawakkul** | `/t̪əʋəkkʊl/` | trust in God, steadfast reliance | `n.` | Adabi | `Classical/Shared Ar` |  |
+| شہادت | **šahādat** | `/ʃəhɑːd̪ət̪/` | legal testimony, profession of faith | `n.` | Both | `Classical/Shared Ar` |  |
+| قیامت | **qiyāmat** | `/qɪjɑːmət̪/` | Day of Resurrection, Judgment Day | `n.` | Both | `Classical/Shared Ar` |  |
 
-## 5.6 Core Verbs & Conjunct Verbs (96 Entries)
+## 5.6 Core Verbs & Conjunct Verbs (111 Entries)
 
 | Script | Romanization | IPA | English Meaning | POS | Register | Etymology | Notes |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
@@ -711,8 +804,23 @@ Synchronized 1:1 with `lexicon.json` (v2.4). Every entry specifies Perso-Arabic 
 | پیش کروو | **peš karvu** | `/peːʃ kəɾʋʊ/` | to present, serve formally | `v.` | Both | `Farsi 1400s–1750s` |  |
 | شمار کروو | **šumār karvu** | `/ʃʊmɑːɾ kəɾʋʊ/` | to tally, audit cargo or ledger | `v.` | Adabi | `Farsi 1400s–1750s` |  |
 | روانگی تھاوو | **rawānagi thāvu** | `/ɾəʋɑːnəgiː t̪ʰɑːʋʊ/` | to depart on a sea voyage | `v.` | Adabi | `Farsi 1400s–1750s` |  |
+| ورسوو | **varsvu** | `/ʋəɾsʋʊ/` | to rain, shower down | `v.` | Bazaar | `Guj` |  |
+| چمکوو | **chamakvu** | `/tʃəməkʋʊ/` | to shine, flash like lightning | `v.` | Bazaar | `Guj` |  |
+| اڈوو | **uḍvu** | `/ʊdʋʊ/` | to fly | `v.` | Bazaar | `Guj` |  |
+| تروو | **tarvu** | `/t̪əɾʋʊ/` | to swim, stay afloat | `v.` | Bazaar | `Guj` |  |
+| ڈروو | **ḍarvu** | `/dəɾʋʊ/` | to fear, be afraid | `v.` | Bazaar | `Guj` |  |
+| ہاروو | **hārvu** | `/hɑːɾʋʊ/` | to lose, be defeated | `v.` | Bazaar | `Guj` |  |
+| جیتوو | **jītvu** | `/dʒiːt̪ʋʊ/` | to win, prevail | `v.` | Bazaar | `Guj` |  |
+| مانوو | **mānvu** | `/mɑːnʋʊ/` | to believe, heed, accept | `v.` | Bazaar | `Guj` |  |
+| سمجاووو | **samjāvvu** | `/səmdʒɑːʋʋʊ/` | to explain, counsel | `v.` | Bazaar | `Guj` |  |
+| بالوو | **bālvu** | `/bɑːlʋʊ/` | to kindle a lamp, burn (de-retroflexed) | `v.` | Bazaar | `Guj` |  |
+| افسوس کروو | **afsos karvu** | `/əfsoːs kəɾʋʊ/` | to regret, grieve over a loss | `v.` | Both | `Farsi 1400s–1750s` |  |
+| خدمت کروو | **xidmat karvu** | `/xɪd̪mət̪ kəɾʋʊ/` | to serve, attend upon elders or guests | `v.` | Both | `Farsi 1400s–1750s` |  |
+| بخشش دیوو | **baxšiš devu** | `/bəxʃɪʃ d̪eːʋʊ/` | to bestow a gift, grant pardon | `v.` | Both | `Farsi 1400s–1750s` |  |
+| شرم آوو | **šarm āvu** | `/ʃəɾm ɑːʋʊ/` | to feel shy or ashamed | `v.` | Both | `Farsi 1400s–1750s` |  |
+| یادگار راکھوو | **yādgār rākhvu** | `/jɑːd̪gɑːɾ ɾɑːkʰʋʊ/` | to commemorate, keep as a memorial | `v.` | Adabi | `Farsi 1400s–1750s` |  |
 
-## 5.7 Nature, Time & Qualities (86 Entries)
+## 5.7 Nature, Time & Qualities (153 Entries)
 
 | Script | Romanization | IPA | English Meaning | POS | Register | Etymology | Notes |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
@@ -802,6 +910,73 @@ Synchronized 1:1 with `lexicon.json` (v2.4). Every entry specifies Perso-Arabic 
 | طوفان | **ṭūfān** | `/t̪uːfɑːn/` | cyclone, sea gale, tempest | `n.` | Both | `Classical/Shared Ar` |  |
 | خلیج | **xalīj** | `/xəliːdʒ/` | gulf, coastal bay | `n.` | Both | `Classical/Shared Ar` |  |
 | جزیرہ | **jazīra** | `/dʒəziːɾə/` | island | `n.` | Both | `Classical/Shared Ar` |  |
+| وادل | **vādal** | `/ʋɑːd̪əl/` | cloud (de-retroflexed) | `n.` | Both | `Guj` |  |
+| ویجلی | **vījli** | `/ʋiːdʒliː/` | lightning bolt (de-retroflexed) | `n.` | Bazaar | `Guj` |  |
+| گڈگڈاٹ | **gaḍgaḍāṭ** | `/gədgədɑːt/` | rumbling thunderclap | `n.` | Bazaar | `Guj` |  |
+| چھانئڈو | **chhãyḍo** | `/tʃʰɑ̃ːjdoː/` | cool tree shade, shadow | `n.` | Bazaar | `Guj` |  |
+| لو | **lū** | `/luː/` | scorching summer heatwave wind | `n.` | Bazaar | `Guj` |  |
+| دھمس | **dhummas** | `/d̪ʰʊmməs/` | coastal fog, morning mist | `n.` | Bazaar | `Guj` |  |
+| پور | **pūr** | `/puːɾ/` | monsoon river flood | `n.` | Bazaar | `Guj` |  |
+| کادو | **kādav** | `/kɑːd̪əʋ/` | mud, tidal river silt | `n.` | Bazaar | `Guj` |  |
+| کانکرو | **kãkro** | `/kɑ̃ːkɾoː/` | pebble, small stone | `n.` | Bazaar | `Guj` |  |
+| ڈنگر | **ḍungar** | `/dʊŋgəɾ/` | hill, rocky ridge | `n.` | Bazaar | `Guj` |  |
+| تارو | **tāro** | `/t̪ɑːɾoː/` | star in the night sky | `n.` | Bazaar | `Guj` |  |
+| چاندو | **chãdo** | `/tʃɑ̃ːd̪oː/` | moon | `n.` | Bazaar | `Guj` |  |
+| سورج | **sūraj** | `/suːɾədʒ/` | sun | `n.` | Bazaar | `Guj` |  |
+| ریتی | **reti** | `/ɾeːt̪iː/` | sand, coastal sandbank | `n.` | Bazaar | `Guj` |  |
+| ٹاڈھ | **ṭāḍh** | `/tɑːdʰ/` | winter chill, cold snap | `n.` | Bazaar | `Guj` |  |
+| اونٹ | **ũṭ** | `/ũːt/` | camel | `n.` | Bazaar | `Guj` |  |
+| گدھیڈو | **gadheḍo** | `/gəd̪ʰeːdoː/` | donkey | `n.` | Bazaar | `Guj` |  |
+| گھوڈو | **ghoḍo** | `/gʰoːdoː/` | horse | `n.` | Both | `Guj` |  |
+| بکرو | **bakru** | `/bəkɾʊ/` | goat | `n.` | Bazaar | `Guj` |  |
+| گائے | **gāy** | `/gɑːj/` | cow | `n.` | Bazaar | `Guj` |  |
+| بلد | **balad** | `/bələd̪/` | ox, cart bullock | `n.` | Bazaar | `Guj` |  |
+| کوترو | **kūtro** | `/kuːt̪ɾoː/` | dog | `n.` | Bazaar | `Guj` |  |
+| بلاڈی | **bilāḍi** | `/bɪlɑːdiː/` | cat | `n.` | Bazaar | `Guj` |  |
+| کاگڈو | **kāgḍo** | `/kɑːgdoː/` | crow | `n.` | Bazaar | `Guj` |  |
+| چکلی | **chakli** | `/tʃəkliː/` | house sparrow | `n.` | Bazaar | `Guj` |  |
+| سمڈی | **samḍi** | `/səmdiː/` | coastal kite, hawk | `n.` | Bazaar | `Guj` |  |
+| کرچلو | **karachlo** | `/kəɾətʃloː/` | shore crab (de-retroflexed) | `n.` | Bazaar | `Guj` |  |
+| مچھر | **machchhar** | `/mətʃtʃʰəɾ/` | mosquito | `n.` | Bazaar | `Guj` |  |
+| کیڈی | **kīḍi** | `/kiːdiː/` | ant | `n.` | Bazaar | `Guj` |  |
+| کرولیو | **karoliyo** | `/kəɾoːlɪjoː/` | spider (de-retroflexed) | `n.` | Bazaar | `Guj` |  |
+| وڈ | **vaḍ** | `/ʋəd/` | banyan tree | `n.` | Bazaar | `Guj` |  |
+| لیمڈو | **līmḍo** | `/liːmdoː/` | neem tree | `n.` | Bazaar | `Guj` |  |
+| نارییل | **nāriyel** | `/nɑːɾɪjeːl/` | coconut palm or fruit (de-retroflexed) | `n.` | Both | `Guj` |  |
+| جوئی | **jūi** | `/dʒuːiː/` | fragrant coastal jasmine | `n.` | Bazaar | `Guj` |  |
+| پنکھی | **pankhi** | `/pəŋkʰiː/` | bird | `n.` | Bazaar | `Guj` |  |
+| تلاو | **talāv** | `/t̪əlɑːʋ/` | town reservoir, stone water tank | `n.` | Bazaar | `Guj` |  |
+| گام | **gām** | `/gɑːm/` | village, coastal settlement | `n.` | Bazaar | `Guj` |  |
+| چمن | **čaman** | `/tʃəmən/` | flower garden, verdant lawn | `n.` | Adabi | `Farsi 1400s–1750s` |  |
+| یاسمین | **yāsmīn** | `/jɑːsmiːn/` | white jasmine blossom | `n.` | Both | `Farsi 1400s–1750s` |  |
+| بلبل | **bulbul** | `/bʊlbʊl/` | songbird, nightingale | `n.` | Both | `Farsi 1400s–1750s` |  |
+| کبوتر | **kabūtar** | `/kəbuːt̪əɾ/` | pigeon, dove | `n.` | Both | `Farsi 1400s–1750s` |  |
+| باز | **bāz** | `/bɑːz/` | falcon, hunting hawk | `n.` | Adabi | `Farsi 1400s–1750s` |  |
+| ابر | **abr** | `/əbɾ/` | raincloud (poetic) | `n.` | Adabi | `Farsi 1400s–1750s` |  |
+| شبنم | **šabnam** | `/ʃəbnəm/` | morning dew | `n.` | Both | `Farsi 1400s–1750s` |  |
+| سایہ | **sāya** | `/sɑːjə/` | shade, protective shadow | `n.` | Both | `Farsi 1400s–1750s` |  |
+| مہتاب | **mahtāb** | `/məht̪ɑːb/` | moonlight, full moon | `n.` | Adabi | `Farsi 1400s–1750s` |  |
+| ستارہ | **sitāra** | `/sɪt̪ɑːɾə/` | star, celestial fortune | `n.` | Both | `Farsi 1400s–1750s` |  |
+| وادی | **wādi** | `/ʋɑːd̪iː/` | seasonal riverbed, Hadhrami valley | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| جبل | **jabal** | `/dʒəbəl/` | mountain, coastal headland | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| سیل | **sel** | `/seːl/` | flash flood, seasonal valley torrent | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| مطر | **maṭar** | `/mət̪əɾ/` | rain, monsoon downpour | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| برق | **barg** | `/bəɾg/` | lightning flash (Yemeni /g/) | `n.` | Bazaar | `Yemeni Ar 1500s–1720s` |  |
+| رعد | **ra'd** | `/ɾəd̪/` | thunder | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| سہیل | **suhail** | `/sʊhəil/` | Canopus star (monsoon navigation star) | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| فجر | **fajr** | `/fədʒɾ/` | first dawn, pre-sunrise prayer hour | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| غبار | **ġubār** | `/ɣʊbɑːɾ/` | dust haze, coastal sand-wind | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| رمل | **raml** | `/ɾəml/` | coastal sand, shoal sandbank | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| جمل | **jamal** | `/dʒəməl/` | caravan camel | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| حمار | **ḥimār** | `/hɪmɑːɾ/` | pack donkey | `n.` | Bazaar | `Yemeni Ar 1500s–1720s` |  |
+| سدر | **sidr** | `/sɪd̪ɾ/` | Hadhrami lote tree (source of prized honey) | `n.` | Both | `Yemeni Ar 1500s–1720s` |  |
+| قمر | **gamar** | `/gəməɾ/` | moon (Yemeni /g/; Adabi: qamar) | `n.` | Bazaar | `Yemeni Ar 1500s–1720s` |  |
+| ہور | **hor** | `/hoːɾ/` | southern marshland, tidal reed wetland | `n.` | Bazaar | `Basra Ar 1600s–1700s` |  |
+| قصب | **qaṣab** | `/qəsəb/` | tall river marsh reed, cane | `n.` | Both | `Basra Ar 1600s–1700s` |  |
+| نہر | **nahr** | `/nəhɾ/` | tidal palm-grove canal, river branch | `n.` | Both | `Basra Ar 1600s–1700s` |  |
+| فلک | **falak** | `/fələk/` | celestial sphere, firmament | `n.` | Adabi | `Classical/Shared Ar` |  |
+| ہلال | **hilāl** | `/hɪlɑːl/` | new crescent moon (lunar calendar) | `n.` | Both | `Classical/Shared Ar` |  |
+| شفق | **šafaq** | `/ʃəfəq/` | crimson evening twilight, dusk glow | `n.` | Adabi | `Classical/Shared Ar` |  |
 
 ## 5.8 Function Words, Discourse & Colloquialisms (58 Entries)
 
